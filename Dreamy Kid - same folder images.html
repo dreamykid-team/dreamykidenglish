@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f7">
+<meta name="description" content="Dreamy Kid - a fun and friendly place for children to learn English through pictures, games and activities.">
+<title>Dreamy Kid | Learn English, Play & Grow</title>
+<style>
+:root{--ink:#34415e;--muted:#596780;--pink:#ff8fb1;--yellow:#ffd66b;--blue:#8ed8f8;--mint:#9fe2c0;--purple:#b8a1f5;--paper:#fffdf8;--line:#e9eaf2;--shadow:0 12px 32px #52608016}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:radial-gradient(circle at 8% 16%,#ffe3ee88 0 7px,transparent 8px),radial-gradient(circle at 91% 24%,#d9f1ff99 0 9px,transparent 10px),radial-gradient(circle at 78% 78%,#fff0bf88 0 8px,transparent 9px),linear-gradient(180deg,#fff8f3 0%,#f7fbff 48%,#fbf8ff 100%);min-height:100vh;position:relative}body:before,body:after{content:"";position:fixed;pointer-events:none;z-index:-1;border-radius:50%;opacity:.5}body:before{width:230px;height:230px;left:-115px;top:28%;background:radial-gradient(circle,#ffd9e8 0 3px,transparent 4px);background-size:25px 25px}body:after{width:250px;height:250px;right:-120px;bottom:5%;background:radial-gradient(circle,#cfeeff 0 3px,transparent 4px);background-size:28px 28px}
+button,input,select,textarea{font-family:Arial,"Segoe UI",Tahoma,sans-serif}button{font:inherit;cursor:pointer;border:0}a{color:inherit;text-decoration:none}.shell{max-width:1160px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:#fffdf4eF;backdrop-filter:blur(12px);border-bottom:1px solid #f0edf0}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:10px;font-weight:950;font-size:1.35rem;letter-spacing:-.7px}.brand-mark{width:42px;height:42px;border-radius:15px;background:#fff0c9;border:2px solid #34415e;display:grid;place-items:center;font-size:24px;box-shadow:2px 3px 0 #34415e}.brand span:last-child{color:#ee779e}.navlinks{display:flex;gap:7px;align-items:center}.navlinks button{background:transparent;color:var(--muted);padding:10px 13px;border-radius:13px;font-weight:750}.navlinks button.active,.navlinks button:hover{background:#fff0f4;color:#d95d88}.menu-toggle{display:none;background:#fff0f4;border-radius:12px;padding:10px}
+.hero{padding:54px 0 38px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:26px}.eyebrow{display:inline-flex;gap:8px;align-items:center;background:#fff0c9;color:#9a6b16;border-radius:999px;padding:8px 13px;font-size:.82rem;font-weight:850}.hero h1{font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.02;letter-spacing:-2.8px;margin:18px 0 16px}.hero h1 em{font-style:normal;color:#d94f80}.hero p{font-size:1.08rem;line-height:1.7;color:#52617a;max-width:570px}.btn{border-radius:16px;padding:13px 19px;font-weight:850;box-shadow:0 6px 14px #52608012;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:#ff8fb1;color:white}.secondary{background:white;color:#52617e;border:1px solid var(--line)}.hero-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:22px}.hero-art{min-height:320px;border-radius:38px;background:#eaf7ff;border:3px solid #53617a;position:relative;display:grid;place-items:center;overflow:hidden;box-shadow:4px 5px 0 #53617a}.hero-art .sun{position:absolute;width:190px;height:190px;border-radius:50%;background:#ffe18a;top:25px;right:22px;opacity:.8}.hero-art .cloud{position:absolute;font-size:65px}.cloud.c1{left:24px;top:36px}.cloud.c2{right:28px;bottom:22px}.hero-image{display:block;width:100%;height:100%;min-height:320px;object-fit:cover;object-position:center;border-radius:34px}.hero-art.image-missing:after{content:"📚✨\A Dreamy Kid";white-space:pre;text-align:center;line-height:1.8;font-size:2rem;font-weight:900;color:#34415e}@media(max-width:800px){.hero-image{min-height:250px}}
+.section{padding:28px 0 48px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:20px}.section h2{font-size:clamp(1.6rem,3vw,2.25rem);margin:0 0 7px;letter-spacing:-.8px}.section-head p{margin:0;color:var(--muted)}.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.level-card{padding:22px;border-radius:25px;background:white;border:1px solid var(--line);box-shadow:var(--shadow);position:relative;overflow:hidden;cursor:pointer;transition:.2s}.level-card:hover{transform:translateY(-5px)}.level-card:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;right:-35px;top:-40px;background:var(--tint)}.level-icon{width:64px;height:64px;border-radius:20px;background:linear-gradient(145deg,#fff,var(--tint));border:2px solid var(--ink);display:grid;place-items:center;font-size:37px;position:relative;z-index:1;box-shadow:3px 4px 0 var(--ink),inset 0 2px 5px #ffffffaa}.level-card h3{margin:16px 0 6px;font-size:1.25rem}.level-card p{margin:0;color:var(--muted);line-height:1.55;font-size:.94rem}.level-card small{display:inline-block;margin-top:15px;font-weight:850;color:var(--accent)}
+.unit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.unit-card{background:white;border:1px solid var(--line);border-radius:22px;padding:17px;box-shadow:var(--shadow);cursor:pointer;transition:.2s}.unit-card:hover{transform:translateY(-4px)}.unit-pic svg{display:block;overflow:visible}.level-icon svg{display:block}.unit-pic{height:105px;border-radius:17px;background:linear-gradient(145deg,#fff,var(--bg));border:2px solid #53617a;display:grid;place-items:center;font-size:62px;text-shadow:0 3px 0 #ffffffaa;box-shadow:3px 4px 0 #53617a,inset 0 2px 8px #ffffffaa}.unit-card h3{margin:12px 0 4px}.unit-card p{color:var(--muted);font-size:.87rem;margin:0}.progress-track{height:8px;border-radius:20px;background:#eff0f5;margin-top:13px;overflow:hidden}.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#ff9cba,#ffd66b);border-radius:20px}
+.panel{background:white;border:1px solid var(--line);border-radius:26px;padding:24px;box-shadow:var(--shadow)}.hidden{display:none!important}.crumb{color:var(--muted);font-weight:750;font-size:.9rem;margin-bottom:12px}.crumb button{background:none;color:#e46e96;font-weight:850}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.tab{padding:10px 14px;border-radius:13px;background:#f3f4f9;color:#68748e;font-weight:800}.tab.active{background:#ffedf3;color:#d85e89}.lesson-title{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.lesson-title h2{margin:0}.pill{background:#fff4d5;color:#9a741d;padding:7px 11px;border-radius:999px;font-size:.8rem;font-weight:850}
+.vocab-card{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;margin-top:20px}.vocab-picture{min-height:245px;border-radius:22px;background:#fff5f7;border:2px solid #53617a;display:grid;place-items:center;font-size:115px;text-shadow:2px 2px 0 #fff;box-shadow:3px 4px 0 #53617a}.vocab-info h3{font-size:2.2rem;margin:0 0 4px}.ipa{color:#8892a8;margin-bottom:12px}.meaning{font-size:1.1rem;font-weight:800}.sound{background:#eaf7ff;color:#3983a8;border-radius:13px;padding:10px 13px;font-weight:850;margin:9px 0}.vocab-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px}.dots{color:var(--muted);font-weight:800}.activity{margin-top:18px}.section-next{display:flex;justify-content:flex-end;margin-top:24px;padding-top:16px;border-top:1px dashed #d9deea}.section-next .btn{min-width:190px}.activity h3{margin-top:0}.muted{color:#596780}.ipa{color:#596780}.match-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.match-col{display:grid;gap:10px}.match-item{padding:15px;border:2px solid var(--line);background:#fff;border-radius:15px;text-align:center;font-weight:850;min-height:54px}.match-item.selected{border-color:#ef8eae;background:#fff0f5}.match-item.correct{border-color:#7bcba1;background:#edfff4}.match-item.wrong{border-color:#ff9b9b;background:#fff0f0}.word-options{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0}.option{background:#f2f4fb;padding:11px 15px;border-radius:13px;font-weight:850}.option.selected{background:#fff0f5;outline:2px solid #f08eae}.answer-input{width:100%;max-width:320px;padding:13px;border:0;outline:2px solid #f6bfd0;border-radius:13px;font:inherit;font-weight:750;color:#d94f80;background:#fff}.answer-input::placeholder{color:#d99aaf}.scramble{margin:18px auto;padding:18px;max-width:420px;text-align:center;border-radius:18px;background:#fff0f5;color:#d94f80;font-size:1.45rem;font-weight:900;letter-spacing:2px}.example-box,.listen-card{margin:12px 0;padding:14px 16px;border-radius:16px;background:#fff5f8;color:#d94f80;line-height:1.6}.example-box strong{color:#b94d76}.listen-card{text-align:center;max-width:420px;margin:18px auto}.listen-icon{font-size:45px}.review-paragraph{line-height:1.8;background:#fff7fa;padding:12px;border-radius:12px}.feedback{margin-top:14px;font-weight:850;min-height:25px}.feedback.good{color:#26965d}.feedback.bad{color:#d65c5c}.review-list{display:grid;gap:13px}.question{padding:15px;background:#fafbff;border-radius:16px}.question p{font-weight:850;margin:0 0 10px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat{background:#f8f8fd;border-radius:17px;padding:17px;text-align:center}.stat strong{display:block;font-size:1.65rem;color:#e9789c}.stat span{color:var(--muted);font-size:.86rem;font-weight:750}.flashcard{max-width:520px;margin:20px auto;text-align:center;padding:36px 20px;border-radius:25px;background:#fff3f6;border:2px solid #53617a;box-shadow:3px 4px 0 #53617a;cursor:pointer;min-height:260px;display:grid;place-content:center}.flashcard .emoji{font-size:85px}.flashcard h3{color:#34415e}.flashcard p{color:#4e5d76;font-weight:650}.flashcard h3{font-size:2rem;margin:10px 0 4px}.flashcard p{color:var(--muted);margin:0}.flash-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.notice{padding:14px 16px;background:#fff8e5;border-radius:15px;color:#8c6b24;line-height:1.5}.footer{padding:32px 0 45px;text-align:center;color:var(--muted);font-size:.9rem}.footer strong{color:#e9789c}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:35px}.hero-art{min-height:250px}.unit-grid{grid-template-columns:repeat(2,1fr)}.levels{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#fffdf8;padding:12px 20px 18px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.navlinks button{text-align:left}.menu-toggle{display:block}}
+@media(max-width:560px){.shell{padding:0 15px}.hero h1{letter-spacing:-1.7px}.vocab-card{grid-template-columns:1fr}.vocab-picture{min-height:190px;font-size:90px}.vocab-info h3{font-size:1.8rem}.panel{padding:17px}.stats{grid-template-columns:1fr}.unit-grid{gap:10px}.unit-card{padding:12px}.unit-pic{height:85px}.section-head{align-items:start;flex-direction:column}}
+
+/* Dreamy Kid soft pastel refresh */
+:root{--dream-pink:#d94f80;--line:#f4eaf0;--shadow:0 10px 28px rgba(111,105,145,.10)}
+.brand-mark,.hero-art,.level-icon,.unit-pic,.vocab-picture,.flashcard{border:0!important;box-shadow:0 10px 24px rgba(125,112,157,.12)!important}
+.level-card,.unit-card,.panel{border:0!important;box-shadow:0 10px 28px rgba(111,105,145,.10)!important}
+.match-item,.answer-input,.flashcard{border:0!important;box-shadow:0 5px 16px rgba(111,105,145,.08)!important}
+.hero-art{border-radius:30px!important;background:#fff!important;padding:0!important}
+.hero-image{border-radius:30px!important}
+.level-icon,.unit-pic,.vocab-picture{outline:0!important}
+.primary{background:#ffe3ed!important;color:var(--dream-pink)!important;box-shadow:0 6px 16px rgba(217,79,128,.12)!important}
+.secondary{background:#fff!important;color:var(--dream-pink)!important;border:0!important;box-shadow:0 5px 16px rgba(111,105,145,.08)!important}
+.answer-input{background:#fff!important;color:var(--dream-pink)!important;caret-color:var(--dream-pink);outline:0!important}
+.answer-input::placeholder{color:#d98aa8!important;opacity:1}
+.match-item,.option{background:#fff!important;color:var(--dream-pink)!important;border:0!important;box-shadow:0 5px 16px rgba(111,105,145,.08)!important}
+.match-item.selected,.option.selected{background:#fff0f5!important;outline:2px solid #f4bfd1!important}
+.match-item.correct{background:#eafff2!important;color:#32845b!important}
+.match-item.wrong{background:#fff0f0!important;color:#c95b68!important}
+.flashcard{background:#fff8fb!important}
+.flashcard h3,.flashcard p{color:var(--dream-pink)!important}
+.tab{border:0!important}
+.section-next{border-top:1px dashed #f0dce5!important}
+.star-sparkles{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:.42;color:#f0bf58;font-size:19px;letter-spacing:34px;line-height:105px;text-shadow:0 0 10px #ffe6a8;white-space:normal}
+.shell,header,footer{position:relative;z-index:1}
+.star-sparkles:before{content:'✦     ✧       ✦      ✧       ✦      ✧       ✦';position:absolute;inset:0;display:block;word-spacing:28px}
+@media(max-width:560px){.star-sparkles{font-size:14px;line-height:82px;letter-spacing:18px}}
+
+
+/* ===== Dreamy Kid completion pack ===== */
+:root{--dream-pink:#b83270;--ink:#49305f;--muted:#705d86;--shadow:0 12px 28px rgba(107,72,137,.13)}
+body{font-family:"Trebuchet MS",Arial,sans-serif;background:radial-gradient(circle at 12% 12%,#ffd9eb 0 2px,transparent 3px),radial-gradient(circle at 82% 25%,#ffe39a 0 2px,transparent 3px),radial-gradient(circle at 65% 78%,#d9c9ff 0 2px,transparent 3px),linear-gradient(180deg,#fff0f7 0%,#f3efff 48%,#fff7e9 100%);background-size:auto,auto,auto,auto}
+.brand-mark{border:0!important;box-shadow:0 6px 14px #b68ab833!important}
+.hero-art{background:linear-gradient(145deg,#ffe1f0,#dcecff)!important;box-shadow:0 14px 30px #8868a522!important}
+.hero-image{min-height:360px;object-fit:cover}
+.primary{background:linear-gradient(135deg,#ff8eb7,#e95d9c)!important;color:#fff!important}
+.level-card,.unit-card,.panel{border:0!important}
+.level-card{background:linear-gradient(145deg,#fff,#fff1f7)}
+.level-card:nth-child(2){background:linear-gradient(145deg,#fff,#eaf7ff)}
+.level-card:nth-child(3){background:linear-gradient(145deg,#fff,#f1eaff)}
+.unit-pic{background:linear-gradient(145deg,#ffe1ef,var(--bg))!important;box-shadow:inset 0 2px 8px #fff9,0 8px 18px #8b6c9b18!important}
+.panel{background:linear-gradient(145deg,#fff,#fffafd)}
+.answer-input,select.answer-input{background:#fff!important;color:#a52f6b!important;border:1px solid #f3c4d8!important;box-shadow:inset 0 2px 5px #8b52710c!important}
+.question{background:#fff8fc}
+.match-item,.option{color:#a52f6b!important}
+.sound{color:#a52f6b!important;background:#fce8f2}
+.vocab-picture{background:linear-gradient(145deg,#fff0f6,#e9e5ff)!important;box-shadow:0 10px 22px #8d6fa522!important}
+.flashcard{border:0!important;background:transparent!important;box-shadow:none!important;padding:0;min-height:310px;display:block;perspective:1100px;cursor:pointer}
+.flash-inner{position:relative;width:100%;max-width:520px;min-height:300px;margin:auto;transform-style:preserve-3d;transition:transform .72s cubic-bezier(.2,.75,.25,1)}
+.flashcard.is-flipped .flash-inner{transform:rotateY(180deg)}
+.flash-face{position:absolute;inset:0;min-height:300px;border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 22px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 14px 30px rgba(114,75,138,.16);background:linear-gradient(145deg,#fff0f7,#f0eaff);border:1px solid #f7d5e6}
+.flash-face.back{transform:rotateY(180deg);background:linear-gradient(145deg,#fff6df,#ffe8f1)}
+.flash-face .emoji{font-size:78px}
+.flash-face h3{font-size:2rem;color:#a52f6b;margin:8px 0}
+.flash-face p{color:#794d78;margin:4px 0;font-weight:750}
+.flash-face .ipa{color:#795c91}
+.flash-hint{font-size:.85rem;color:#966a91!important;margin-top:10px}
+.flash-actions{margin-top:12px}
+.section-next{border-color:#f1d5e4!important}
+.feedback{padding:3px 0}
+.image-prompt{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px, min(34%, 280px));gap:18px;align-items:center;margin:14px 0}.image-prompt .context-photo{grid-column:2;grid-row:1}.image-prompt .question,.image-prompt>div:not(.context-photo){grid-column:1;grid-row:1}
+.context-photo{display:block;width:100%;height:190px;object-fit:cover;object-position:center;border-radius:20px;box-shadow:0 8px 20px #765d8a22;background:#fff0f6;border:1px solid #f1e7ee}
+.prof-photo{display:block;width:min(100%,420px);height:220px;object-fit:cover;border-radius:22px;margin:15px auto;box-shadow:0 10px 24px #765d8a22}
+@media(max-width:560px){.hero-image{min-height:250px}.image-prompt{grid-template-columns:1fr}.image-prompt .context-photo,.image-prompt .question,.image-prompt>div:not(.context-photo){grid-column:1;grid-row:auto}.context-photo{height:180px}.flashcard{min-height:285px}.flash-inner,.flash-face{min-height:275px}}
+
+
+/* Font and Unit artwork alignment fixes */
+html{font-family:Arial,"Segoe UI",Tahoma,sans-serif;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,button,input,select,textarea{font-family:Arial,"Segoe UI",Tahoma,sans-serif}
+.unit-grid{align-items:stretch}
+.unit-card{min-width:0;display:flex;flex-direction:column;align-items:stretch}
+.unit-pic{width:100%;height:112px;min-height:112px;padding:8px;overflow:hidden;display:flex;align-items:center;justify-content:center;line-height:1}
+.unit-pic span{display:flex;width:100%;height:100%;align-items:center;justify-content:center;line-height:1;font-size:clamp(48px,5vw,62px);transform:none;margin:0;padding:0}
+.unit-pic img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;margin:0 auto}
+.unit-card h3{line-height:1.25;min-height:1.25em}
+.unit-card p{line-height:1.45}
+@media(max-width:560px){.unit-pic{height:90px;min-height:90px}.unit-pic span{font-size:48px}}
+
+/* Final image alignment: lower the photo framing slightly and crop empty edges */
+.image-prompt{align-items:center;overflow:hidden}
+.context-photo{height:200px;min-height:200px;object-fit:cover;object-position:50% 45%;align-self:center;margin:0;transform:translateY(6px) scale(1.06);background:#f8edf3;border:0}
+.prof-photo{height:230px;object-fit:cover;object-position:50% 45%;background:#f8edf3;border:0}
+.unit-pic img{object-fit:cover;object-position:50% 45%;transform:scale(1.05)}
+@media(max-width:560px){.context-photo{height:180px;min-height:180px;transform:translateY(4px) scale(1.04)}.prof-photo{height:205px}}
+
+</style>
+</head>
+<body>
+<div class="star-sparkles" aria-hidden="true"></div>
+<header><div class="shell nav">
+<a class="brand" href="#" onclick="showPage('home');return false"><span class="brand-mark">☁️</span><span>Dreamy Kid</span></a>
+<nav class="navlinks" id="navlinks">
+<button class="active" data-page="home" onclick="showPage('home')">🏠 Home</button>
+<button data-page="levels" onclick="showPage('levels')">🌈 Levels</button>
+<button data-page="flashcards" onclick="showPage('flashcards')">🃏 Flashcards</button>
+<button data-page="progress" onclick="showPage('progress')">🏆 Progress</button>
+<button data-page="about" onclick="showPage('about')">💛 About</button>
+</nav><button class="menu-toggle" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+</div></header>
+<main class="shell">
+<section id="homePage">
+<div class="hero"><div><span class="eyebrow">✨ A little learning, a lot of fun!</span><h1>Dream big.<br><em>Learn English.</em></h1><p>Welcome to Dreamy Kid! Explore fun topics, learn new words, listen to pronunciation and play exciting English games.</p><div class="hero-actions"><button class="btn primary" onclick="showPage('levels')">Start learning 🚀</button><button class="btn secondary" onclick="showPage('flashcards')">Try flashcards 🃏</button></div></div><div class="hero-art"><img src="dreamy-kid-hero.png" alt="Two children and a teddy bear enjoying an English learning activity together" class="hero-image" onerror="this.style.display='none';this.parentElement.classList.add('image-missing')"></div></div></div>
+<div class="section"><div class="section-head"><div><h2>Choose your adventure 🌈</h2><p>Three levels, one exciting learning journey.</p></div></div><div class="levels" id="homeLevels"></div></div>
+<div class="section"><div class="section-head"><div><h2>Explore our Units 📚</h2><p>Learn about the world, one topic at a time.</p></div><button class="btn secondary" onclick="showPage('levels')">See all units →</button></div><div class="unit-grid" id="homeUnits"></div></div>
+</section>
+<section id="levelsPage" class="hidden section"><div id="levelPicker"><div class="section-head"><div><h2>Choose your level 🌈</h2><p>Start with a level that matches your English skills.</p></div></div><div class="levels" id="levelCards"></div></div><div id="unitPicker" class="hidden" style="margin-top:12px"><div class="crumb"><button onclick="backToLevels()">← All Levels</button> / <span id="selectedLevelName"></span></div><div class="section-head"><div><h2 id="unitsHeading">Choose a Unit 📚</h2><p>Explore the topics and start learning!</p></div></div><div class="unit-grid" id="levelUnits"></div></div></section>
+<section id="lessonPage" class="hidden section"><div class="crumb"><button onclick="showPage('levels')">Levels</button> / <span id="crumbLevel"></span> / <span id="crumbUnit"></span></div><div class="panel"><div class="lesson-title"><h2 id="lessonHeading">Unit</h2><span class="pill" id="lessonLevel"></span></div><div class="tabs" id="lessonTabs"></div><div id="lessonContent"></div></div></section>
+<section id="flashcardsPage" class="hidden section"><div class="section-head"><div><h2>Flashcard Garden 🃏</h2><p>Flip a card, say the word and remember it!</p></div></div><div class="panel"><div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><label for="flashUnit"><strong>Choose a topic:</strong></label><select id="flashUnit" class="answer-input" style="max-width:240px" onchange="renderFlashcard()"></select><label for="flashLevel"><strong>Level:</strong></label><select id="flashLevel" class="answer-input" style="max-width:200px" onchange="renderFlashcard()"><option>Basic</option><option>Advanced</option><option>Professional</option></select></div><div class="flashcard" onclick="flipFlashcard()" id="flashCard"><div class="emoji">🐶</div><h3>Dog</h3><p>Tap to see the meaning</p></div><div class="flash-actions"><button class="btn secondary" onclick="prevFlash()">← Previous</button><button class="btn primary" onclick="flipFlashcard()">Flip card 🔄</button><button class="btn secondary" onclick="nextFlash()">Next →</button><button class="btn secondary" onclick="speakFlash()">🔊 Listen</button></div><p class="muted" style="text-align:center" id="flashCount"></p></div></section>
+<section id="progressPage" class="hidden section"><div class="section-head"><div><h2>My learning journey 🏆</h2><p>Every little step is progress!</p></div></div><div class="panel"><div class="stats"><div class="stat"><strong id="statUnits">0</strong><span>Units completed</span></div><div class="stat"><strong id="statWords">0</strong><span>Words explored</span></div><div class="stat"><strong id="statStars">⭐ 0</strong><span>Stars earned</span></div></div><h3 style="margin-top:25px">Your Unit progress</h3><div id="progressList"></div><p class="notice" style="margin-top:20px">Your learning progress is saved on this device. If you use another device or browser, progress may not transfer automatically.</p></div></section>
+<section id="aboutPage" class="hidden section"><div class="panel" style="text-align:center;padding:38px"><div style="font-size:65px">☁️🐻⭐</div><h2>About Dreamy Kid</h2><p class="muted" style="max-width:650px;margin:12px auto;line-height:1.8">Dreamy Kid is a friendly English-learning space designed for young learners. Children can explore vocabulary, practise through simple games and review what they have learned in a fun and encouraging environment.</p><div class="notice" style="max-width:650px;margin:22px auto">Learn at your own pace. Make mistakes, try again and celebrate every success!</div><button class="btn primary" onclick="showPage('levels')">Let's learn! 🚀</button></div></section>
+</main>
+<footer class="footer"><div class="shell">Made with 💗 for curious little learners · <strong>Dreamy Kid</strong></div></footer>
+<script>
+const topics=[
+ {id:'animals',name:'Animals',emoji:'🐾',bg:'#fff0e5',words:{
+ Basic:[['Dog','/dɒɡ/','Con chó','🐶'],['Cat','/kæt/','Con mèo','🐱'],['Bird','/bɜːd/','Con chim','🐦'],['Fish','/fɪʃ/','Con cá','🐠'],['Horse','/hɔːs/','Con ngựa','🐴'],['Duck','/dʌk/','Con vịt','🦆'],['Monkey','/ˈmʌŋki/','Con khỉ','🐵'],['Lion','/ˈlaɪən/','Sư tử','🦁']],
+ Advanced:[['Rabbit','/ˈræbɪt/','Con thỏ','🐰'],['Dolphin','/ˈdɒlfɪn/','Cá heo','🐬'],['Elephant','/ˈelɪfənt/','Con voi','🐘'],['Giraffe','/dʒəˈrɑːf/','Hươu cao cổ','🦒'],['Kangaroo','/ˌkæŋɡəˈruː/','Chuột túi','🦘'],['Penguin','/ˈpeŋɡwɪn/','Chim cánh cụt','🐧'],['Crocodile','/ˈkrɒkədaɪl/','Cá sấu','🐊'],['Butterfly','/ˈbʌtəflaɪ/','Bướm','🦋']],
+ Professional:[['Endangered','/ɪnˈdeɪndʒəd/','Có nguy cơ tuyệt chủng','🐼'],['Carnivore','/ˈkɑːnɪvɔːr/','Động vật ăn thịt','🦁'],['Habitat','/ˈhæbɪtæt/','Môi trường sống','🌳'],['Nocturnal','/nɒkˈtɜːnl/','Hoạt động về đêm','🦉'],['Omnivore','/ˈɒmnɪvɔː/','Động vật ăn tạp','🐻'],['Predator','/ˈpredətə/','Động vật săn mồi','🐅'],['Prey','/preɪ/','Con mồi','🐇'],['Migration','/maɪˈɡreɪʃən/','Sự di cư','🦅']] }},
+ {id:'food',name:'Food',emoji:'🍎',bg:'#fff5d9',words:{
+ Basic:[['Apple','/ˈæpəl/','Quả táo','🍎'],['Bread','/bred/','Bánh mì','🍞'],['Milk','/mɪlk/','Sữa','🥛'],['Rice','/raɪs/','Cơm / gạo','🍚'],['Banana','/bəˈnɑːnə/','Quả chuối','🍌'],['Egg','/eɡ/','Trứng','🥚'],['Cake','/keɪk/','Bánh ngọt','🍰'],['Water','/ˈwɔːtə/','Nước','💧']],
+ Advanced:[['Vegetable','/ˈvedʒtəbəl/','Rau củ','🥦'],['Breakfast','/ˈbrekfəst/','Bữa sáng','🥞'],['Delicious','/dɪˈlɪʃəs/','Ngon','😋'],['Ingredient','/ɪnˈɡriːdiənt/','Nguyên liệu','🥕'],['Seafood','/ˈsiːfuːd/','Hải sản','🦐'],['Dessert','/dɪˈzɜːt/','Món tráng miệng','🍨'],['Spicy','/ˈspaɪsi/','Cay','🌶️'],['Recipe','/ˈresəpi/','Công thức nấu ăn','📖']],
+ Professional:[['Nutritious','/njuːˈtrɪʃəs/','Bổ dưỡng','🥗'],['Balanced diet','/ˌbælənst ˈdaɪət/','Chế độ ăn cân bằng','🍱'],['Preparation','/ˌprepəˈreɪʃən/','Sự chuẩn bị','👩‍🍳'],['Consumption','/kənˈsʌmpʃən/','Sự tiêu thụ','🍽️'],['Nutrient','/ˈnjuːtriənt/','Chất dinh dưỡng','🥑'],['Fiber','/ˈfaɪbə/','Chất xơ','🥦'],['Preservative','/prɪˈzɜːvətɪv/','Chất bảo quản','🧪'],['Metabolism','/məˈtæbəlɪzəm/','Sự trao đổi chất','⚡']] }},
+ {id:'colors',name:'Colors',emoji:'🎨',bg:'#f3eaff',words:{
+ Basic:[['Red','/red/','Màu đỏ','🔴'],['Blue','/bluː/','Màu xanh dương','🔵'],['Yellow','/ˈjeləʊ/','Màu vàng','🟡'],['Green','/ɡriːn/','Màu xanh lá','🟢'],['Black','/blæk/','Màu đen','⚫'],['White','/waɪt/','Màu trắng','⚪'],['Pink','/pɪŋk/','Màu hồng','🩷'],['Brown','/braʊn/','Màu nâu','🟤']],
+ Advanced:[['Purple','/ˈpɜːpəl/','Màu tím','🟣'],['Orange','/ˈɒrɪndʒ/','Màu cam','🟠'],['Silver','/ˈsɪlvə/','Màu bạc','⚪'],['Golden','/ˈɡəʊldən/','Màu vàng óng','🌟'],['Beige','/beɪʒ/','Màu be','🟫'],['Navy','/ˈneɪvi/','Xanh hải quân','🔵'],['Lavender','/ˈlævəndə/','Màu oải hương','🪻'],['Coral','/ˈkɒrəl/','Màu san hô','🪸']],
+ Professional:[['Transparent','/trænˈspærənt/','Trong suốt','🫧'],['Turquoise','/ˈtɜːkwɔɪz/','Màu xanh ngọc','🩵'],['Vibrant','/ˈvaɪbrənt/','Rực rỡ','🌈'],['Monochrome','/ˈmɒnəkrəʊm/','Đơn sắc','⚫'],['Pastel','/ˈpæstəl/','Màu phấn nhạt','🎨'],['Hue','/hjuː/','Sắc màu','🌈'],['Gradient','/ˈɡreɪdiənt/','Dải chuyển màu','🖌️'],['Pigment','/ˈpɪɡmənt/','Chất màu','🧑‍🎨']] }},
+ {id:'family',name:'Family',emoji:'👨‍👩‍👧',bg:'#e9f8ef',words:{
+ Basic:[['Mother','/ˈmʌðə/','Mẹ','👩'],['Father','/ˈfɑːðə/','Bố','👨'],['Sister','/ˈsɪstə/','Chị / em gái','👧'],['Brother','/ˈbrʌðə/','Anh / em trai','👦'],['Baby','/ˈbeɪbi/','Em bé','👶'],['Grandma','/ˈɡrænmɑː/','Bà','👵'],['Grandpa','/ˈɡrænpɑː/','Ông','👴'],['Son','/sʌn/','Con trai','👦']],
+ Advanced:[['Grandparents','/ˈɡrænpeərənts/','Ông bà','👵'],['Cousin','/ˈkʌzən/','Anh chị em họ','🧒'],['Relative','/ˈrelətɪv/','Họ hàng','👪'],['Only child','/ˌəʊnli ˈtʃaɪld/','Con một','🧒'],['Aunt','/ɑːnt/','Cô / dì / bác gái','👩'],['Uncle','/ˈʌŋkəl/','Chú / cậu / bác trai','👨'],['Niece','/niːs/','Cháu gái','👧'],['Nephew','/ˈnevjuː/','Cháu trai','👦']],
+ Professional:[['Generation','/ˌdʒenəˈreɪʃən/','Thế hệ','👨‍👩‍👧‍👦'],['Relationship','/rɪˈleɪʃənʃɪp/','Mối quan hệ','💞'],['Responsible','/rɪˈspɒnsəbəl/','Có trách nhiệm','🤝'],['Supportive','/səˈpɔːtɪv/','Hay hỗ trợ','💗'],['Ancestor','/ˈænsestə/','Tổ tiên','👴'],['Sibling','/ˈsɪblɪŋ/','Anh chị em ruột','👫'],['Household','/ˈhaʊshəʊld/','Hộ gia đình','🏠'],['Heritage','/ˈherɪtɪdʒ/','Di sản gia đình','🌳']] }}
+];
+const levels=[{name:'Basic',icon:'🌱',color:'#9fe2c0',accent:'#38865f',desc:'Start with everyday words, pictures and simple games.'},{name:'Advanced',icon:'🚀',color:'#8ed8f8',accent:'#3986a9',desc:'Build vocabulary and use new words in sentences.'},{name:'Professional',icon:'🌟',color:'#b8a1f5',accent:'#7859b8',desc:'Challenge yourself with richer words and real contexts.'}];
+let currentLevel='Basic',currentUnit=topics[0],currentTab='Vocabulary',wordIndex=0,matchSelected=null,flashIndex=0,flashFlipped=false,reviewAnswers={};
+let progress=JSON.parse(localStorage.getItem('dreamyProgress')||'{"completed":{},"words":{},"stars":0}');
+function save(){localStorage.setItem('dreamyProgress',JSON.stringify(progress))}
+function showPage(page){['home','levels','lesson','flashcards','progress','about'].forEach(p=>document.getElementById(p+'Page').classList.toggle('hidden',p!==page));document.querySelectorAll('.navlinks button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));document.getElementById('navlinks').classList.remove('open');if(page==='levels'){document.getElementById('levelPicker').classList.remove('hidden');document.getElementById('unitPicker').classList.add('hidden')}if(page==='progress')renderProgress();if(page==='flashcards')initFlash()}
+function levelHTML(l){return `<div class="level-card" style="--tint:${l.color};--accent:${l.accent}" onclick="chooseLevel('${l.name}')"><div class="level-icon">${levelArt(l.name)}</div><h3>${l.name}</h3><p>${l.desc}</p><small>Explore level →</small></div>`}
+function unitHTML(t){let done=progress.completed[currentLevel+'-'+t.id];return `<div class="unit-card" onclick="selectUnit('${t.id}')"><div class="unit-pic" style="--bg:${t.bg}">${unitArt(t.id)}</div><h3>${t.name}</h3><p>${done?'⭐ Unit completed':`${t.words[currentLevel].length} vocabulary words · 2 practices · review`}</p><div class="progress-track"><div class="progress-fill" style="width:${done?100:0}%"></div></div></div>`}
+function levelChoiceHTML(l){return `<div class="level-card" style="--tint:${l.color};--accent:${l.accent}" onclick="chooseLevel('${l.name}')"><div class="level-icon">${levelArt(l.name)}</div><h3>${l.name}</h3><p>${l.desc}</p><small>Start this level →</small></div>`}
+function unitArt(id){const art={animals:'🐻',food:'🍎',colors:'🎨',family:'👨‍👩‍👧'};return `<span aria-hidden="true">${art[id]||'📚'}</span>`}
+function levelArt(name){const art={Basic:'🌱',Advanced:'🚀',Professional:'🌟'};return `<span aria-hidden="true">${art[name]||'✨'}</span>`}
+function renderHome(){document.getElementById('homeLevels').innerHTML=levels.map(levelHTML).join('');document.getElementById('homeUnits').innerHTML=topics.map(unitHTML).join('');document.getElementById('levelCards').innerHTML=levels.map(levelChoiceHTML).join('')}
+function chooseLevel(level){currentLevel=level;showPage('levels');document.getElementById('selectedLevelName').textContent=level;document.getElementById('unitsHeading').textContent=`${level} · Choose a Unit`;document.getElementById('levelPicker').classList.add('hidden');document.getElementById('unitPicker').classList.remove('hidden');document.getElementById('levelUnits').innerHTML=topics.map(unitHTML).join('');document.getElementById('unitPicker').scrollIntoView({behavior:'smooth',block:'start'});}
+function selectUnit(id){openUnit(id)}
+function backToLevels(){document.getElementById('unitPicker').classList.add('hidden');document.getElementById('levelPicker').classList.remove('hidden');document.getElementById('levelsPage').scrollIntoView({behavior:'smooth',block:'start'});}
+function openUnit(id){currentUnit=topics.find(t=>t.id===id)||topics[0];wordIndex=0;window.proChallengeIndex=0;currentTab='Vocabulary';document.getElementById('crumbLevel').textContent=currentLevel;document.getElementById('crumbUnit').textContent=currentUnit.name;document.getElementById('lessonHeading').textContent='Unit · '+currentUnit.name;document.getElementById('lessonLevel').textContent=currentLevel;document.getElementById('lessonTabs').innerHTML=['Vocabulary','Practice 1','Practice 2','Review','Flashcards'].map(x=>`<button class="tab ${x===currentTab?'active':''}" onclick="setTab('${x}')">${x==='Vocabulary'?'📖':x==='Practice 1'?'🎯':x==='Practice 2'?'✏️':x==='Review'?'⭐':'🃏'} ${x}</button>`).join('');showPage('lesson');renderLesson()}
+function setTab(t){currentTab=t;wordIndex=0;matchSelected=null;if(t==='Practice 1')window.proChallengeIndex=0;document.querySelectorAll('#lessonTabs .tab').forEach(b=>b.classList.toggle('active',b.textContent.includes(t)));renderLesson()}
+function words(){return currentUnit.words[currentLevel]}
+function renderLesson(){let el=document.getElementById('lessonContent');if(currentTab==='Vocabulary')renderVocabulary(el);else if(currentTab==='Practice 1')renderPractice1(el);else if(currentTab==='Practice 2')renderPractice2(el);else if(currentTab==='Review')renderReview(el);else renderUnitFlash(el)}
+function sectionNextButton(label='Continue to next section →'){return `<div class="section-next"><button class="btn primary" onclick="nextSection()">${label}</button></div>`}
+function nextSection(){const order=['Vocabulary','Practice 1','Practice 2','Review','Flashcards'];let i=order.indexOf(currentTab);if(i<order.length-1){setTab(order[i+1])}else{nextUnit()}}
+function nextUnit(){let i=topics.findIndex(t=>t.id===currentUnit.id);if(i<topics.length-1){openUnit(topics[i+1].id)}else{showPage('levels');chooseLevel(currentLevel)}}
+function exampleSentence(w){
+ const topic=currentUnit.id, word=w[0];
+ if(topic==='animals') return currentLevel==='Professional' ? `The word ${word.toLowerCase()} is used when discussing animals and nature.` : `We learned about the ${word.toLowerCase()} today.`;
+ if(topic==='food') return currentLevel==='Professional' ? `The word ${word.toLowerCase()} is used when discussing food and nutrition.` : `I would like to try this ${word.toLowerCase()}.`;
+ if(topic==='colors') return currentLevel==='Professional' ? `The word ${word.toLowerCase()} can describe colors and visual effects.` : `My favourite color is ${word.toLowerCase()}.`;
+ return currentLevel==='Professional' ? `The word ${word.toLowerCase()} helps us talk about families and relationships.` : `I can use ${word.toLowerCase()} when talking about my family.`;
+}
+function shuffledLetters(word){return word.replace(/[^a-z]/gi,'').split('').sort(()=>Math.random()-.5).join(' · ')}
+function pickOptions(correct, pool, count=3){return [correct,...pool.filter(x=>x[0]!==correct[0]).sort(()=>Math.random()-.5).slice(0,count-1)].sort(()=>Math.random()-.5)}
+function renderVocabulary(el){let w=words()[wordIndex];let extra=currentLevel==='Basic'?'':`<div class="example-box"><strong>Example:</strong> ${exampleSentence(w)}</div>`;el.innerHTML=`<div class="vocab-card"><div class="vocab-picture">${w[3]}</div><div class="vocab-info"><span class="pill">WORD ${wordIndex+1} OF ${words().length}</span><h3>${w[0]}</h3><div class="ipa">${w[1]}</div><button class="sound" onclick="speak('${w[0].replace(/'/g,"\\'")}')">🔊 Listen to pronunciation</button><div class="meaning">${w[2]}</div>${extra}<p class="muted">Say the word aloud and remember its meaning!</p></div></div><div class="vocab-controls"><button class="btn secondary" ${wordIndex===0?'disabled':''} onclick="changeWord(-1)">← Previous</button><span class="dots">${wordIndex+1} / ${words().length}</span><button class="btn primary" onclick="changeWord(1)">${wordIndex===words().length-1?'Practice 1 →':'Next →'}</button></div>${sectionNextButton('Continue to Practice 1 →')}`}
+function changeWord(n){if(n>0){progress.words[currentLevel+'-'+currentUnit.id+'-'+wordIndex]=true;save()}if(n>0&&wordIndex===words().length-1){setTab('Practice 1');return}wordIndex=Math.max(0,Math.min(words().length-1,wordIndex+n));renderLesson()}
+function renderPractice1(el){let ws=words();
+ if(currentLevel==='Basic'){
+  let order=[...ws].sort((a,b)=>a[0].localeCompare(b[0])), meanings=[...ws].sort(()=>Math.random()-.5);
+  el.innerHTML=`<div class="activity"><h3>🎯 Practice 1 · Matching Picture Game</h3><p class="muted">Match each picture and English word with its Vietnamese meaning.</p><div class="match-grid"><div class="match-col">${order.map((w,i)=>`<button class="match-item" id="mw${i}" onclick="pickMatch('w',${i})">${w[3]} ${w[0]}</button>`).join('')}</div><div class="match-col">${meanings.map((w,i)=>`<button class="match-item" id="mm${i}" onclick="pickMatch('m',${i})">${w[2]}</button>`).join('')}</div></div><div class="feedback" id="matchFeedback"></div><button class="btn secondary" onclick="renderPractice1(document.getElementById('lessonContent'))">↻ Mix again</button>${sectionNextButton('Continue to Practice 2 →')}</div>`;window.matchMeanings=meanings;window.matchWords=order;window.matchDone=[];return;
+ }
+ if(currentLevel==='Advanced'){
+  wordIndex=wordIndex%ws.length;let w=ws[wordIndex],scramble=shuffledLetters(w[0]);
+  el.innerHTML=`<div class="activity"><h3>🔤 Practice 1 · Spelling Challenge</h3><p class="muted">Look at the picture and Vietnamese meaning. Arrange the letters to spell the English word correctly.</p><div class="vocab-picture" style="max-width:300px;margin:16px auto">${w[3]}</div><p class="meaning" style="text-align:center">${w[2]}</p><div class="scramble">${scramble}</div><div style="text-align:center"><input class="answer-input" id="spellingAnswer" placeholder="Type the correct word" autocomplete="off"><div style="margin-top:13px"><button class="btn primary" onclick="checkSpelling('${w[0]}')">Check answer</button> <button class="btn secondary" onclick="speak('${w[0]}')">🔊 Listen</button></div><div class="feedback" id="spellingFeedback"></div><p class="muted">Word ${wordIndex+1} of ${ws.length}</p><button class="btn secondary" onclick="nextSpelling()">Next word →</button></div>${sectionNextButton('Continue to Practice 2 →')}</div>`;return;
+ }
+ let i=window.proChallengeIndex||0;let w=ws[i%ws.length],opts=pickOptions(w,ws,4);
+ el.innerHTML=`<div class="activity"><h3>🖼️ Practice 1 · Picture & Word Challenge</h3><p class="muted">Look carefully at the picture and choose the correct vocabulary word.</p><div class="vocab-picture" style="max-width:300px;margin:16px auto">${w[3]}</div><div class="word-options" style="justify-content:center">${opts.map(o=>`<button class="option" onclick="checkProPicture('${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="proPictureFeedback"></div><p class="muted" style="text-align:center">Challenge ${i+1} of ${ws.length}</p><button class="btn secondary" onclick="nextProPicture()">Next picture →</button>${sectionNextButton('Continue to Practice 2 →')}</div>`;
+}
+function pickMatch(type,i){if(!window.matchDone)window.matchDone=[];if(type==='w'){matchSelected=i;document.querySelectorAll('#lessonContent .match-item').forEach(b=>b.classList.remove('selected'));document.getElementById('mw'+i).classList.add('selected');return}if(matchSelected===null)return;let w=window.matchWords[matchSelected],m=window.matchMeanings[i];if(w[0]===m[0]){document.getElementById('mw'+matchSelected).classList.add('correct');document.getElementById('mm'+i).classList.add('correct');window.matchDone.push(w[0]);document.getElementById('matchFeedback').textContent='Great job! ⭐';document.getElementById('matchFeedback').className='feedback good';if(window.matchDone.length===words().length)completeUnit()}else{document.getElementById('matchFeedback').textContent='Not quite! Try another pair. 💪';document.getElementById('matchFeedback').className='feedback bad';document.getElementById('mw'+matchSelected).classList.add('wrong');setTimeout(()=>document.getElementById('mw'+matchSelected)?.classList.remove('wrong'),500)}matchSelected=null;document.querySelectorAll('#lessonContent .match-item').forEach(b=>b.classList.remove('selected'))}
+function checkSpelling(answer){let v=document.getElementById('spellingAnswer').value.trim().toLowerCase(),f=document.getElementById('spellingFeedback');f.textContent=v===answer.toLowerCase()?'Correct spelling! ⭐':'Not yet. Check the letters and try again.';f.className='feedback '+(v===answer.toLowerCase()?'good':'bad');if(v===answer.toLowerCase()){progress.stars++;save()}}
+function nextSpelling(){wordIndex=(wordIndex+1)%words().length;renderLesson()}
+function checkProPicture(choice,correct,btn){document.querySelectorAll('#lessonContent .option').forEach(b=>b.classList.remove('selected'));btn.classList.add('selected');let f=document.getElementById('proPictureFeedback');f.textContent=choice===correct?'Excellent! You matched the picture. 🌟':'Try again. Look at the picture carefully.';f.className='feedback '+(choice===correct?'good':'bad');if(choice===correct){progress.stars++;save()}}
+function nextProPicture(){window.proChallengeIndex=((window.proChallengeIndex||0)+1)%words().length;renderLesson()}
+function sentenceFor(w){return exampleSentence(w)}
+function renderSentenceCompletion(el){let ws=words(),w=ws[wordIndex%ws.length],sentence=sentenceFor(w).replace(new RegExp(w[0].replace(/[.*+?^${}()|[\\]\\]/g,'\\$&'),'i'),'_____'),opts=pickOptions(w,ws,3);el.innerHTML=`<div class="activity"><h3>📝 Practice 2 · Sentence Completion</h3><p class="muted">Read the sentence and choose the word that best completes it.</p><div class="question"><p>${sentence}</p><div class="word-options">${opts.map(o=>`<button class="option" onclick="checkSentence('${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="sentenceFeedback"></div></div><p class="muted">Question ${wordIndex+1} of ${ws.length}</p><button class="btn secondary" onclick="nextSentence()">Next sentence →</button>${sectionNextButton('Continue to Review →')}</div>`}
+function checkSentence(choice,correct,btn){document.querySelectorAll('#lessonContent .option').forEach(b=>b.classList.remove('selected'));btn.classList.add('selected');let f=document.getElementById('sentenceFeedback');f.textContent=choice===correct?'That fits the sentence! ⭐':'Try another word. Read the whole sentence again.';f.className='feedback '+(choice===correct?'good':'bad');if(choice===correct){progress.stars++;save()}}
+function nextSentence(){wordIndex=(wordIndex+1)%words().length;renderLesson()}
+function renderListeningQuiz(el){let ws=words(),w=ws[wordIndex%ws.length],opts=pickOptions(w,ws,4),sentence=sentenceFor(w);window.currentListenAnswer=w[0];el.innerHTML=`<div class="activity"><h3>🎧 Practice 2 · Listening & Quiz</h3><p class="muted">Listen to the sentence. Then choose the vocabulary word you hear.</p><div class="listen-card"><div class="listen-icon">🎧</div><button class="btn primary" onclick="speak(window.currentListenSentence)">▶ Play listening</button><p class="muted">Listen carefully before choosing your answer.</p></div><div class="word-options" style="justify-content:center">${opts.map(o=>`<button class="option" onclick="checkListening('${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="listenFeedback"></div><p class="muted">Listening ${wordIndex+1} of ${ws.length}</p><button class="btn secondary" onclick="nextListening()">Next listening →</button>${sectionNextButton('Continue to Review →')}</div>`;window.currentListenSentence=sentence}
+function checkListening(choice,correct,btn){document.querySelectorAll('#lessonContent .option').forEach(b=>b.classList.remove('selected'));btn.classList.add('selected');let f=document.getElementById('listenFeedback');f.textContent=choice===correct?'Great listening! ⭐':'Listen once more and try again.';f.className='feedback '+(choice===correct?'good':'bad');if(choice===correct){progress.stars++;save()}}
+function nextListening(){wordIndex=(wordIndex+1)%words().length;renderLesson()}
+function renderPractice2(el){let ws=words(),w=ws[wordIndex%ws.length];
+ if(currentLevel==='Basic'){
+  let missing=Math.max(1,Math.floor(w[0].length/2)),masked=w[0].slice(0,missing)+'_'.repeat(w[0].length-missing);
+  el.innerHTML=`<div class="activity"><h3>✏️ Practice 2 · Missing Word</h3><p class="muted">Look at the picture and fill in the missing letters to complete the word.</p><div class="vocab-picture" style="max-width:320px;margin:16px auto">${w[3]}</div><h2 style="text-align:center;letter-spacing:7px;color:#d94f80">${masked}</h2><div style="text-align:center"><input class="answer-input" id="missingAnswer" placeholder="Type the full word" autocomplete="off"><div style="margin-top:13px"><button class="btn primary" onclick="checkMissing('${w[0]}')">Check answer</button> <button class="btn secondary" onclick="speak('${w[0]}')">🔊 Hear a hint</button></div><div class="feedback" id="missingFeedback"></div><button class="btn secondary" onclick="nextMissing()">Next word →</button></div>${sectionNextButton('Continue to Review →')}</div>`;return;
+ }
+ if(currentLevel==='Advanced'){renderSentenceCompletion(el);return}
+ renderListeningQuiz(el);
+}
+function checkMissing(answer){let val=document.getElementById('missingAnswer').value.trim();let f=document.getElementById('missingFeedback');if(val.toLowerCase()===answer.toLowerCase()){f.textContent='Correct! You did it! 🎉';f.className='feedback good';progress.stars+=1;save()}else{f.textContent='Almost! Try again. Hint: listen to the word.';f.className='feedback bad'}}
+function nextMissing(){wordIndex=(wordIndex+1)%words().length;renderLesson()}
+function renderReview(el){let ws=words();reviewAnswers={};
+ if(currentLevel==='Basic'){
+  let qs=ws.slice(0,4);el.innerHTML=`<div class="activity"><h3>⭐ Review · Picture & Vocabulary Quiz</h3><p class="muted">Look at each picture, listen if you need help, and choose the correct English word.</p><div class="review-list">${qs.map((w,i)=>{let opts=pickOptions(w,ws,3);return `<div class="question"><div style="font-size:42px">${w[3]}</div><p>${i+1}. Which English word matches this picture?</p><div class="word-options">${opts.map(o=>`<button class="option" name="q${i}" onclick="answerReview(${i},'${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div><button class="sound" onclick="speak('${w[0]}')">🔊 Listen</button><div class="feedback" id="rf${i}"></div></div>`}).join('')}</div><button class="btn primary" style="margin-top:15px" onclick="finishReview()">Finish review 🏆</button><div class="feedback" id="reviewResult"></div>${sectionNextButton('Continue to Flashcards →')}</div>`;return;
+ }
+ if(currentLevel==='Advanced'){
+  let a=ws[0],b=ws[1],c=ws[2],d=ws[3];let sentence=sentenceFor(c).replace(c[0],'_____');let opts=pickOptions(c,ws,3);
+  el.innerHTML=`<div class="activity"><h3>⭐ Review · Mixed Skills</h3><p class="muted">Review vocabulary, listening, spelling and sentence order.</p><div class="review-list"><div class="question"><p>1. What does “${a[0]}” mean?</p><div class="word-options">${pickOptions(a,ws,3).map(o=>`<button class="option" name="q0" onclick="answerReview(0,'${o[0]}','${a[0]}',this)">${o[2]}</button>`).join('')}</div><div class="feedback" id="rf0"></div></div><div class="question"><p>2. Listen and choose the word.</p><button class="sound" onclick="speak('${b[0]}')">🔊 Play word</button><div class="word-options">${pickOptions(b,ws,3).map(o=>`<button class="option" name="q1" onclick="answerReview(1,'${o[0]}','${b[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf1"></div></div><div class="question"><p>3. Complete: ${sentence}</p><div class="word-options">${opts.map(o=>`<button class="option" name="q2" onclick="answerReview(2,'${o[0]}','${c[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf2"></div></div><div class="question"><p>4. Put these words in the correct order:</p><p class="scramble">${sentenceFor(d).split(' ').sort(()=>Math.random()-.5).join(' · ')}</p><input class="answer-input" id="reviewOrder" placeholder="Type the complete sentence"><button class="btn secondary" onclick="checkReviewOrder('${sentenceFor(d).replace(/'/g, "\\'")}')">Check sentence</button><div class="feedback" id="rf3"></div></div></div><button class="btn primary" style="margin-top:15px" onclick="finishReview()">Finish review 🏆</button><div class="feedback" id="reviewResult"></div>${sectionNextButton('Continue to Flashcards →')}</div>`;return;
+ }
+ let a=ws[0],b=ws[1],c=ws[2],d=ws[3];let para=`${a[0]} is an important term in this topic. We also learned about _____. These words help us describe the subject more clearly.`;let opts=pickOptions(b,ws,3);
+ el.innerHTML=`<div class="activity"><h3>⭐ Review · Professional Challenge</h3><p class="muted">Apply your vocabulary in a paragraph, complete a sentence and understand spoken English.</p><div class="review-list"><div class="question"><p>1. Complete the paragraph:</p><p class="review-paragraph">${para}</p><div class="word-options">${opts.map(o=>`<button class="option" name="q0" onclick="answerReview(0,'${o[0]}','${b[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf0"></div></div><div class="question"><p>2. Choose the word that best completes this sentence:</p><p>${sentenceFor(c).replace(c[0],'_____')}</p><div class="word-options">${pickOptions(c,ws,3).map(o=>`<button class="option" name="q1" onclick="answerReview(1,'${o[0]}','${c[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf1"></div></div><div class="question"><p>3. Listening comprehension: listen and choose the word you hear.</p><button class="sound" onclick="speak('${d[0]}')">🔊 Play audio</button><div class="word-options">${pickOptions(d,ws,3).map(o=>`<button class="option" name="q2" onclick="answerReview(2,'${o[0]}','${d[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf2"></div></div><div class="question"><p>4. Vocabulary application: which sentence uses “${a[0]}” correctly?</p><div class="word-options">${[{v:`${a[0]} is an important word in this topic.`,ok:true},{v:`I ${a[0]} yesterday quickly.`,ok:false},{v:`The ${a[0]} are blue happiness.`,ok:false}].sort(()=>Math.random()-.5).map((o,i)=>`<button class="option" name="q3" onclick="answerReview(${3},'${o.ok?'yes':'no'}','yes',this)">${o.v}</button>`).join('')}</div><div class="feedback" id="rf3"></div></div></div><button class="btn primary" style="margin-top:15px" onclick="finishReview()">Finish review 🏆</button><div class="feedback" id="reviewResult"></div>${sectionNextButton('Continue to Flashcards →')}</div>`;
+}
+function answerReview(i,choice,correct,btn){document.querySelectorAll(`[name="q${i}"]`).forEach(b=>b.classList.remove('selected'));btn.classList.add('selected');reviewAnswers[i]=choice===correct;let f=document.getElementById('rf'+i);f.textContent=choice===correct?'Correct! ⭐':'Try again!';f.className='feedback '+(choice===correct?'good':'bad')}
+function checkReviewOrder(answer){let v=document.getElementById('reviewOrder').value.trim().toLowerCase().replace(/[.!?]/g,'').replace(/\s+/g,' '),target=answer.toLowerCase().replace(/[.!?]/g,'').replace(/\s+/g,' '),f=document.getElementById('rf3');reviewAnswers[3]=v===target;f.textContent=reviewAnswers[3]?'Perfect sentence order! ⭐':'Check the word order and try again.';f.className='feedback '+(reviewAnswers[3]?'good':'bad')}
+function finishReview(){let total=currentLevel==='Basic'?4:4,n=Object.values(reviewAnswers).filter(Boolean).length;let f=document.getElementById('reviewResult');f.textContent=`You got ${n} out of ${total} correct! ${n===total?'Amazing work! 🎉':'Keep practising. You can do it! 💗'}`;f.className='feedback '+(n>=3?'good':'bad');if(n>=3)completeUnit();progress.stars+=n;save()}
+function completeUnit(){let key=currentLevel+'-'+currentUnit.id;if(!progress.completed[key]){progress.completed[key]=true;progress.stars+=1;save();renderHome()}}
+function renderUnitFlash(el){el.innerHTML=`<div class="activity"><h3>🃏 Quick flashcards · ${currentUnit.name}</h3><div class="flashcard" onclick="flipUnitFlashcard()"><div class="emoji" id="unitFlashEmoji">${words()[0][3]}</div><h3 id="unitFlashWord">${words()[0][0]}</h3><p id="unitFlashMeaning">Tap to reveal the meaning</p></div><div class="flash-actions"><button class="btn secondary" onclick="unitFlashMove(-1)">← Previous</button><button class="btn primary" onclick="flipUnitFlashcard()">Flip card 🔄</button><button class="btn secondary" onclick="unitFlashMove(1)">Next →</button></div>${sectionNextButton('Finish Unit · Next Unit →')}</div>`;flashIndex=0;flashFlipped=false}
+function unitFlashMove(n){flashIndex=(flashIndex+n+words().length)%words().length;flashFlipped=false;let w=words()[flashIndex];document.getElementById('unitFlashEmoji').textContent=w[3];document.getElementById('unitFlashWord').textContent=w[0];document.getElementById('unitFlashMeaning').textContent='Tap to reveal the meaning'}
+function flipFlashcard(){let ws=flashWords(),w=ws[flashIndex%ws.length];flashFlipped=!flashFlipped;document.getElementById('flashCard').innerHTML=flashFlipped?`<div class="emoji">${w[3]}</div><h3>${w[0]}</h3><p>${w[2]}</p>`:`<div class="emoji">${w[3]}</div><h3>${w[0]}</h3><p>Tap to see the meaning</p>`}
+function flipUnitFlashcard(){let w=words()[flashIndex%words().length];flashFlipped=!flashFlipped;document.getElementById('unitFlashMeaning').textContent=flashFlipped?w[2]:'Tap to reveal the meaning'}
+function initFlash(){let sel=document.getElementById('flashUnit');if(!sel.options.length)sel.innerHTML=topics.map(t=>`<option value="${t.id}">${t.name}</option>`).join('');renderFlashcard()}
+function flashWords(){let t=topics.find(x=>x.id===document.getElementById('flashUnit').value)||topics[0],l=document.getElementById('flashLevel').value;return t.words[l]}
+function renderFlashcard(){flashIndex=0;flashFlipped=false;let w=flashWords()[0];document.getElementById('flashCard').innerHTML=`<div class="emoji">${w[3]}</div><h3>${w[0]}</h3><p>Tap to see the meaning</p>`;document.getElementById('flashCount').textContent=`Card 1 of ${flashWords().length}`}
+function prevFlash(){flashIndex=(flashIndex-1+flashWords().length)%flashWords().length;updateFlash()}
+function nextFlash(){flashIndex=(flashIndex+1)%flashWords().length;updateFlash()}
+function updateFlash(){flashFlipped=false;let w=flashWords()[flashIndex];document.getElementById('flashCard').innerHTML=`<div class="emoji">${w[3]}</div><h3>${w[0]}</h3><p>Tap to see the meaning</p>`;document.getElementById('flashCount').textContent=`Card ${flashIndex+1} of ${flashWords().length}`}
+function speakFlash(){speak(flashWords()[flashIndex][0])}
+function speak(word){if(!('speechSynthesis'in window)){alert('Audio pronunciation is not supported in this browser.');return}let started=false;function say(){if(started)return;started=true;speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(word);u.lang='en-US';u.rate=.82;let voices=speechSynthesis.getVoices();let female=voices.find(v=>/en[-_]US/i.test(v.lang)&&/(female|samantha|ava|aria|jenny|zira|susan|karen|victoria|google us english)/i.test(v.name))||voices.find(v=>/^en/i.test(v.lang)&&/(female|samantha|ava|aria|jenny|zira|susan|karen|victoria)/i.test(v.name));if(female)u.voice=female;speechSynthesis.speak(u)}if(speechSynthesis.getVoices().length){say()}else{speechSynthesis.onvoiceschanged=()=>{speechSynthesis.onvoiceschanged=null;say()};setTimeout(()=>{if(speechSynthesis.getVoices().length)say()},700)}}
+function renderProgress(){let completed=Object.keys(progress.completed).length;let wordsDone=Object.keys(progress.words).length;document.getElementById('statUnits').textContent=completed;document.getElementById('statWords').textContent=wordsDone;document.getElementById('statStars').textContent='⭐ '+progress.stars;document.getElementById('progressList').innerHTML=levels.map(l=>`<h4>${l.icon} ${l.name}</h4>`+topics.map(t=>{let done=progress.completed[l.name+'-'+t.id];return `<div style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)"><span>${t.emoji} ${t.name}</span><strong style="color:${done?'#26965d':'#9aa2b4'}">${done?'✓ Completed':'Not completed yet'}</strong></div>`}).join('')).join('')}
+
+/* ===== Functional and learning-content upgrades ===== */
+const vocabularyImages = {
+  'Rabbit': "rabbit.jpg",
+  'Dolphin': "dolphin.jpg",
+  'Elephant': "elephant.jpg",
+  'Giraffe': "giraffe.jpg",
+  'Kangaroo': "kangaroo.jpg",
+  'Penguin': "penguin.jpg",
+  'Crocodile': "crocodile.jpg",
+  'Butterfly': "butterfly.jpg",
+  'Vegetable': "vegetable.jpg",
+  'Breakfast': "breakfast.jpg",
+  'Delicious': "delicious.jpg",
+  'Ingredient': "ingredient.jpg",
+  'Seafood': "seafood.jpg",
+  'Dessert': "dessert.jpg",
+  'Spicy': "spicy.jpg",
+  'Recipe': "recipe.jpg",
+  'Purple': "purple.jpg",
+  'Orange': "orange.jpg",
+  'Silver': "silver.jpg",
+  'Golden': "golden.jpg",
+  'Beige': "beige.jpg",
+  'Navy': "navy.jpg",
+  'Lavender': "lavender.jpg",
+  'Coral': "coral.jpg",
+  'Grandparents': "grandparents.jpg",
+  'Cousin': "cousin.jpg",
+  'Relative': "relative.jpg",
+  'Only child': "only-child.jpg",
+  'Aunt': "aunt.jpg",
+  'Uncle': "uncle.jpg",
+  'Niece': "niece.jpg",
+  'Nephew': "nephew.jpg"
+};
+function imageForTopic(w){
+ // Replace each JPG in content with your own matching photo.
+ const word = String(w && w[0] || '').trim();
+ return vocabularyImages[word] || 'rabbit.jpg';
+}
+function exampleSentence(w){
+ const key=w[0].toLowerCase();
+ const examples={
+  Rabbit:'The rabbit is eating a fresh carrot.', Dolphin:'A dolphin swims quickly through the ocean.',
+  Elephant:'The elephant uses its trunk to pick up food.', Giraffe:'The giraffe reaches leaves high in the tree.',
+  Kangaroo:'A kangaroo carries its baby in a pouch.', Penguin:'The penguin waddles across the ice.',
+  Crocodile:'The crocodile rests near the riverbank.', Butterfly:'A butterfly lands gently on a flower.',
+  Vegetable:'We should eat vegetables every day.', Breakfast:'I have breakfast before going to school.',
+  Delicious:'The vegetable soup tastes delicious.', Ingredient:'Carrots are an ingredient in this soup.',
+  Seafood:'My family enjoys fresh seafood.', Dessert:'Fruit salad is a healthy dessert.',
+  Spicy:'This curry is too spicy for me.', Recipe:'The recipe tells us how to make a cake.',
+  Purple:'The purple kite is flying high.', Orange:'She is wearing an orange dress.',
+  Silver:'The silver bell shines in the sunlight.', Golden:'The golden star is on the poster.',
+  Beige:'The teddy bear is beige.', Navy:'His school bag is navy blue.',
+  Lavender:'The lavender flowers smell lovely.', Coral:'Coral reefs are home to many fish.',
+  Grandparents:'My grandparents tell me wonderful stories.', Cousin:'My cousin and I play badminton.',
+  Relative:'We visit a relative during the holiday.', Aunt:'My aunt grows flowers in her garden.',
+  Uncle:'My uncle teaches me to ride a bicycle.', Niece:'His niece is learning to read.',
+  Nephew:'My nephew likes building toy cars.'
+ };
+ return examples[w[0]] || (currentUnit.id==='animals'?`The ${key} lives in a special habitat.`:
+ currentUnit.id==='food'?`We can use ${key} when preparing a meal.`:
+ currentUnit.id==='colors'?`This ${key} shade makes the picture beautiful.`:
+ `My family uses the word ${key} when talking about relatives.`);
+}
+function renderSentenceCompletion(el){
+ const ws=words(),w=ws[wordIndex%ws.length],sentence=sentenceFor(w);
+ const safe=sentence.replace(new RegExp(w[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'i'),'_____');
+ const opts=pickOptions(w,ws,4);
+ const photo=imageForTopic(w);
+ el.innerHTML=`<div class="activity"><h3>📝 Practice 2 · Sentence Completion</h3>
+ <p class="muted">Read the sentence and choose the word that best completes it.</p>
+ <div class="image-prompt"><div class="question"><p>${safe}</p></div><img class="context-photo" src="${photo}" alt="${w[0]}" loading="eager" decoding="async" referrerpolicy="no-referrer"></div>
+ <div class="word-options">${opts.map(o=>`<button class="option" onclick="checkSentence('${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div>
+ <div class="feedback" id="sentenceFeedback"></div><p class="muted">Question ${wordIndex+1} of ${ws.length}</p>
+ <button class="btn secondary" onclick="nextSentence()">Next sentence →</button>
+ ${sectionNextButton('Continue to Review →')}</div>`;
+}
+function renderPractice1(el){
+ if(currentLevel==='Professional'){
+  let i=window.proChallengeIndex||0,w=words()[i%words().length],opts=pickOptions(w,words(),4);
+  el.innerHTML=`<div class="activity"><h3>🖼️ Practice 1 · Picture & Word Challenge</h3><p class="muted">Use the topic photograph and vocabulary clues to identify the best word.</p>
+  <img class="prof-photo" src="${imageForTopic(w)}" alt="Real photograph about ${w[0]}" loading="lazy">
+  <div class="question"><p>Which vocabulary word best connects with this ${currentUnit.name.toLowerCase()} scene?</p><p class="muted">Clue: ${w[2]}</p></div>
+  <div class="word-options" style="justify-content:center">${opts.map(o=>`<button class="option" onclick="checkProPicture('${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div>
+  <div class="feedback" id="proPictureFeedback"></div><p class="muted" style="text-align:center">Challenge ${i+1} of ${words().length}</p>
+  <button class="btn secondary" onclick="nextProPicture()">Next picture challenge →</button>${sectionNextButton('Continue to Practice 2 →')}</div>`;
+  return;
+ }
+ if(currentLevel==='Basic'){
+  let order=[...words()].sort((a,b)=>a[0].localeCompare(b[0])),meanings=[...words()].sort(()=>Math.random()-.5);
+  el.innerHTML=`<div class="activity"><h3>🎯 Practice 1 · Matching Picture Game</h3><p class="muted">Choose a picture/word, then choose its Vietnamese meaning.</p><div class="match-grid"><div class="match-col">${order.map((w,i)=>`<button class="match-item" id="mw${i}" onclick="pickMatch('w',${i})">${w[3]} ${w[0]}</button>`).join('')}</div><div class="match-col">${meanings.map((w,i)=>`<button class="match-item" id="mm${i}" onclick="pickMatch('m',${i})">${w[2]}</button>`).join('')}</div></div><div class="feedback" id="matchFeedback"></div><button class="btn secondary" onclick="renderPractice1(document.getElementById('lessonContent'))">↻ Mix again</button>${sectionNextButton('Continue to Practice 2 →')}</div>`;
+  window.matchMeanings=meanings;window.matchWords=order;window.matchDone=[];return;
+ }
+ let ws=words(),w=ws[wordIndex%ws.length],letters=w[0].replace(/[^a-z]/gi,'').split('').sort(()=>Math.random()-.5);
+ el.innerHTML=`<div class="activity"><h3>🔤 Practice 1 · Spelling Challenge</h3><p class="muted">Use the clue and arrange the letters to spell the English word correctly.</p><p class="meaning">${w[2]}</p><div class="scramble">${letters.join(' · ')}</div><div style="text-align:center"><input class="answer-input" id="spellingAnswer" placeholder="Type the correct word"><div style="margin-top:13px"><button class="btn primary" onclick="checkSpelling('${w[0]}')">Check answer</button> <button class="btn secondary" onclick="speak('${w[0]}')">🔊 Listen</button></div></div><div class="feedback" id="spellingFeedback"></div><button class="btn secondary" onclick="nextSpelling()">Next word →</button>${sectionNextButton('Continue to Practice 2 →')}</div>`;
+}
+function renderListeningQuiz(el){
+ const ws=words(),w=ws[wordIndex%ws.length],opts=pickOptions(w,ws,4),sentence=sentenceFor(w);
+ window.currentListenAnswer=w[0];window.currentListenSentence=sentence;
+ el.innerHTML=`<div class="activity"><h3>🎧 Practice 2 · Listening & Quiz</h3>
+ <p class="muted">Listen carefully to the sentence, then choose the vocabulary word you hear.</p>
+ <div class="listen-card"><div class="listen-icon">🎧</div>
+ <button class="btn primary" onclick="speak(window.currentListenSentence)">▶ Play audio</button>
+ <p class="muted">Listen carefully. You can play the audio again before choosing.</p></div>
+ <div class="word-options" style="justify-content:center">${opts.map(o=>`<button class="option" onclick="checkListening('${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div>
+ <div class="feedback" id="listenFeedback"></div><p class="muted">Listening ${wordIndex+1} of ${ws.length}</p>
+ <button class="btn secondary" onclick="nextListening()">Next listening →</button>${sectionNextButton('Continue to Review →')}</div>`;
+}
+function flashMarkup(w,flipped){
+ return `<div class="flash-inner"><div class="flash-face front"><div class="emoji">${w[3]}</div><h3>${w[0]}</h3><p>English vocabulary</p><p class="flash-hint">Tap the card to flip ✨</p></div><div class="flash-face back"><div class="emoji">${w[3]}</div><h3>${w[2]}</h3><p class="ipa">${w[1]}</p><button class="sound" onclick="event.stopPropagation();speak('${w[0].replace(/'/g,"\\'")}')">🔊 Listen to pronunciation</button><p class="flash-hint">${w[0]}</p></div></div>`;
+}
+function flipFlashcard(){flashFlipped=!flashFlipped;document.getElementById('flashCard').classList.toggle('is-flipped',flashFlipped)}
+function updateFlash(){flashFlipped=false;let card=document.getElementById('flashCard'),w=flashWords()[flashIndex];card.classList.remove('is-flipped');card.innerHTML=flashMarkup(w,false);document.getElementById('flashCount').textContent=`Card ${flashIndex+1} of ${flashWords().length}`}
+function renderFlashcard(){flashIndex=0;flashFlipped=false;let card=document.getElementById('flashCard'),w=flashWords()[0];card.classList.remove('is-flipped');card.innerHTML=flashMarkup(w,false);document.getElementById('flashCount').textContent=`Card 1 of ${flashWords().length}`}
+function renderUnitFlash(el){
+ flashIndex=0;flashFlipped=false;let w=words()[0];
+ el.innerHTML=`<div class="activity"><h3>🃏 3D Flashcards · ${currentUnit.name}</h3><p class="muted">Tap the card or use the button to flip it and reveal the meaning.</p><div class="flashcard" id="unitFlashCard" onclick="flipUnitFlashcard()">${flashMarkup(w,false)}</div><div class="flash-actions"><button class="btn secondary" onclick="unitFlashMove(-1)">← Previous</button><button class="btn primary" onclick="flipUnitFlashcard()">Flip card 🔄</button><button class="btn secondary" onclick="unitFlashMove(1)">Next →</button><button class="btn secondary" onclick="speak(words()[flashIndex][0])">🔊 Listen</button></div><p class="muted" id="unitFlashCount" style="text-align:center">Card 1 of ${words().length}</p>${sectionNextButton('Finish Unit · Next Unit →')}</div>`;
+}
+function unitFlashMove(n){flashIndex=(flashIndex+n+words().length)%words().length;flashFlipped=false;let card=document.getElementById('unitFlashCard');card.classList.remove('is-flipped');card.innerHTML=flashMarkup(words()[flashIndex],false);document.getElementById('unitFlashCount').textContent=`Card ${flashIndex+1} of ${words().length}`}
+function flipUnitFlashcard(){flashFlipped=!flashFlipped;document.getElementById('unitFlashCard').classList.toggle('is-flipped',flashFlipped)}
+function finishReview(){
+ const total=4,n=Object.values(reviewAnswers).filter(Boolean).length;
+ let f=document.getElementById('reviewResult');if(!f)return;
+ f.textContent=`You got ${n} out of ${total} correct! ${n===total?'Amazing work! 🎉':'Keep practising. You can do it! 💗'}`;
+ f.className='feedback '+(n>=3?'good':'bad');
+ const key=currentLevel+'-'+currentUnit.id;
+ progress.reviewScores=progress.reviewScores||{};
+ progress.reviewScores[key]=Math.max(progress.reviewScores[key]||0,Math.round(n/total*100));
+ if(n>=3)completeUnit();
+ progress.stars=(progress.stars||0)+n;save();
+}
+function renderProgress(){
+ let completed=Object.keys(progress.completed||{}).length,wordsDone=Object.keys(progress.words||{}).length,totalUnits=levels.length*topics.length;
+ document.getElementById('statUnits').textContent=completed;
+ document.getElementById('statWords').textContent=wordsDone;
+ document.getElementById('statStars').textContent='⭐ '+(progress.stars||0);
+ let scores=progress.reviewScores||{},avg=Object.values(scores);
+ let pct=Math.round(completed/totalUnits*100);
+ document.getElementById('progressList').innerHTML=`<div class="stat" style="margin:12px 0;text-align:left"><strong>${pct}%</strong><span>Overall unit completion</span><div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div><p class="muted">Review average: ${avg.length?Math.round(avg.reduce((a,b)=>a+b,0)/avg.length):0}% · ${avg.length} review(s) recorded</p></div>`+
+ levels.map(l=>`<h4>${l.icon} ${l.name}</h4>`+topics.map(t=>{let key=l.name+'-'+t.id,done=progress.completed[key],score=scores[key];return `<div style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)"><span>${t.emoji} ${t.name}</span><strong style="color:${done?'#26965d':'#9b82a8'}">${done?'✓ Completed':score!==undefined?'Review: '+score+'%':'Not completed yet'}</strong></div>`}).join('')).join('');
+}
+function speak(word){
+ if(!('speechSynthesis'in window)){alert('Audio pronunciation is not supported in this browser.');return}
+ speechSynthesis.cancel();
+ const utterance=new SpeechSynthesisUtterance(String(word));
+ utterance.lang='en-US';utterance.rate=.88;utterance.pitch=1;utterance.volume=1;
+ const voices=speechSynthesis.getVoices();
+ const preferred=voices.find(v=>/^en-US$/i.test(v.lang)&&/(aria|jenny|samantha|ava|zira|google us english|microsoft)/i.test(v.name))
+  ||voices.find(v=>/^en-US$/i.test(v.lang))||voices.find(v=>/^en/i.test(v.lang));
+ if(preferred)utterance.voice=preferred;
+ speechSynthesis.speak(utterance);
+}
+
+renderHome();
+</script>
+</body></html>
