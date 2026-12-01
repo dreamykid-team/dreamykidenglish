@@ -100,6 +100,60 @@ body,button,input,select,textarea{font-family:Arial,"Segoe UI",Tahoma,sans-serif
 .unit-pic img{object-fit:cover;object-position:50% 45%;transform:scale(1.05)}
 @media(max-width:560px){.context-photo{height:180px;min-height:180px;transform:translateY(4px) scale(1.04)}}
 
+
+/* ===== Grade-first learning map: keeps the original Dreamy Kid pink look ===== */
+.grade-grid{grid-template-columns:repeat(5,1fr)!important}
+.grade-card{background:linear-gradient(145deg,#fff,#fff1f7)!important;text-align:center}
+.grade-card:nth-child(2){background:linear-gradient(145deg,#fff,#fff5dc)!important}
+.grade-card:nth-child(3){background:linear-gradient(145deg,#fff,#eefaff)!important}
+.grade-card:nth-child(4){background:linear-gradient(145deg,#fff,#f0edff)!important}
+.grade-card:nth-child(5){background:linear-gradient(145deg,#fff,#fdf0ff)!important}
+.grade-card .level-icon{margin:auto}
+.grade-card h3{color:#a52f6b}
+.path-card{min-height:180px}
+.path-card h3{color:#a52f6b}
+.path-card p{min-height:52px}
+.mini-score{display:inline-block;margin-top:8px;padding:5px 9px;border-radius:999px;background:#fff0f5;color:#a52f6b;font-size:.78rem;font-weight:850}
+.grade-badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#fff0f5;color:#a52f6b;font-size:.78rem;font-weight:850;margin-bottom:8px}
+.activity-card{padding:18px;border-radius:20px;background:linear-gradient(145deg,#fff,#fff7fb);box-shadow:0 8px 22px rgba(111,105,145,.08)}
+.big-test-question{padding:17px;border-radius:17px;background:#fff8fc;margin:12px 0}
+.big-test-options{display:flex;gap:9px;flex-wrap:wrap}
+@media(max-width:900px){.grade-grid{grid-template-columns:repeat(3,1fr)!important}}
+@media(max-width:560px){.grade-grid{grid-template-columns:repeat(2,1fr)!important}.grade-card{padding:15px 10px}.path-card{min-height:auto}}
+
+/* ===== Cute grade + learning path cards ===== */
+.grade-grid{grid-template-columns:repeat(5,1fr);gap:18px}
+.grade-card{padding:20px 16px 22px;text-align:center;border-radius:28px;min-height:330px;background:linear-gradient(180deg,#fff 0%,var(--grade-soft,#fff5f8) 100%);border:1px solid #f1e8ee;box-shadow:0 12px 28px #8c789015}
+.grade-card:before{content:"✦";position:absolute;left:13px;top:12px;color:var(--grade-accent,#e97da0);font-size:15px;opacity:.7}
+.grade-card:after{width:92px;height:92px;right:-26px;top:-25px;background:var(--grade-tint,#ffddea);opacity:.8}
+.grade-card .level-icon{width:74px;height:74px;margin:2px auto 12px;border:0;box-shadow:none;background:var(--grade-tint,#ffeaf2);border-radius:24px;font-size:38px}
+.grade-card .grade-badge{position:relative;z-index:2;display:inline-block;background:rgba(255,255,255,.82);color:var(--grade-accent,#a33b67);padding:7px 11px;border-radius:999px;font-size:.75rem;font-weight:900;line-height:1.25}
+.grade-card h3{color:#a33b67;margin:17px 0 8px;font-size:1.3rem}
+.grade-card p{font-size:.91rem;line-height:1.55;min-height:70px}
+.grade-card small{color:var(--grade-accent,#a33b67);font-size:.86rem;margin-top:10px}
+.path-grid{grid-template-columns:repeat(3,1fr);gap:20px}
+.path-card{min-height:0;padding:22px;border-radius:25px;background:linear-gradient(145deg,#fff,var(--path-soft,#fff1f7));border:0;box-shadow:0 10px 28px rgba(111,105,145,.10)!important}
+.path-card:after{width:120px;height:120px;right:-35px;top:-40px;background:var(--tint)}
+.path-card .level-icon{width:64px;height:64px;border-radius:20px;background:linear-gradient(145deg,#fff,var(--tint));border:2px solid var(--ink);display:grid;place-items:center;font-size:37px;box-shadow:3px 4px 0 var(--ink),inset 0 2px 5px #ffffffaa;margin-bottom:0}
+.path-card h3{font-size:1.25rem;color:var(--accent);margin:16px 0 6px}
+.path-card p{font-size:.94rem;line-height:1.55;max-width:none;min-height:0}
+.path-card small{font-size:.92rem;color:var(--accent);margin-top:15px}.path-card small:before{content:""}
+.path-card:nth-child(2){--path-soft:#eaf7ff}
+.path-card:nth-child(3){--path-soft:#f1eaff}
+.grade-card:nth-child(1){--grade-tint:#ffddeb;--grade-soft:#fff5f8;--grade-accent:#a13d68}
+.grade-card:nth-child(2){--grade-tint:#ffe8b9;--grade-soft:#fffaf0;--grade-accent:#a86c18}
+.grade-card:nth-child(3){--grade-tint:#dff5e8;--grade-soft:#f6fffa;--grade-accent:#3d8060}
+.grade-card:nth-child(4){--grade-tint:#e5e0ff;--grade-soft:#faf9ff;--grade-accent:#725aa6}
+.grade-card:nth-child(5){--grade-tint:#ffe1ee;--grade-soft:#fff7fb;--grade-accent:#a33b67}
+.grade-card:hover,.path-card:hover{transform:translateY(-6px)}
+.path-intro{display:inline-flex;align-items:center;gap:8px;background:#fff0c9;color:#9a6b16;padding:8px 13px;border-radius:999px;font-size:.82rem;font-weight:900;margin-bottom:10px}
+.review-level-note{display:flex;align-items:center;gap:10px;background:#fff7fa;border:1px solid #f6dce7;border-radius:18px;padding:12px 15px;margin-bottom:15px;color:#596780;line-height:1.5}
+.review-level-note .note-icon{font-size:25px}
+@media(max-width:1050px){.grade-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:800px){.grade-grid,.path-grid{grid-template-columns:1fr}.grade-card{min-height:auto}.grade-card p{min-height:0}.path-card{min-height:auto}.path-card p{min-height:0}}
+
+
+.dk-review-picture{font-size:3.8rem;text-align:center;margin:8px 0 14px}.activity-actions{display:flex;justify-content:center;margin:12px 0}.picture-option{min-width:105px;min-height:100px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}.picture-option small{font-size:.85rem}#dkPracticeOptions .option:disabled,[data-review-q]:disabled,[data-q]:disabled{opacity:.82;cursor:default}
 </style>
 </head>
 <body>
@@ -108,7 +162,7 @@ body,button,input,select,textarea{font-family:Arial,"Segoe UI",Tahoma,sans-serif
 <a class="brand" href="#" onclick="showPage('home');return false"><span class="brand-mark">☁️</span><span>Dreamy Kid</span></a>
 <nav class="navlinks" id="navlinks">
 <button class="active" data-page="home" onclick="showPage('home')">🏠 Home</button>
-<button data-page="levels" onclick="showPage('levels')">🌈 Levels</button>
+<button data-page="levels" onclick="showPage('levels')">🌈 Grade</button>
 <button data-page="flashcards" onclick="showPage('flashcards')">🃏 Flashcards</button>
 <button data-page="progress" onclick="showPage('progress')">🏆 Progress</button>
 <button data-page="about" onclick="showPage('about')">💛 About</button>
@@ -120,9 +174,30 @@ body,button,input,select,textarea{font-family:Arial,"Segoe UI",Tahoma,sans-serif
 <div class="section"><div class="section-head"><div><h2>Choose your adventure 🌈</h2><p>Three levels, one exciting learning journey.</p></div></div><div class="levels" id="homeLevels"></div></div>
 <div class="section"><div class="section-head"><div><h2>Explore our Units 📚</h2><p>Learn about the world, one topic at a time.</p></div><button class="btn secondary" onclick="showPage('levels')">See all units →</button></div><div class="unit-grid" id="homeUnits"></div></div>
 </section>
-<section id="levelsPage" class="hidden section"><div id="levelPicker"><div class="section-head"><div><h2>Choose your level 🌈</h2><p>Start with a level that matches your English skills.</p></div></div><div class="levels" id="levelCards"></div></div><div id="unitPicker" class="hidden" style="margin-top:12px"><div class="crumb"><button onclick="backToLevels()">← All Levels</button> / <span id="selectedLevelName"></span></div><div class="section-head"><div><h2 id="unitsHeading">Choose a Unit 📚</h2><p>Explore the topics and start learning!</p></div></div><div class="unit-grid" id="levelUnits"></div></div></section>
+<section id="levelsPage" class="hidden section">
+<div id="levelPicker">
+  <div class="section-head"><div><span class="path-intro">🌈 Find your happy learning place!</span><h2>Choose your Grade 🎒</h2><p>Pick your grade and let’s make English fun, step by step!</p></div></div>
+  <div class="levels grade-grid" id="levelCards"></div>
+</div>
+<div id="gradePathPicker" class="hidden" style="margin-top:12px">
+  <div class="crumb"><button onclick="backToGrades()">← All Grades</button> / <span id="selectedGradeName"></span></div>
+  <div class="section-head"><div><h2>Choose your Level 🌈</h2><p>Each path helps you learn in a different way.</p></div></div>
+  <div class="levels" id="pathCards"></div>
+</div>
+<div id="unitPicker" class="hidden" style="margin-top:12px">
+  <div class="crumb"><button onclick="backToPaths()">← Levels</button> / <span id="selectedGradeForUnits"></span> / <span id="selectedLevelName"></span></div>
+  <div class="section-head"><div><h2 id="unitsHeading">Choose a Unit 📚</h2><p>Learn, practise and complete a mini test for every topic.</p></div></div>
+  <div class="unit-grid" id="levelUnits"></div>
+  <div class="panel" style="margin-top:18px;background:linear-gradient(145deg,#fff,#fff5f9)">
+    <h3 style="margin-top:0">🏆 Big Mini Test</h3>
+    <p class="muted">Finish the 4 units and try a mixed test for this grade and level.</p>
+    <button class="btn primary" onclick="startBigTest()">Take Big Mini Test →</button>
+    <span id="bigTestBest" class="muted" style="margin-left:10px"></span>
+  </div>
+</div>
+</section>
 <section id="lessonPage" class="hidden section"><div class="crumb"><button onclick="showPage('levels')">Levels</button> / <span id="crumbLevel"></span> / <span id="crumbUnit"></span></div><div class="panel"><div class="lesson-title"><h2 id="lessonHeading">Unit</h2><span class="pill" id="lessonLevel"></span></div><div class="tabs" id="lessonTabs"></div><div id="lessonContent"></div></div></section>
-<section id="flashcardsPage" class="hidden section"><div class="section-head"><div><h2>Flashcard Garden 🃏</h2><p>Flip a card, say the word and remember it!</p></div></div><div class="panel"><div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><label for="flashUnit"><strong>Choose a topic:</strong></label><select id="flashUnit" class="answer-input" style="max-width:240px" onchange="renderFlashcard()"></select><label for="flashLevel"><strong>Level:</strong></label><select id="flashLevel" class="answer-input" style="max-width:200px" onchange="renderFlashcard()"><option>Basic</option><option>Advanced</option><option>Professional</option></select></div><div class="flashcard" onclick="flipFlashcard()" id="flashCard"><div class="emoji">🐶</div><h3>Dog</h3><p>Tap to see the meaning</p></div><div class="flash-actions"><button class="btn secondary" onclick="prevFlash()">← Previous</button><button class="btn primary" onclick="flipFlashcard()">Flip card 🔄</button><button class="btn secondary" onclick="nextFlash()">Next →</button><button class="btn secondary" onclick="speakFlash()">🔊 Listen</button></div><p class="muted" style="text-align:center" id="flashCount"></p></div></section>
+<section id="flashcardsPage" class="hidden section"><div class="section-head"><div><h2>Flashcard Garden 🃏</h2><p>Flip a card, say the word and remember it!</p></div></div><div class="panel"><div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><label for="flashGrade"><strong>Grade:</strong></label><select id="flashGrade" class="answer-input" style="max-width:180px" onchange="renderFlashcard()"><option>Grade 1</option><option>Grade 2</option><option>Grade 3</option><option>Grade 4</option><option>Grade 5</option></select><label for="flashLevel"><strong>Level:</strong></label><select id="flashLevel" class="answer-input" style="max-width:200px" onchange="renderFlashcard()"><option>Learn</option><option>Explore</option><option>Challenge</option></select><label for="flashUnit"><strong>Topic:</strong></label><select id="flashUnit" class="answer-input" style="max-width:220px" onchange="renderFlashcard()"></select></div><div class="flashcard" onclick="flipFlashcard()" id="flashCard"><div class="emoji">🐶</div><h3>Dog</h3><p>Tap to see the meaning</p></div><div class="flash-actions"><button class="btn secondary" onclick="prevFlash()">← Previous</button><button class="btn primary" onclick="flipFlashcard()">Flip card 🔄</button><button class="btn secondary" onclick="nextFlash()">Next →</button><button class="btn secondary" onclick="speakFlash()">🔊 Listen</button></div><p class="muted" style="text-align:center" id="flashCount"></p></div></section>
 <section id="progressPage" class="hidden section"><div class="section-head"><div><h2>My learning journey 🏆</h2><p>Every little step is progress!</p></div></div><div class="panel"><div class="stats"><div class="stat"><strong id="statUnits">0</strong><span>Units completed</span></div><div class="stat"><strong id="statWords">0</strong><span>Words explored</span></div><div class="stat"><strong id="statStars">⭐ 0</strong><span>Stars earned</span></div></div><h3 style="margin-top:25px">Your Unit progress</h3><div id="progressList"></div><p class="notice" style="margin-top:20px">Your learning progress is saved on this device. If you use another device or browser, progress may not transfer automatically.</p></div></section>
 <section id="aboutPage" class="hidden section"><div class="panel" style="text-align:center;padding:38px"><div style="font-size:65px">☁️🐻⭐</div><h2>About Dreamy Kid</h2><p class="muted" style="max-width:650px;margin:12px auto;line-height:1.8">Dreamy Kid is a friendly English-learning space designed for young learners. Children can explore vocabulary, practise through simple games and review what they have learned in a fun and encouraging environment.</p><div class="notice" style="max-width:650px;margin:22px auto">Learn at your own pace. Make mistakes, try again and celebrate every success!</div><button class="btn primary" onclick="showPage('levels')">Let's learn! 🚀</button></div></section>
 </main>
@@ -147,7 +222,33 @@ const topics=[
  Professional:[['Generation','/ˌdʒenəˈreɪʃən/','Thế hệ','👨‍👩‍👧‍👦'],['Relationship','/rɪˈleɪʃənʃɪp/','Mối quan hệ','💞'],['Responsible','/rɪˈspɒnsəbəl/','Có trách nhiệm','🤝'],['Supportive','/səˈpɔːtɪv/','Hay hỗ trợ','💗'],['Ancestor','/ˈænsestə/','Tổ tiên','👴'],['Sibling','/ˈsɪblɪŋ/','Anh chị em ruột','👫'],['Household','/ˈhaʊshəʊld/','Hộ gia đình','🏠'],['Heritage','/ˈherɪtɪdʒ/','Di sản gia đình','🌳']] }}
 ];
 const levels=[{name:'Basic',icon:'🌱',color:'#9fe2c0',accent:'#38865f',desc:'Start with everyday words, pictures and simple games.'},{name:'Advanced',icon:'🚀',color:'#8ed8f8',accent:'#3986a9',desc:'Build vocabulary and use new words in sentences.'},{name:'Professional',icon:'🌟',color:'#b8a1f5',accent:'#7859b8',desc:'Challenge yourself with richer words and real contexts.'}];
-let currentLevel='Basic',currentUnit=topics[0],currentTab='Vocabulary',wordIndex=0,matchSelected=null,flashIndex=0,flashFlipped=false,reviewAnswers={};
+const gradeVocabulary={
+ animals:{
+  Grade1:[['Dog','/dɒɡ/','Con chó','🐶'],['Cat','/kæt/','Con mèo','🐱'],['Bird','/bɜːd/','Con chim','🐦'],['Fish','/fɪʃ/','Con cá','🐠'],['Duck','/dʌk/','Con vịt','🦆'],['Horse','/hɔːs/','Con ngựa','🐴'],['Rabbit','/ˈræbɪt/','Con thỏ','🐰'],['Lion','/ˈlaɪən/','Sư tử','🦁']],
+  Grade2:[['Puppy','/ˈpʌpi/','Chó con','🐶'],['Kitten','/ˈkɪtn/','Mèo con','🐱'],['Tail','/teɪl/','Cái đuôi','🐒'],['Wing','/wɪŋ/','Cánh','🪽'],['Fur','/fɜːr/','Lông thú','🦊'],['Big','/bɪɡ/','To','🐘'],['Small','/smɔːl/','Nhỏ','🐭'],['Baby','/ˈbeɪbi/','Con non','🐣']],
+  Grade3:[['Swim','/swɪm/','Bơi','🐬'],['Fly','/flaɪ/','Bay','🦅'],['Run','/rʌn/','Chạy','🐎'],['Jump','/dʒʌmp/','Nhảy','🐇'],['Climb','/klaɪm/','Leo trèo','🐒'],['Sleep','/sliːp/','Ngủ','🐱'],['Eat','/iːt/','Ăn','🐼'],['Hunt','/hʌnt/','Săn mồi','🦁']],
+  Grade4:[['Mammal','/ˈmæməl/','Động vật có vú','🐘'],['Reptile','/ˈreptaɪl/','Bò sát','🐊'],['Amphibian','/æmˈfɪbiən/','Động vật lưỡng cư','🐸'],['Insect','/ˈɪnsekt/','Côn trùng','🦋'],['Aquatic','/əˈkwætɪk/','Sống dưới nước','🐟'],['Wild','/waɪld/','Hoang dã','🐯'],['Domestic','/dəˈmestɪk/','Nuôi trong nhà','🐕'],['Nocturnal','/nɒkˈtɜːnl/','Hoạt động về đêm','🦉']],
+  Grade5:[['Species','/ˈspiːʃiːz/','Loài','🦊'],['Habitat','/ˈhæbɪtæt/','Môi trường sống','🌳'],['Predator','/ˈpredətə/','Động vật săn mồi','🐅'],['Prey','/preɪ/','Con mồi','🐇'],['Adaptation','/ˌædæpˈteɪʃən/','Sự thích nghi','🦎'],['Endangered','/ɪnˈdeɪndʒəd/','Có nguy cơ tuyệt chủng','🐼'],['Migration','/maɪˈɡreɪʃən/','Sự di cư','🦅'],['Biodiversity','/ˌbaɪəʊdaɪˈvɜːsəti/','Đa dạng sinh học','🌍']]},
+ food:{
+  Grade1:[['Apple','/ˈæpəl/','Quả táo','🍎'],['Banana','/bəˈnɑːnə/','Quả chuối','🍌'],['Bread','/bred/','Bánh mì','🍞'],['Milk','/mɪlk/','Sữa','🥛'],['Rice','/raɪs/','Cơm / gạo','🍚'],['Egg','/eɡ/','Trứng','🥚'],['Cake','/keɪk/','Bánh ngọt','🍰'],['Water','/ˈwɔːtə/','Nước','💧']],
+  Grade2:[['Breakfast','/ˈbrekfəst/','Bữa sáng','🥞'],['Lunch','/lʌntʃ/','Bữa trưa','🍱'],['Dinner','/ˈdɪnə/','Bữa tối','🍲'],['Sweet','/swiːt/','Ngọt','🍭'],['Salty','/ˈsɔːlti/','Mặn','🧂'],['Sour','/ˈsaʊə/','Chua','🍋'],['Spicy','/ˈspaɪsi/','Cay','🌶️'],['Hungry','/ˈhʌŋɡri/','Đói','😋']],
+  Grade3:[['Cook','/kʊk/','Nấu ăn','👩‍🍳'],['Wash','/wɒʃ/','Rửa','🧼'],['Cut','/kʌt/','Cắt','🔪'],['Mix','/mɪks/','Trộn','🥣'],['Ingredient','/ɪnˈɡriːdiənt/','Nguyên liệu','🥕'],['Recipe','/ˈresəpi/','Công thức','📖'],['Boil','/bɔɪl/','Luộc / đun sôi','🍲'],['Bake','/beɪk/','Nướng bánh','🧁']],
+  Grade4:[['Protein','/ˈprəʊtiːn/','Chất đạm','🥚'],['Vitamin','/ˈvɪtəmɪn/','Vitamin','🍊'],['Mineral','/ˈmɪnərəl/','Khoáng chất','🥬'],['Fiber','/ˈfaɪbə/','Chất xơ','🥦'],['Grain','/ɡreɪn/','Ngũ cốc / hạt','🌾'],['Dairy','/ˈdeəri/','Sản phẩm từ sữa','🥛'],['Nutrient','/ˈnjuːtriənt/','Chất dinh dưỡng','🥗'],['Healthy','/ˈhelθi/','Lành mạnh','💚']],
+  Grade5:[['Balanced diet','/ˌbælənst ˈdaɪət/','Chế độ ăn cân bằng','🍱'],['Calorie','/ˈkæləri/','Calo','🔥'],['Processed food','/ˈprəʊsest fuːd/','Thực phẩm chế biến sẵn','🍟'],['Portion','/ˈpɔːʃən/','Khẩu phần','🍽️'],['Nutrition','/njuːˈtrɪʃən/','Dinh dưỡng','🥑'],['Preservative','/prɪˈzɜːvətɪv/','Chất bảo quản','🧪'],['Food waste','/fuːd weɪst/','Lãng phí thực phẩm','♻️'],['Nutrient','/ˈnjuːtriənt/','Chất dinh dưỡng','🥗']]},
+ colors:{
+  Grade1:[['Red','/red/','Màu đỏ','🔴'],['Blue','/bluː/','Màu xanh dương','🔵'],['Yellow','/ˈjeləʊ/','Màu vàng','🟡'],['Green','/ɡriːn/','Màu xanh lá','🟢'],['Black','/blæk/','Màu đen','⚫'],['White','/waɪt/','Màu trắng','⚪'],['Pink','/pɪŋk/','Màu hồng','🩷'],['Brown','/braʊn/','Màu nâu','🟤']],
+  Grade2:[['Purple','/ˈpɜːpəl/','Màu tím','🟣'],['Orange','/ˈɒrɪndʒ/','Màu cam','🟠'],['Light','/laɪt/','Nhạt / sáng','✨'],['Dark','/dɑːk/','Đậm / tối','🌙'],['Bright','/braɪt/','Sáng','☀️'],['Pale','/peɪl/','Nhợt / nhạt','🌸'],['Gold','/ɡəʊld/','Màu vàng kim','🌟'],['Silver','/ˈsɪlvə/','Màu bạc','🥈']],
+  Grade3:[['Colorful','/ˈkʌləfəl/','Nhiều màu','🌈'],['Rainbow','/ˈreɪnbəʊ/','Cầu vồng','🌈'],['Striped','/straɪpt/','Có sọc','👕'],['Spotted','/ˈspɒtɪd/','Có đốm','🐆'],['Pattern','/ˈpætən/','Họa tiết','🎨'],['Match','/mætʃ/','Phối hợp','🧩'],['Same','/seɪm/','Giống nhau','🔁'],['Different','/ˈdɪfrənt/','Khác nhau','↔️']],
+  Grade4:[['Warm color','/wɔːm ˈkʌlə/','Màu ấm','🔥'],['Cool color','/kuːl ˈkʌlə/','Màu lạnh','❄️'],['Shade','/ʃeɪd/','Sắc độ đậm','🖌️'],['Tint','/tɪnt/','Sắc độ nhạt','🌷'],['Contrast','/ˈkɒntrɑːst/','Độ tương phản','◐'],['Hue','/hjuː/','Sắc màu','🎨'],['Neutral','/ˈnjuːtrəl/','Trung tính','⚪'],['Vibrant','/ˈvaɪbrənt/','Rực rỡ','🌈']],
+  Grade5:[['Complementary','/ˌkɒmplɪˈmentəri/','Bổ sung / đối màu','🎨'],['Monochrome','/ˈmɒnəkrəʊm/','Đơn sắc','⬜'],['Saturation','/ˌsætʃəˈreɪʃən/','Độ bão hòa','🌈'],['Palette','/ˈpælət/','Bảng màu','🖌️'],['Gradient','/ˈɡreɪdiənt/','Chuyển sắc','🌅'],['Transparent','/trænˈspærənt/','Trong suốt','🫧'],['Symbolism','/ˈsɪmbəlɪzəm/','Ý nghĩa biểu tượng','💡'],['Design','/dɪˈzaɪn/','Thiết kế','🎨']]},
+ family:{
+  Grade1:[['Mother','/ˈmʌðə/','Mẹ','👩'],['Father','/ˈfɑːðə/','Bố','👨'],['Sister','/ˈsɪstə/','Chị / em gái','👧'],['Brother','/ˈbrʌðə/','Anh / em trai','👦'],['Baby','/ˈbeɪbi/','Em bé','👶'],['Grandma','/ˈɡrænmɑː/','Bà','👵'],['Grandpa','/ˈɡrænpɑː/','Ông','👴'],['Family','/ˈfæməli/','Gia đình','🏠']],
+  Grade2:[['Aunt','/ɑːnt/','Cô / dì','👩'],['Uncle','/ˈʌŋkl/','Chú / bác / cậu','👨'],['Cousin','/ˈkʌzn/','Anh chị em họ','🧒'],['Parents','/ˈpeərənts/','Bố mẹ','👨‍👩‍👧'],['Child','/tʃaɪld/','Đứa trẻ','🧒'],['Son','/sʌn/','Con trai','👦'],['Daughter','/ˈdɔːtə/','Con gái','👧'],['Relative','/ˈrelətɪv/','Họ hàng','👪']],
+  Grade3:[['Help','/help/','Giúp đỡ','🤝'],['Cook','/kʊk/','Nấu ăn','🍳'],['Clean','/kliːn/','Dọn dẹp','🧹'],['Play','/pleɪ/','Chơi','⚽'],['Visit','/ˈvɪzɪt/','Thăm','🏠'],['Care','/keə/','Chăm sóc','💗'],['Share','/ʃeə/','Chia sẻ','🎁'],['Celebrate','/ˈseləbreɪt/','Ăn mừng','🎉']],
+  Grade4:[['Generation','/ˌdʒenəˈreɪʃən/','Thế hệ','👨‍👩‍👧‍👦'],['Grandchild','/ˈɡræntʃaɪld/','Cháu','👶'],['Sibling','/ˈsɪblɪŋ/','Anh chị em ruột','👧👦'],['Relationship','/rɪˈleɪʃənʃɪp/','Mối quan hệ','🤝'],['Supportive','/səˈpɔːtɪv/','Hay hỗ trợ','💗'],['Responsible','/rɪˈspɒnsəbəl/','Có trách nhiệm','🌟'],['Respect','/rɪˈspekt/','Tôn trọng','🙏'],['Tradition','/trəˈdɪʃən/','Truyền thống','🎎']],
+  Grade5:[['Family structure','/ˈfæməli ˈstrʌktʃə/','Cấu trúc gia đình','🏠'],['Household','/ˈhaʊshəʊld/','Hộ gia đình','🏡'],['Extended family','/ɪkˌstendɪd ˈfæməli/','Gia đình nhiều thế hệ / họ hàng','👪'],['Nuclear family','/ˈnjuːkliə ˈfæməli/','Gia đình hạt nhân','👨‍👩‍👧'],['Generation gap','/ˌdʒenəˈreɪʃən ɡæp/','Khoảng cách thế hệ','↔️'],['Family role','/ˈfæməli rəʊl/','Vai trò trong gia đình','🌟'],['Tradition','/trəˈdɪʃən/','Truyền thống','🎎'],['Values','/ˈvæljuːz/','Giá trị','💗']]}
+};
+let currentLevel='Learn',currentUnit=topics[0],currentTab='Vocabulary',wordIndex=0,matchSelected=null,flashIndex=0,flashFlipped=false,reviewAnswers={};
 let progress=JSON.parse(localStorage.getItem('dreamyProgress')||'{"completed":{},"words":{},"stars":0}');
 function save(){localStorage.setItem('dreamyProgress',JSON.stringify(progress))}
 function showPage(page){['home','levels','lesson','flashcards','progress','about'].forEach(p=>document.getElementById(p+'Page').classList.toggle('hidden',p!==page));document.querySelectorAll('.navlinks button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));document.getElementById('navlinks').classList.remove('open');if(page==='levels'){document.getElementById('levelPicker').classList.remove('hidden');document.getElementById('unitPicker').classList.add('hidden')}if(page==='progress')renderProgress();if(page==='flashcards')initFlash()}
@@ -162,10 +263,9 @@ function selectUnit(id){openUnit(id)}
 function backToLevels(){document.getElementById('unitPicker').classList.add('hidden');document.getElementById('levelPicker').classList.remove('hidden');document.getElementById('levelsPage').scrollIntoView({behavior:'smooth',block:'start'});}
 function openUnit(id){currentUnit=topics.find(t=>t.id===id)||topics[0];wordIndex=0;window.proChallengeIndex=0;currentTab='Vocabulary';document.getElementById('crumbLevel').textContent=currentLevel;document.getElementById('crumbUnit').textContent=currentUnit.name;document.getElementById('lessonHeading').textContent='Unit · '+currentUnit.name;document.getElementById('lessonLevel').textContent=currentLevel;document.getElementById('lessonTabs').innerHTML=['Vocabulary','Practice 1','Practice 2','Review','Flashcards'].map(x=>`<button class="tab ${x===currentTab?'active':''}" onclick="setTab('${x}')">${x==='Vocabulary'?'📖':x==='Practice 1'?'🎯':x==='Practice 2'?'✏️':x==='Review'?'⭐':'🃏'} ${x}</button>`).join('');showPage('lesson');renderLesson()}
 function setTab(t){currentTab=t;wordIndex=0;matchSelected=null;if(t==='Practice 1')window.proChallengeIndex=0;document.querySelectorAll('#lessonTabs .tab').forEach(b=>b.classList.toggle('active',b.textContent.includes(t)));renderLesson()}
-function words(){return currentUnit.words[currentLevel]}
 function renderLesson(){let el=document.getElementById('lessonContent');if(currentTab==='Vocabulary')renderVocabulary(el);else if(currentTab==='Practice 1')renderPractice1(el);else if(currentTab==='Practice 2')renderPractice2(el);else if(currentTab==='Review')renderReview(el);else renderUnitFlash(el)}
 function sectionNextButton(label='Continue to next section →'){return `<div class="section-next"><button class="btn primary" onclick="nextSection()">${label}</button></div>`}
-function nextSection(){const order=['Vocabulary','Practice 1','Practice 2','Review','Flashcards'];let i=order.indexOf(currentTab);if(i<order.length-1){setTab(order[i+1])}else{nextUnit()}}
+function nextSection(){const order=['Vocabulary','Practice 1','Practice 2','Review','Mini Test'];let i=order.indexOf(currentTab);if(i<order.length-1){setTab(order[i+1])}else{nextUnit()}}
 function nextUnit(){let i=topics.findIndex(t=>t.id===currentUnit.id);if(i<topics.length-1){openUnit(topics[i+1].id)}else{showPage('levels');chooseLevel(currentLevel)}}
 function exampleSentence(w){
  const topic=currentUnit.id, word=w[0];
@@ -212,17 +312,49 @@ function renderPractice2(el){let ws=words(),w=ws[wordIndex%ws.length];
 }
 function checkMissing(answer){let val=document.getElementById('missingAnswer').value.trim();let f=document.getElementById('missingFeedback');if(val.toLowerCase()===answer.toLowerCase()){f.textContent='Correct! You did it! 🎉';f.className='feedback good';progress.stars+=1;save()}else{f.textContent='Almost! Try again. Hint: listen to the word.';f.className='feedback bad'}}
 function nextMissing(){wordIndex=(wordIndex+1)%words().length;renderLesson()}
-function renderReview(el){let ws=words();reviewAnswers={};
- if(currentLevel==='Basic'){
-  let qs=ws.slice(0,4);el.innerHTML=`<div class="activity"><h3>⭐ Review · Picture & Vocabulary Quiz</h3><p class="muted">Look at each picture, listen if you need help, and choose the correct English word.</p><div class="review-list">${qs.map((w,i)=>{let opts=pickOptions(w,ws,3);return `<div class="question"><div style="font-size:42px">${w[3]}</div><p>${i+1}. Which English word matches this picture?</p><div class="word-options">${opts.map(o=>`<button class="option" name="q${i}" onclick="answerReview(${i},'${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div><button class="sound" onclick="speak('${w[0]}')">🔊 Listen</button><div class="feedback" id="rf${i}"></div></div>`}).join('')}</div><button class="btn primary" style="margin-top:15px" onclick="finishReview()">Finish review 🏆</button><div class="feedback" id="reviewResult"></div>${sectionNextButton('Continue to Flashcards →')}</div>`;return;
- }
- if(currentLevel==='Advanced'){
-  let a=ws[0],b=ws[1],c=ws[2],d=ws[3];let sentence=sentenceFor(c).replace(c[0],'_____');let opts=pickOptions(c,ws,3);
-  el.innerHTML=`<div class="activity"><h3>⭐ Review · Mixed Skills</h3><p class="muted">Review vocabulary, listening, spelling and sentence order.</p><div class="review-list"><div class="question"><p>1. What does “${a[0]}” mean?</p><div class="word-options">${pickOptions(a,ws,3).map(o=>`<button class="option" name="q0" onclick="answerReview(0,'${o[0]}','${a[0]}',this)">${o[2]}</button>`).join('')}</div><div class="feedback" id="rf0"></div></div><div class="question"><p>2. Listen and choose the word.</p><button class="sound" onclick="speak('${b[0]}')">🔊 Play word</button><div class="word-options">${pickOptions(b,ws,3).map(o=>`<button class="option" name="q1" onclick="answerReview(1,'${o[0]}','${b[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf1"></div></div><div class="question"><p>3. Complete: ${sentence}</p><div class="word-options">${opts.map(o=>`<button class="option" name="q2" onclick="answerReview(2,'${o[0]}','${c[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf2"></div></div><div class="question"><p>4. Put these words in the correct order:</p><p class="scramble">${sentenceFor(d).split(' ').sort(()=>Math.random()-.5).join(' · ')}</p><input class="answer-input" id="reviewOrder" placeholder="Type the complete sentence"><button class="btn secondary" onclick="checkReviewOrder('${sentenceFor(d).replace(/'/g, "\\'")}')">Check sentence</button><div class="feedback" id="rf3"></div></div></div><button class="btn primary" style="margin-top:15px" onclick="finishReview()">Finish review 🏆</button><div class="feedback" id="reviewResult"></div>${sectionNextButton('Continue to Flashcards →')}</div>`;return;
- }
- let a=ws[0],b=ws[1],c=ws[2],d=ws[3];let para=`${a[0]} is an important term in this topic. We also learned about _____. These words help us describe the subject more clearly.`;let opts=pickOptions(b,ws,3);
- el.innerHTML=`<div class="activity"><h3>⭐ Review · Professional Challenge</h3><p class="muted">Apply your vocabulary in a paragraph, complete a sentence and understand spoken English.</p><div class="review-list"><div class="question"><p>1. Complete the paragraph:</p><p class="review-paragraph">${para}</p><div class="word-options">${opts.map(o=>`<button class="option" name="q0" onclick="answerReview(0,'${o[0]}','${b[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf0"></div></div><div class="question"><p>2. Choose the word that best completes this sentence:</p><p>${sentenceFor(c).replace(c[0],'_____')}</p><div class="word-options">${pickOptions(c,ws,3).map(o=>`<button class="option" name="q1" onclick="answerReview(1,'${o[0]}','${c[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf1"></div></div><div class="question"><p>3. Listening comprehension: listen and choose the word you hear.</p><button class="sound" onclick="speak('${d[0]}')">🔊 Play audio</button><div class="word-options">${pickOptions(d,ws,3).map(o=>`<button class="option" name="q2" onclick="answerReview(2,'${o[0]}','${d[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf2"></div></div><div class="question"><p>4. Vocabulary application: which sentence uses “${a[0]}” correctly?</p><div class="word-options">${[{v:`${a[0]} is an important word in this topic.`,ok:true},{v:`I ${a[0]} yesterday quickly.`,ok:false},{v:`The ${a[0]} are blue happiness.`,ok:false}].sort(()=>Math.random()-.5).map((o,i)=>`<button class="option" name="q3" onclick="answerReview(${3},'${o.ok?'yes':'no'}','yes',this)">${o.v}</button>`).join('')}</div><div class="feedback" id="rf3"></div></div></div><button class="btn primary" style="margin-top:15px" onclick="finishReview()">Finish review 🏆</button><div class="feedback" id="reviewResult"></div>${sectionNextButton('Continue to Flashcards →')}</div>`;
+function renderReview(el){
+  const ws=words();reviewAnswers={};window.reviewTotal=4;
+  const note={
+    1:['🌸','You’re doing great! Review with pictures, sounds and easy choices.'],
+    2:['🦋','Let’s check your words, spelling and simple sentences.'],
+    3:['🌼','Show what you know with grammar, sentences and listening.'],
+    4:['🌷','Use clues, context and grammar to show your understanding.'],
+    5:['🌟','Think carefully, explain your choice and use English in context.']
+  }[gradeNumber()];
+  let html=`<div class="activity"><h3>⭐ Review · ${currentGrade}</h3><div class="review-level-note"><span class="note-icon">${note[0]}</span><span>${note[1]}</span></div><div class="review-list">`;
+  if(gradeNumber()===1){
+    const qs=ws.slice(4);
+    html+=qs.map((w,i)=>{const opts=pickOptions(w,ws,3);return `<div class="question"><div style="font-size:48px;text-align:center;margin-bottom:5px">${w[3]}</div><p>${i+1}. Which word matches the picture?</p><div class="word-options">${opts.map(o=>`<button class="option" name="q${i}" onclick="answerReview(${i},'${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div><button class="sound" onclick="speak('${w[0]}')">🔊 Hear the word</button><div class="feedback" id="rf${i}"></div></div>`}).join('');
+  } else if(gradeNumber()===2){
+    const reviewWs=ws.slice(4); const a=reviewWs[0],b=reviewWs[1],c=reviewWs[2],d=reviewWs[3];
+    html+=`<div class="question"><p>1. 🖼️ Which word matches the picture?</p><div style="font-size:46px">${a[3]}</div><div class="word-options">${pickOptions(a,ws,3).map(o=>`<button class="option" name="q0" onclick="answerReview(0,'${o[0]}','${a[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf0"></div></div>`;
+    html+=`<div class="question"><p>2. ✏️ Complete the spelling: ${b[0].slice(0,Math.max(1,b[0].length-2))}__</p><input class="answer-input" id="rSpell" placeholder="Type the word"><button class="btn secondary" onclick="checkGradeReviewSpell('${b[0]}')" style="margin-top:10px">Check spelling</button><div class="feedback" id="rf1"></div></div>`;
+    html+=`<div class="question"><p>3. 🔊 Listen and choose the word you hear.</p><button class="sound" onclick="speak('${c[0]}')">▶ Play word</button><div class="word-options">${pickOptions(c,ws,3).map(o=>`<button class="option" name="q2" onclick="answerReview(2,'${o[0]}','${c[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf2"></div></div>`;
+    html+=`<div class="question"><p>4. 💬 Choose the sentence that makes sense.</p><div class="word-options">${[`I like ${d[0]}.`,`I ${d[0]} yesterday quickly.`,`The ${d[0]} are blue happiness.`].map((v,i)=>`<button class="option" name="q3" onclick="answerReview(3,'${i===0?'yes':'no'}','yes',this)">${v}</button>`).join('')}</div><div class="feedback" id="rf3"></div></div>`;
+  } else if(gradeNumber()===3){
+    const reviewWs=ws.slice(4); const a=reviewWs[0],b=reviewWs[1],c=reviewWs[2],d=reviewWs[3];
+    html+=`<div class="question"><p>1. 🧩 Choose the correct word for the sentence.</p><p>${sentenceFor(a).replace(a[0],'_____')}</p><div class="word-options">${pickOptions(a,ws,3).map(o=>`<button class="option" name="q0" onclick="answerReview(0,'${o[0]}','${a[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf0"></div></div>`;
+    html+=`<div class="question"><p>2. ✏️ Which sentence is correct?</p><div class="word-options">${[`I like ${b[0]}.`,`I liking ${b[0]}.`,`I likes ${b[0]}.`].map((v,i)=>`<button class="option" name="q1" onclick="answerReview(1,'${i===0?'yes':'no'}','yes',this)">${v}</button>`).join('')}</div><div class="feedback" id="rf1"></div></div>`;
+    html+=`<div class="question"><p>3. 🔊 Listen and choose the word you hear.</p><button class="sound" onclick="speak('${c[0]}')">▶ Play audio</button><div class="word-options">${pickOptions(c,ws,3).map(o=>`<button class="option" name="q2" onclick="answerReview(2,'${o[0]}','${c[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf2"></div></div>`;
+    html+=`<div class="question"><p>4. 🧠 Choose the sentence that uses “${d[0]}” correctly.</p><div class="word-options">${[`I use ${d[0]} in my sentence.`,`I ${d[0]} yesterday quickly.`,`The ${d[0]} are blue happiness.`].map((v,i)=>`<button class="option" name="q3" onclick="answerReview(3,'${i===0?'yes':'no'}','yes',this)">${v}</button>`).join('')}</div><div class="feedback" id="rf3"></div></div>`;
+  } else if(gradeNumber()===4){
+    const reviewWs=ws.slice(4); const a=reviewWs[0],b=reviewWs[1],c=reviewWs[2],d=reviewWs[3];
+    html+=`<div class="question"><p>1. 📖 Read the context and choose the best word.</p><div class="example-box">${sentenceFor(a)}</div><div class="word-options">${pickOptions(a,ws,3).map(o=>`<button class="option" name="q0" onclick="answerReview(0,'${o[0]}','${a[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf0"></div></div>`;
+    html+=`<div class="question"><p>2. 🧩 Choose the correct grammar.</p><div class="word-options">${[`She likes ${b[0]}.`,`She like ${b[0]}.`,`She liking ${b[0]}.`].map((v,i)=>`<button class="option" name="q1" onclick="answerReview(1,'${i===0?'yes':'no'}','yes',this)">${v}</button>`).join('')}</div><div class="feedback" id="rf1"></div></div>`;
+    html+=`<div class="question"><p>3. 🔎 Which word best fits the context?</p><div class="example-box">${sentenceFor(c)}</div><div class="word-options">${pickOptions(c,ws,3).map(o=>`<button class="option" name="q2" onclick="answerReview(2,'${o[0]}','${c[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf2"></div></div>`;
+    html+=`<div class="question"><p>4. 🎧 Listen and choose the word you hear.</p><button class="sound" onclick="speak('${d[0]}')">▶ Play audio</button><div class="word-options">${pickOptions(d,ws,3).map(o=>`<button class="option" name="q3" onclick="answerReview(3,'${o[0]}','${d[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf3"></div></div>`;
+  } else {
+    const reviewWs=ws.slice(4); const a=reviewWs[0],b=reviewWs[1],c=reviewWs[2],d=reviewWs[3];
+    html+=`<div class="question"><p>1. 🕵️ Read the situation and choose the best word.</p><div class="example-box">${sentenceFor(a)}</div><div class="word-options">${pickOptions(a,ws,4).map(o=>`<button class="option" name="q0" onclick="answerReview(0,'${o[0]}','${a[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf0"></div></div>`;
+    html+=`<div class="question"><p>2. 💡 Which choice best explains “${b[0]}” in this context?</p><div class="word-options">${[b[2],'A completely unrelated idea','A word from another topic'].map((v,i)=>`<button class="option" name="q1" onclick="answerReview(1,'${i===0?'yes':'no'}','yes',this)">${v}</button>`).join('')}</div><div class="feedback" id="rf1"></div></div>`;
+    html+=`<div class="question"><p>3. ✍️ Create a sentence with “${c[0]}”.</p><input class="answer-input" id="rCreate" placeholder="Write your sentence"><button class="btn secondary" onclick="checkCreatedSentence('${c[0]}')" style="margin-top:10px">Check sentence</button><div class="feedback" id="rf2"></div></div>`;
+    html+=`<div class="question"><p>4. 🎧 Listen and choose the word that fits the situation.</p><button class="sound" onclick="speak('${d[0]}')">▶ Play audio</button><div class="word-options">${pickOptions(d,ws,4).map(o=>`<button class="option" name="q3" onclick="answerReview(3,'${o[0]}','${d[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf3"></div></div>`;
+  }
+  html+=`</div><button class="btn primary" style="margin-top:15px" onclick="finishReview()">Finish review 🏆</button><div class="feedback" id="reviewResult"></div>${sectionNextButton('Continue to Mini Test →')}</div>`;
+  el.innerHTML=html;
 }
+function checkGradeReviewSpell(correct){const v=document.getElementById('rSpell').value.trim().toLowerCase(),ok=v===correct.toLowerCase();reviewAnswers[1]=ok;const f=document.getElementById('rf1');f.textContent=ok?'Correct spelling! ⭐':'Check the letters and try again.';f.className='feedback '+(ok?'good':'bad');sfx(ok?'good':'bad');}
+function checkCreatedSentence(word){const v=document.getElementById('rCreate').value.trim();const ok=v.length>=3&&v.toLowerCase().includes(word.toLowerCase());reviewAnswers[2]=ok;const f=document.getElementById('rf2');f.textContent=ok?'Nice sentence! ⭐':'Try writing a short sentence using the word.';f.className='feedback '+(ok?'good':'bad');sfx(ok?'good':'bad');}
 function answerReview(i,choice,correct,btn){document.querySelectorAll(`[name="q${i}"]`).forEach(b=>b.classList.remove('selected'));btn.classList.add('selected');reviewAnswers[i]=choice===correct;let f=document.getElementById('rf'+i);f.textContent=choice===correct?'Correct! ⭐':'Try again!';f.className='feedback '+(choice===correct?'good':'bad')}
 function checkReviewOrder(answer){let v=document.getElementById('reviewOrder').value.trim().toLowerCase().replace(/[.!?]/g,'').replace(/\s+/g,' '),target=answer.toLowerCase().replace(/[.!?]/g,'').replace(/\s+/g,' '),f=document.getElementById('rf3');reviewAnswers[3]=v===target;f.textContent=reviewAnswers[3]?'Perfect sentence order! ⭐':'Check the word order and try again.';f.className='feedback '+(reviewAnswers[3]?'good':'bad')}
 function finishReview(){let total=currentLevel==='Basic'?4:4,n=Object.values(reviewAnswers).filter(Boolean).length;let f=document.getElementById('reviewResult');f.textContent=`You got ${n} out of ${total} correct! ${n===total?'Amazing work! 🎉':'Keep practising. You can do it! 💗'}`;f.className='feedback '+(n>=3?'good':'bad');if(n>=3)completeUnit();progress.stars+=n;save()}
@@ -232,7 +364,7 @@ function unitFlashMove(n){flashIndex=(flashIndex+n+words().length)%words().lengt
 function flipFlashcard(){let ws=flashWords(),w=ws[flashIndex%ws.length];flashFlipped=!flashFlipped;document.getElementById('flashCard').innerHTML=flashFlipped?`<div class="emoji">${w[3]}</div><h3>${w[0]}</h3><p>${w[2]}</p>`:`<div class="emoji">${w[3]}</div><h3>${w[0]}</h3><p>Tap to see the meaning</p>`}
 function flipUnitFlashcard(){let w=words()[flashIndex%words().length];flashFlipped=!flashFlipped;document.getElementById('unitFlashMeaning').textContent=flashFlipped?w[2]:'Tap to reveal the meaning'}
 function initFlash(){let sel=document.getElementById('flashUnit');if(!sel.options.length)sel.innerHTML=topics.map(t=>`<option value="${t.id}">${t.name}</option>`).join('');renderFlashcard()}
-function flashWords(){let t=topics.find(x=>x.id===document.getElementById('flashUnit').value)||topics[0],l=document.getElementById('flashLevel').value;return t.words[l]}
+function flashWords(){let t=topics.find(x=>x.id===document.getElementById('flashUnit').value)||topics[0],g=document.getElementById('flashGrade')?.value||currentGrade;return gradeVocabulary[t.id]?.[g]||t.words[pathToData(document.getElementById('flashLevel').value)]||t.words.Basic}
 function renderFlashcard(){flashIndex=0;flashFlipped=false;let w=flashWords()[0];document.getElementById('flashCard').innerHTML=`<div class="emoji">${w[3]}</div><h3>${w[0]}</h3><p>Tap to see the meaning</p>`;document.getElementById('flashCount').textContent=`Card 1 of ${flashWords().length}`}
 function prevFlash(){flashIndex=(flashIndex-1+flashWords().length)%flashWords().length;updateFlash()}
 function nextFlash(){flashIndex=(flashIndex+1)%flashWords().length;updateFlash()}
@@ -394,6 +526,1456 @@ function speak(word){
  speechSynthesis.speak(utterance);
 }
 
+
+/* ===== Dreamy Kid Grade 1-5 learning system ===== */
+const gradeConfig = {
+  'Grade 1': {age:'6–7 years',desc:'See, listen, repeat and recognise everyday English.',icon:'🌸'},
+  'Grade 2': {age:'7–8 years',desc:'Build short phrases, spelling and simple communication.',icon:'🦋'},
+  'Grade 3': {age:'8–9 years',desc:'Start using grammar, sentences and short listening tasks.',icon:'🌼'},
+  'Grade 4': {age:'9–10 years',desc:'Read, understand context and use grammar more independently.',icon:'🌷'},
+  'Grade 5': {age:'10–11 years',desc:'Reason, explain choices and use English in realistic situations.',icon:'🌟'}
+};
+const pathConfig = {
+  Learn:{icon:'🌱',desc:'Receive new knowledge: listen, recognise, pronounce and understand.'},
+  Explore:{icon:'🌿',desc:'Understand and start using English through sentences, clues and context.'},
+  Challenge:{icon:'⭐',desc:'Apply English through reasoning, problem solving, speaking and real situations.'}
+};
+const gradePathMap = {
+  'Grade 1': {
+    Learn:['Listen & Point','Picture Recognition'],
+    Explore:['Match & Say','Easy Sentence'],
+    Challenge:['Find the Clue','Show & Say']
+  },
+  'Grade 2': {
+    Learn:['Listen & Choose','Word + Picture'],
+    Explore:['Sentence Builder','Spelling Puzzle'],
+    Challenge:['Word Detective','Make a Sentence']
+  },
+  'Grade 3': {
+    Learn:['Grammar Discovery','Sentence Match'],
+    Explore:['Grammar Puzzle','Sentence Builder'],
+    Challenge:['Fix the Sentence','Explain Your Choice']
+  },
+  'Grade 4': {
+    Learn:['Reading Clue','Grammar in Context'],
+    Explore:['Context Builder','Reading & Listen'],
+    Challenge:['Context Detective','Choose & Explain']
+  },
+  'Grade 5': {
+    Learn:['Read & Notice','Grammar in Context'],
+    Explore:['Reasoning Reading','Context Challenge'],
+    Challenge:['Problem Solver','Speak & Explain']
+  }
+};
+let currentGrade='Grade 1';
+
+function pathToData(path){return 'Grade'+gradeNumber()}
+function gradeNumber(){return Number(currentGrade.replace(/\D/g,''))||1}
+function unitKey(){return `${currentGrade}-${currentLevel}-${currentUnit.id}`}
+function miniKey(){return 'mini-'+unitKey()}
+function bigKey(){return `big-${currentGrade}-${currentLevel}`}
+function sfx(type){
+  try{
+    const AC=window.AudioContext||window.webkitAudioContext;
+    if(!AC)return;
+    const ac=new AC(),o=ac.createOscillator(),g=ac.createGain();
+    const now=ac.currentTime;
+    o.type='sine';
+    o.frequency.value=type==='good'?660:type==='bad'?220:880;
+    g.gain.setValueAtTime(.0001,now);
+    g.gain.exponentialRampToValueAtTime(.06,now+.01);
+    g.gain.exponentialRampToValueAtTime(.0001,now+(type==='complete'?.28:.12));
+    o.connect(g);g.connect(ac.destination);o.start(now);o.stop(now+(type==='complete'?.3:.14));
+  }catch(e){}
+}
+function gradeCardHTML(g){
+  const c=gradeConfig[g];
+  return `<div class="level-card grade-card" onclick="chooseGrade('${g}')">
+    <div class="level-icon">${c.icon}</div><span class="grade-badge">${g} · ${c.age}</span>
+    <h3>${g}</h3><p>${c.desc}</p><small>Choose this grade →</small>
+  </div>`;
+}
+function pathCardHTML(p){
+  const c=pathConfig[p];
+  return `<div class="level-card path-card" style="--tint:${p==='Learn'?'#9fe2c0':p==='Explore'?'#8ed8f8':'#b8a1f5'};--accent:${p==='Learn'?'#38865f':p==='Explore'?'#3986a9':'#7859b8'}" onclick="chooseLevel('${p}')">
+    <div class="level-icon">${c.icon}</div><h3>${p}</h3><p>${c.desc}</p>
+    <small>Start this level →</small>
+  </div>`;
+}
+function gradeUnitHTML(t){
+  const key=unitKey().replace(`${currentUnit?.id||''}`,'');
+  const done=progress.completed[`${currentGrade}-${currentLevel}-${t.id}`];
+  const score=(progress.miniScores||{})[`mini-${currentGrade}-${currentLevel}-${t.id}`];
+  const pathWords=t.words[pathToData(currentLevel)]||[];
+  return `<div class="unit-card" onclick="selectUnit('${t.id}')">
+    <div class="unit-pic" style="--bg:${t.bg}">${unitArt(t.id)}</div>
+    <span class="mini-score">${done?'🏆 Completed':score!==undefined?'📝 Best '+score+'%':`${pathWords.length} words`}</span>
+    <h3>${t.name}</h3>
+    <p>${gradePathMap[currentGrade][currentLevel][0]} · ${gradePathMap[currentGrade][currentLevel][1]}</p>
+    <div class="progress-track"><div class="progress-fill" style="width:${done?100:score||0}%"></div></div>
+  </div>`;
+}
+function renderHome(){
+  document.getElementById('homeLevels').innerHTML=Object.keys(gradeConfig).map(gradeCardHTML).join('');
+  document.getElementById('homeUnits').innerHTML=topics.map(t=>`<div class="unit-card" onclick="showPage('levels')"><div class="unit-pic" style="--bg:${t.bg}">${unitArt(t.id)}</div><h3>${t.name}</h3><p>Choose a grade to start learning.</p></div>`).join('');
+  document.getElementById('levelCards').innerHTML=Object.keys(gradeConfig).map(gradeCardHTML).join('');
+}
+function chooseGrade(g){
+  currentGrade=g;
+  showPage('levels');
+  document.getElementById('levelPicker').classList.add('hidden');
+  document.getElementById('gradePathPicker').classList.remove('hidden');
+  document.getElementById('unitPicker').classList.add('hidden');
+  document.getElementById('selectedGradeName').textContent=g;
+  document.getElementById('pathCards').innerHTML=Object.keys(pathConfig).map(pathCardHTML).join('');
+  document.getElementById('gradePathPicker').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function backToGrades(){
+  document.getElementById('gradePathPicker').classList.add('hidden');
+  document.getElementById('unitPicker').classList.add('hidden');
+  document.getElementById('levelPicker').classList.remove('hidden');
+  document.getElementById('levelsPage').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function chooseLevel(level){
+  currentLevel=level;
+  document.getElementById('gradePathPicker').classList.add('hidden');
+  document.getElementById('unitPicker').classList.remove('hidden');
+  document.getElementById('selectedGradeForUnits').textContent=currentGrade;
+  document.getElementById('selectedLevelName').textContent=level;
+  document.getElementById('unitsHeading').textContent=`${levelConfigTitle(level)} · Choose a Unit`;
+  document.getElementById('levelUnits').innerHTML=topics.map(gradeUnitHTML).join('');
+  updateBigBest();
+  document.getElementById('unitPicker').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function levelConfigTitle(level){return `${pathConfig[level].icon} ${level}`}
+function backToPaths(){
+  document.getElementById('unitPicker').classList.add('hidden');
+  document.getElementById('gradePathPicker').classList.remove('hidden');
+  document.getElementById('gradePathPicker').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function unitScore(){return (progress.miniScores||{})[miniKey()]}
+function openUnit(id){
+  currentUnit=topics.find(t=>t.id===id)||topics[0];
+  wordIndex=0;window.proChallengeIndex=0;currentTab='Vocabulary';
+  document.getElementById('crumbLevel').textContent=`${currentGrade} · ${currentLevel}`;
+  document.getElementById('crumbUnit').textContent=currentUnit.name;
+  document.getElementById('lessonHeading').textContent='Unit · '+currentUnit.name;
+  document.getElementById('lessonLevel').textContent=`${currentGrade} · ${levelConfigTitle(currentLevel)}`;
+  const tabs=['Vocabulary','Practice 1','Practice 2','Review','Mini Test','Flashcards'];
+  document.getElementById('lessonTabs').innerHTML=tabs.map(x=>`<button class="tab ${x===currentTab?'active':''}" onclick="setTab('${x}')">${x==='Vocabulary'?'📖':x==='Practice 1'?'🎯':x==='Practice 2'?'✏️':x==='Review'?'⭐':x==='Mini Test'?'📝':'🃏'} ${x}</button>`).join('');
+  showPage('lesson');renderLesson();
+}
+function setTab(t){
+  currentTab=t;wordIndex=0;matchSelected=null;
+  if(t==='Practice 1')window.proChallengeIndex=0;
+  document.querySelectorAll('#lessonTabs .tab').forEach(b=>b.classList.toggle('active',b.textContent.includes(t)));
+  renderLesson();
+}
+function renderLesson(){
+  const el=document.getElementById('lessonContent');
+  if(currentTab==='Vocabulary')renderVocabulary(el);
+  else if(currentTab==='Practice 1')renderPractice1(el);
+  else if(currentTab==='Practice 2')renderPractice2(el);
+  else if(currentTab==='Review')renderReview(el);
+  else if(currentTab==='Mini Test')renderMiniTest(el);
+  else renderUnitFlash(el);
+}
+function sectionNextButton(label='Continue to next section →'){
+  return `<div class="section-next"><button class="btn primary" onclick="nextSection()">${label}</button></div>`;
+}
+function nextSection(){
+  const order=['Vocabulary','Practice 1','Practice 2','Review','Mini Test'];
+  let i=order.indexOf(currentTab);
+  if(i<order.length-1)setTab(order[i+1]);else nextUnit();
+}
+function nextUnit(){
+  let i=topics.findIndex(t=>t.id===currentUnit.id);
+  if(i<topics.length-1)openUnit(topics[i+1].id);
+  else {showPage('levels');chooseLevel(currentLevel);}
+}
+function renderVocabulary(el){
+  const w=words()[wordIndex];
+  const n=gradeNumber();
+  const extra=n>=3?`<div class="example-box"><strong>Example:</strong> ${exampleSentence(w)}</div>`:'';
+  el.innerHTML=`<div class="vocab-card"><div class="vocab-picture">${w[3]}</div><div class="vocab-info">
+  <span class="pill">${currentGrade} · ${currentLevel} · WORD ${wordIndex+1} OF ${words().length}</span>
+  <h3>${w[0]}</h3><div class="ipa">${w[1]}</div>
+  <button class="sound" onclick="speak('${w[0].replace(/'/g,"\\'")}')">🔊 Listen to pronunciation</button>
+  <div class="meaning">${w[2]}</div>${extra}
+  <p class="muted">${n<=2?'Listen, look and say the word aloud.':'Read the word, notice how it is used, and say it aloud.'}</p>
+  </div></div>
+  <div class="vocab-controls"><button class="btn secondary" ${wordIndex===0?'disabled':''} onclick="changeWord(-1)">← Previous</button>
+  <span class="dots">${wordIndex+1} / ${words().length}</span>
+  <button class="btn primary" onclick="changeWord(1)">${wordIndex===words().length-1?'Practice 1 →':'Next →'}</button></div>
+  ${sectionNextButton('Continue to Practice 1 →')}`;
+}
+function changeWord(n){
+  if(n>0){progress.words[`${currentGrade}-${currentLevel}-${currentUnit.id}-${wordIndex}`]=true;save()}
+  if(n>0&&wordIndex===words().length-1){setTab('Practice 1');return}
+  wordIndex=Math.max(0,Math.min(words().length-1,wordIndex+n));renderLesson();
+}
+
+/* Grade + level specific Practice 1 */
+function renderPractice1(el){
+  const n=gradeNumber(), ws=words(), w=ws[wordIndex%ws.length];
+  if(n===1){
+    const opts=pickOptions(w,ws,3);
+    el.innerHTML=`<div class="activity-card"><h3>🎧 Practice 1 · Listen & Point</h3>
+    <p class="muted">Listen to the word and choose the picture that matches it.</p>
+    <div class="listen-card"><div class="listen-icon">🎧</div><button class="btn primary" onclick="speak('${w[0].replace(/'/g,"\\'")}')">▶ Play word</button></div>
+    <div class="word-options" style="justify-content:center">${opts.map(o=>`<button class="option" style="font-size:2rem" onclick="gradeAnswer('${o[0]}','${w[0]}',this,'g1listen')">${o[3]}<br><small>${o[0]}</small></button>`).join('')}</div>
+    <div class="feedback" id="g1listen"></div><button class="btn secondary" onclick="nextGradePractice()">Next →</button>${sectionNextButton('Continue to Practice 2 →')}</div>`;
+    return;
+  }
+  if(n===2){
+    const letters=w[0].replace(/[^a-z]/gi,'').split('').sort(()=>Math.random()-.5);
+    el.innerHTML=`<div class="activity-card"><h3>🔤 Practice 1 · Spelling Builder</h3><p class="muted">Use the picture and clue, then type the word correctly.</p>
+    <div class="question" style="text-align:center;font-size:2rem">${w[3]}<br><span class="muted" style="font-size:.95rem">${w[2]}</span></div>
+    <div class="scramble">${letters.join(' · ')}</div><input class="answer-input" id="gradeSpell" placeholder="Type the word">
+    <div style="margin-top:13px"><button class="btn primary" onclick="checkGradeSpell('${w[0]}')">Check</button></div>
+    <div class="feedback" id="gradeSpellFeedback"></div><button class="btn secondary" onclick="nextGradePractice()">Next →</button>${sectionNextButton('Continue to Practice 2 →')}</div>`;
+    return;
+  }
+  if(n===3){
+    const sentence=sentenceFor(w),opts=pickOptions(w,ws,3);
+    el.innerHTML=`<div class="activity-card"><h3>🧩 Practice 1 · Grammar Puzzle</h3><p class="muted">Choose the word that makes the sentence correct.</p>
+    <div class="question"><p>${sentence}</p><p class="muted">What is the correct form or word?</p></div>
+    <div class="word-options">${opts.map(o=>`<button class="option" onclick="gradeAnswer('${o[0]}','${w[0]}',this,'g3gram')">${o[0]}</button>`).join('')}</div>
+    <div class="feedback" id="g3gram"></div><button class="btn secondary" onclick="nextGradePractice()">Next sentence →</button>${sectionNextButton('Continue to Practice 2 →')}</div>`;
+    return;
+  }
+  if(n===4){
+    const sentence=sentenceFor(w),opts=pickOptions(w,ws,4);
+    el.innerHTML=`<div class="activity-card"><h3>📖 Practice 1 · Reading Clue</h3><p class="muted">Read the clue and find the vocabulary word that fits the context.</p>
+    <div class="example-box"><strong>Read:</strong> ${sentence}</div>
+    <div class="word-options">${opts.map(o=>`<button class="option" onclick="gradeAnswer('${o[0]}','${w[0]}',this,'g4read')">${o[0]}</button>`).join('')}</div>
+    <div class="feedback" id="g4read"></div><button class="btn secondary" onclick="nextGradePractice()">Next clue →</button>${sectionNextButton('Continue to Practice 2 →')}</div>`;
+    return;
+  }
+  const opts=pickOptions(w,ws,4);
+  el.innerHTML=`<div class="activity-card"><h3>🕵️ Practice 1 · Reasoning Challenge</h3><p class="muted">Read the clue, think about the context, and choose the best word.</p>
+  <div class="example-box"><strong>Situation:</strong> ${sentenceFor(w)}</div><div class="word-options">${opts.map(o=>`<button class="option" onclick="gradeAnswer('${o[0]}','${w[0]}',this,'g5reason')">${o[0]}</button>`).join('')}</div>
+  <div class="feedback" id="g5reason"></div><button class="btn secondary" onclick="nextGradePractice()">Next challenge →</button>${sectionNextButton('Continue to Practice 2 →')}</div>`;
+}
+function gradeAnswer(choice,correct,btn,id){
+  document.querySelectorAll('#lessonContent .option').forEach(b=>b.classList.remove('selected'));
+  btn.classList.add('selected');const ok=choice===correct,el=document.getElementById(id);
+  el.textContent=ok?'Correct! ⭐':'Not quite. Read the clue again and try once more.';
+  el.className='feedback '+(ok?'good':'bad');sfx(ok?'good':'bad');if(ok){progress.stars=(progress.stars||0)+1;save()}
+}
+function nextGradePractice(){wordIndex=(wordIndex+1)%words().length;renderLesson()}
+function checkGradeSpell(correct){
+  const input=document.getElementById('gradeSpell'),ok=input.value.trim().toLowerCase()===correct.toLowerCase(),f=document.getElementById('gradeSpellFeedback');
+  f.textContent=ok?'Correct spelling! ⭐':'Try again. Check the letters and spelling.';
+  f.className='feedback '+(ok?'good':'bad');sfx(ok?'good':'bad');if(ok){progress.stars=(progress.stars||0)+1;save()}
+}
+
+/* Grade + level specific Practice 2 */
+function renderPractice2(el){
+  const n=gradeNumber(),ws=words(),w=ws[wordIndex%ws.length];
+  if(n===1){
+    const opts=pickOptions(w,ws,3);
+    el.innerHTML=`<div class="activity-card"><h3>🖼️ Practice 2 · Picture Match</h3><p class="muted">Look at the picture and choose the correct word.</p>
+    <div class="vocab-picture" style="min-height:190px;font-size:85px">${w[3]}</div>
+    <div class="word-options" style="justify-content:center">${opts.map(o=>`<button class="option" onclick="gradeAnswer('${o[0]}','${w[0]}',this,'g1match')">${o[0]}</button>`).join('')}</div>
+    <div class="feedback" id="g1match"></div>${sectionNextButton('Continue to Review →')}</div>`;
+    return;
+  }
+  if(n===2){
+    const target=`I like ${w[0]}.`;
+    const tokens=[{id:0,text:'I'},{id:1,text:'like'},{id:2,text:`${w[0]}.`}];
+    const shuffled=tokens.slice();
+    for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}
+    // Avoid accidentally presenting the answer in its correct order.
+    if(shuffled.every((t,i)=>t.id===i)) shuffled.push(shuffled.shift());
+    window.buildSentenceState={tokens,bank:shuffled.map(t=>t.id),answer:[],target,completed:false,dragging:null};
+    el.innerHTML=`<div class="activity-card"><h3>🧱 Practice 2 · Sentence Builder</h3>
+      <p class="muted">Drag the words into the box in the correct order. You can also tap each word. Tap a word in your sentence to return it.</p>
+      <div id="buildSentenceWidget"></div>
+      <div class="feedback" id="buildFeedback" aria-live="polite"></div>
+      <div class="word-options" style="margin-top:10px"><button class="btn primary" onclick="checkBuildSentence()">Check sentence</button><button class="btn secondary" onclick="resetBuildSentence()">↻ Try again</button></div>
+      ${sectionNextButton('Continue to Review →')}</div>`;
+    renderBuildSentenceWidget();
+    return;
+  }
+  if(n===3){
+    const sentence=sentenceFor(w);
+    el.innerHTML=`<div class="activity-card"><h3>📚 Practice 2 · Grammar + Sentence</h3><p class="muted">Read the sentence and choose the correct form.</p>
+    <div class="example-box"><strong>Sentence:</strong> ${sentence}</div>
+    <div class="word-options"><button class="option" onclick="gradeAnswer('${w[0]}','${w[0]}',this,'g3sent')">${w[0]}</button><button class="option" onclick="gradeAnswer('wrong','${w[0]}',this,'g3sent')">wrong form</button></div>
+    <div class="feedback" id="g3sent"></div>${sectionNextButton('Continue to Review →')}</div>`;
+    return;
+  }
+  if(n===4){
+    const sentence=sentenceFor(w);
+    el.innerHTML=`<div class="activity-card"><h3>📖 Practice 2 · Reading in Context</h3><p class="muted">Read the short context and choose the best meaning.</p>
+    <div class="example-box"><strong>Context:</strong> ${sentence}</div>
+    <div class="word-options">${pickOptions(w,ws,3).map(o=>`<button class="option" onclick="gradeAnswer('${o[0]}','${w[0]}',this,'g4ctx')">${o[0]} — ${o[2]}</button>`).join('')}</div>
+    <div class="feedback" id="g4ctx"></div>${sectionNextButton('Continue to Review →')}</div>`;
+    return;
+  }
+  const context=exampleSentence(w);
+  const alternatives=ws.filter(item=>item!==w && item[0]!==w[0]);
+  const firstAlt=alternatives[(wordIndex+1)%alternatives.length]||alternatives[0];
+  const secondAlt=alternatives[(wordIndex+3)%alternatives.length]||alternatives[1]||firstAlt;
+  const explanationChoices=[
+    {correct:true,text:`It fits because “${w[0]}” means “${w[2]}”, which matches the idea in this example.`},
+    {correct:false,text:`It describes “${firstAlt[0]}” (${firstAlt[2]}), not “${w[0]}”.`},
+    {correct:false,text:`It is about “${secondAlt[0]}” (${secondAlt[2]}), so it does not explain this example.`}
+  ];
+  for(let i=explanationChoices.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[explanationChoices[i],explanationChoices[j]]=[explanationChoices[j],explanationChoices[i]];}
+  window.currentExplanation=explanationChoices;
+  window.explanationSolved=false;
+  el.innerHTML=`<div class="activity-card"><h3>🧠 Practice 2 · Explain Your Choice</h3>
+  <p class="muted">Read the example and choose the explanation that connects the vocabulary word to its meaning.</p>
+  <div class="question" style="margin:12px 0"><div class="pill">Target word · ${w[0]}</div><div class="meaning" style="margin:8px 0">${w[2]}</div>
+  <div class="example-box"><strong>${currentUnit.name} context:</strong> ${context}</div></div>
+  <p><strong>Why is “${w[0]}” the best word for this example?</strong></p>
+  <div class="word-options">${explanationChoices.map((o,i)=>`<button class="option" onclick="gradeExplanation(${o.correct},this)">${o.text}</button>`).join('')}</div>
+  <div class="feedback" id="g5explain" aria-live="polite"></div>${sectionNextButton('Continue to Review →')}</div>`;
+}
+function renderBuildSentenceWidget(){
+  const root=document.getElementById('buildSentenceWidget');
+  const state=window.buildSentenceState;
+  if(!root||!state)return;
+  const tokenById=id=>state.tokens.find(t=>t.id===id);
+  const answer=state.answer.map((id,index)=>{
+    const token=tokenById(id);
+    return `<button type="button" class="build-token build-token-answer" draggable="true" title="Tap to return this word" onclick="removeBuildToken(${id})" ondragstart="startBuildDrag(event,${id},'answer')" ondragend="endBuildDrag()" ondragover="allowBuildDrop(event)" ondrop="dropBuildOnAnswerToken(event,${id})">${token.text}</button>`;
+  }).join('');
+  const bank=state.bank.map(id=>{
+    const token=tokenById(id);
+    return `<button type="button" class="build-token" draggable="true" title="Drag or tap to add this word" onclick="addBuildToken(${id})" ondragstart="startBuildDrag(event,${id},'bank')" ondragend="endBuildDrag()" ondragover="allowBuildDrop(event)" ondrop="dropBuildOnBankToken(event,${id})">${token.text}</button>`;
+  }).join('');
+  root.innerHTML=`<style>
+    .build-label{font-weight:850;color:#72527e;margin:12px 0 7px}
+    .build-answer-zone{min-height:72px;padding:12px;border:2px dashed #e9a8c2;border-radius:16px;background:#fff9fc;display:flex;align-items:center;align-content:center;gap:9px;flex-wrap:wrap;transition:background .15s,border-color .15s}
+    .build-answer-zone:has(.build-token){border-style:solid;background:#fff5fa}
+    .build-bank-zone{min-height:62px;padding:12px;border:1px solid #f0e5ed;border-radius:16px;background:#fffdfd;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+    .build-token{border:1px solid #f2d1df!important;background:#fff!important;color:#a52f6b!important;border-radius:13px!important;padding:11px 17px!important;font-weight:850!important;box-shadow:0 4px 12px rgba(111,105,145,.08)!important;cursor:grab!important;touch-action:manipulation;user-select:none}
+    .build-token:active{cursor:grabbing!important}
+    .build-token-answer{background:#fff0f6!important;border-color:#edb3ca!important}
+    .build-drop-hint{color:#9a8ba0;font-weight:650;font-size:.95rem}
+    @media(max-width:600px){.build-token{padding:10px 13px!important}}
+  </style>
+  <div class="build-label">Your sentence</div>
+  <div class="build-answer-zone" ondragover="allowBuildDrop(event)" ondrop="dropBuildInAnswer(event)">${answer||'<span class="build-drop-hint">Drop words here or tap words below…</span>'}</div>
+  <div class="build-label">Word bank</div>
+  <div class="build-bank-zone" ondragover="allowBuildDrop(event)" ondrop="dropBuildInBank(event)">${bank||'<span class="build-drop-hint">All words are in your sentence.</span>'}</div>`;
+}
+function allowBuildDrop(event){event.preventDefault();if(event.dataTransfer)event.dataTransfer.dropEffect='move'}
+function startBuildDrag(event,id,source){
+  const state=window.buildSentenceState;if(!state)return;
+  state.dragging={id,source};window.buildSkipClick=false;
+  if(event.dataTransfer){event.dataTransfer.effectAllowed='move';event.dataTransfer.setData('text/plain',String(id));}
+}
+function endBuildDrag(){
+  const state=window.buildSentenceState;if(state)state.dragging=null;
+  window.buildSkipClick=true;
+  setTimeout(()=>{window.buildSkipClick=false},120);
+}
+function moveBuildTokenTo(id,source,destination,index){
+  const state=window.buildSentenceState;if(!state)return;
+  const from=source==='answer'?state.answer:state.bank;
+  const to=destination==='answer'?state.answer:state.bank;
+  const fromIndex=from.indexOf(id);if(fromIndex<0)return;
+  from.splice(fromIndex,1);
+  if(from===to&&fromIndex<index)index--;
+  const safeIndex=Math.max(0,Math.min(index,to.length));
+  to.splice(safeIndex,0,id);
+  state.dragging=null;renderBuildSentenceWidget();
+}
+function addBuildToken(id){
+  if(window.buildSkipClick){window.buildSkipClick=false;return;}
+  const s=window.buildSentenceState;if(!s||!s.bank.includes(id))return;
+  moveBuildTokenTo(id,'bank','answer',s.answer.length);
+}
+function removeBuildToken(id){
+  if(window.buildSkipClick){window.buildSkipClick=false;return;}
+  const s=window.buildSentenceState;if(!s||!s.answer.includes(id))return;
+  moveBuildTokenTo(id,'answer','bank',s.bank.length);
+}
+function readBuildDrag(event){
+  const s=window.buildSentenceState;if(!s)return null;
+  if(s.dragging)return s.dragging;
+  const raw=event.dataTransfer&&event.dataTransfer.getData('text/plain');
+  const id=Number(raw);if(Number.isInteger(id)&&[0,1,2].includes(id))return {id,source:s.bank.includes(id)?'bank':'answer'};
+  return null;
+}
+function dropBuildInAnswer(event){
+  event.preventDefault();const s=window.buildSentenceState,d=readBuildDrag(event);if(!s||!d)return;
+  moveBuildTokenTo(d.id,d.source,'answer',s.answer.length);endBuildDrag();
+}
+function dropBuildOnAnswerToken(event,targetId){
+  event.preventDefault();event.stopPropagation();const s=window.buildSentenceState,d=readBuildDrag(event);if(!s||!d||d.id===targetId)return;
+  const at=s.answer.indexOf(targetId);moveBuildTokenTo(d.id,d.source,'answer',Math.max(0,at));endBuildDrag();
+}
+function dropBuildInBank(event){
+  event.preventDefault();const s=window.buildSentenceState,d=readBuildDrag(event);if(!s||!d||d.source!=='answer')return;
+  moveBuildTokenTo(d.id,'answer','bank',s.bank.length);endBuildDrag();
+}
+function dropBuildOnBankToken(event,targetId){
+  event.preventDefault();event.stopPropagation();const s=window.buildSentenceState,d=readBuildDrag(event);if(!s||!d||d.id===targetId||d.source!=='answer')return;
+  const at=s.bank.indexOf(targetId);moveBuildTokenTo(d.id,'answer','bank',Math.max(0,at));endBuildDrag();
+}
+function resetBuildSentence(){
+  const s=window.buildSentenceState;if(!s)return;
+  const shuffled=s.tokens.slice();for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}
+  if(shuffled.every((t,i)=>t.id===i))shuffled.push(shuffled.shift());
+  s.bank=shuffled.map(t=>t.id);s.answer=[];s.completed=false;s.dragging=null;
+  const f=document.getElementById('buildFeedback');if(f){f.textContent='';f.className='feedback';}
+  renderBuildSentenceWidget();
+}
+function checkBuildSentence(){
+  const s=window.buildSentenceState;if(!s)return;
+  const chosen=s.answer.map(id=>s.tokens.find(t=>t.id===id).text).join(' ');
+  const ok=chosen===s.target;
+  const f=document.getElementById('buildFeedback');if(!f)return;
+  f.textContent=ok?'Perfect sentence! ⭐':'Not quite yet. Try arranging the words in a different order.';
+  f.className='feedback '+(ok?'good':'bad');sfx(ok?'good':'bad');
+  if(ok&&!s.completed){s.completed=true;progress.stars=(progress.stars||0)+1;save();}
+}
+function gradeExplanation(isCorrect,btn){
+  if(window.explanationSolved||!btn||btn.disabled)return;
+  const f=document.getElementById('g5explain');
+  document.querySelectorAll('#lessonContent .option').forEach(b=>b.classList.remove('selected'));
+  btn.classList.add('selected');
+  if(!isCorrect){
+    btn.disabled=true;
+    f.textContent='Not quite. Compare the target word’s meaning with the example, then try another explanation.';
+    f.className='feedback bad';sfx('bad');return;
+  }
+  window.explanationSolved=true;
+  document.querySelectorAll('#lessonContent .option').forEach(b=>b.disabled=true);
+  f.textContent='Exactly! You connected the meaning of the vocabulary word to this topic example. ⭐';
+  f.className='feedback good';sfx('good');
+  progress.stars=(progress.stars||0)+1;save();
+}
+
+/* Mini Test after every Unit */
+function miniQuestions(){
+  const ws=words(),n=gradeNumber(),q=[];
+  const a=ws[0],b=ws[Math.min(2,ws.length-1)],c=ws[Math.min(4,ws.length-1)];
+  if(n<=2){
+    q.push({q:`Which word matches ${a[3]}?`,opts:pickOptions(a,ws,3).map(x=>x[0]),ans:a[0]});
+    q.push({q:`What does "${b[0]}" mean?`,opts:pickOptions(b,ws,3).map(x=>x[2]),ans:b[2]});
+    q.push({q:`Which word means "${c[2]}"?`,opts:pickOptions(c,ws,3).map(x=>x[0]),ans:c[0]});
+  }else if(n===3){
+    q.push({q:`Choose the word that fits: "${sentenceFor(a)}"`,opts:pickOptions(a,ws,3).map(x=>x[0]),ans:a[0]});
+    q.push({q:`Which sentence uses "${b[0]}" correctly?`,opts:[`I use ${b[0]} in this sentence.`,`I ${b[0]} yesterday quickly.`,`The ${b[0]} are blue happiness.`],ans:`I use ${b[0]} in this sentence.`});
+    q.push({q:`Which word best completes the sentence?`,opts:pickOptions(c,ws,3).map(x=>x[0]),ans:c[0]});
+  }else{
+    q.push({q:`Read the context and choose the best word: ${sentenceFor(a)}`,opts:pickOptions(a,ws,4).map(x=>x[0]),ans:a[0]});
+    q.push({q:`Which choice best explains "${b[0]}" in context?`,opts:[b[2],`A completely unrelated idea`,`A word from another topic`,`The opposite of the topic`],ans:b[2]});
+    q.push({q:`Which word best fits this situation? ${sentenceFor(c)}`,opts:pickOptions(c,ws,4).map(x=>x[0]),ans:c[0]});
+  }
+  return q;
+}
+function renderMiniTest(el){
+  const qs=miniQuestions();
+  el.innerHTML=`<div class="activity-card"><span class="grade-badge">${currentGrade} · ${currentLevel}</span><h3>📝 Mini Test · ${currentUnit.name}</h3>
+  <p class="muted">Complete the 3 questions to check what you learned in this unit.</p>
+  <div id="miniQuestions">${qs.map((x,i)=>`<div class="big-test-question"><p><strong>${i+1}. ${x.q}</strong></p><div class="big-test-options">${x.opts.map(o=>`<button class="option mini-option" data-q="${i}" data-answer="${encodeURIComponent(o)}" onclick="answerMini(${i},'${encodeURIComponent(o)}','${encodeURIComponent(x.ans)}',this)">${o}</button>`).join('')}</div><div class="feedback" id="mf${i}"></div></div>`).join('')}</div>
+  <button class="btn primary" onclick="finishMiniTest()">Finish Mini Test 🏆</button><div class="feedback" id="miniResult"></div>
+  ${unitScore()!==undefined?`<p class="muted">Best score for this unit: <strong>${unitScore()}%</strong></p>`:''}
+  ${sectionNextButton('Finish Unit · Next Unit →')}</div>`;
+  window.currentMini=qs;window.miniAnswers={};
+}
+function answerMini(i,choice,correct,btn){
+  document.querySelectorAll(`[data-q="${i}"]`).forEach(b=>b.classList.remove('selected'));btn.classList.add('selected');
+  const ok=decodeURIComponent(choice)===decodeURIComponent(correct);window.miniAnswers[i]=ok;
+  const f=document.getElementById('mf'+i);f.textContent=ok?'Correct! ⭐':'Not quite. Try another answer.';f.className='feedback '+(ok?'good':'bad');sfx(ok?'good':'bad');
+}
+function finishMiniTest(){
+  const qs=window.currentMini||[],answered=Object.keys(window.miniAnswers||{}).length;
+  if(answered<qs.length){document.getElementById('miniResult').textContent='Please answer all 3 questions first.';document.getElementById('miniResult').className='feedback bad';sfx('bad');return}
+  const n=Object.values(window.miniAnswers).filter(Boolean).length,score=Math.round(n/qs.length*100);
+  progress.miniScores=progress.miniScores||{};progress.miniScores[miniKey()]=Math.max(progress.miniScores[miniKey()]||0,score);
+  if(score>=67){progress.completed[unitKey()]=true;sfx('complete');}else{sfx('bad')}
+  progress.stars=(progress.stars||0)+n;save();renderHome();
+  document.getElementById('miniResult').textContent=`You scored ${score}%. ${score>=67?'Unit completed! 🏆':'Keep practising and try again!'}`;
+  document.getElementById('miniResult').className='feedback '+(score>=67?'good':'bad');
+  const best=document.querySelector('#lessonContent .best-mini-score');
+  if(best)best.textContent=`Best score for this unit: ${unitScore()}%`;
+}
+function startBigTest(){currentTab='Big Test';renderBigTest()}
+function renderBigTest(){
+  const el=document.getElementById('lessonContent');
+  const qs=topics.map((t,i)=>{const ws=t.words[pathToData(currentLevel)],w=ws[0];return {q:`${i+1}. ${sentenceFor(w)}`,opts:pickOptions(w,ws,4).map(x=>x[0]),ans:w[0],topic:t.name}}).slice(0,4);
+  el.innerHTML=`<div class="activity-card"><span class="grade-badge">${currentGrade} · ${currentLevel}</span><h3>🏆 Big Mini Test · 4 Units</h3><p class="muted">A mixed review of Animals, Food, Colors and Family.</p>
+  <div id="bigQuestions">${qs.map((x,i)=>`<div class="big-test-question"><p><strong>${x.q}</strong></p><div class="big-test-options">${x.opts.map(o=>`<button class="option" data-big="${i}" onclick="answerBig(${i},'${encodeURIComponent(o)}','${encodeURIComponent(x.ans)}',this)">${o}</button>`).join('')}</div><div class="feedback" id="bf${i}"></div></div>`).join('')}</div>
+  <button class="btn primary" onclick="finishBigTest()">Finish Big Mini Test 🏆</button><div class="feedback" id="bigResult"></div></div>`;
+  window.bigQuestions=qs;window.bigAnswers={};
+  showPage('lesson');
+}
+function answerBig(i,choice,correct,btn){
+  document.querySelectorAll(`[data-big="${i}"]`).forEach(b=>b.classList.remove('selected'));btn.classList.add('selected');
+  const ok=decodeURIComponent(choice)===decodeURIComponent(correct);window.bigAnswers[i]=ok;
+  const f=document.getElementById('bf'+i);f.textContent=ok?'Correct! ⭐':'Try again!';f.className='feedback '+(ok?'good':'bad');sfx(ok?'good':'bad');
+}
+function finishBigTest(){
+  const qs=window.bigQuestions||[],n=Object.values(window.bigAnswers||{}).filter(Boolean).length;
+  if(Object.keys(window.bigAnswers||{}).length<qs.length){document.getElementById('bigResult').textContent='Please answer all 4 questions first.';document.getElementById('bigResult').className='feedback bad';return}
+  const score=Math.round(n/qs.length*100);progress.bigScores=progress.bigScores||{};progress.bigScores[bigKey()]=Math.max(progress.bigScores[bigKey()]||0,score);save();sfx(score>=67?'complete':'bad');
+  document.getElementById('bigResult').textContent=`Big Mini Test score: ${score}% ${score>=67?'🎉 Great job!':'Keep practising and try again!'}`;
+  document.getElementById('bigResult').className='feedback '+(score>=67?'good':'bad');updateBigBest();
+}
+function updateBigBest(){const el=document.getElementById('bigTestBest');if(!el)return;const sc=(progress.bigScores||{})[bigKey()];el.textContent=sc!==undefined?`Best score: ${sc}%`:''}
+
+/* Make Review and completion use grade/path keys, while keeping the original review UI */
+function finishReview(){
+  const total=4,n=Object.values(reviewAnswers||{}).filter(Boolean).length;
+  let f=document.getElementById('reviewResult');if(!f)return;
+  f.textContent=`You got ${n} out of ${total} correct! ${n>=3?'Great work! 🎉':'Keep practising! 💗'}`;
+  f.className='feedback '+(n>=3?'good':'bad');sfx(n>=3?'complete':'bad');
+  progress.reviewScores=progress.reviewScores||{};progress.reviewScores[`${currentGrade}-${currentLevel}-${currentUnit.id}`]=Math.max(progress.reviewScores[`${currentGrade}-${currentLevel}-${currentUnit.id}`]||0,Math.round(n/total*100));
+  if(n>=3){progress.completed[unitKey()]=true;progress.stars=(progress.stars||0)+1}
+  save();renderHome();
+}
+function completeUnit(){
+  progress.completed[unitKey()]=true;progress.stars=(progress.stars||0)+1;save();renderHome();sfx('complete');
+}
+function renderProgress(){
+  const completed=Object.keys(progress.completed||{}).length,wordsDone=Object.keys(progress.words||{}).length;
+  document.getElementById('statUnits').textContent=completed;
+  document.getElementById('statWords').textContent=wordsDone;
+  document.getElementById('statStars').textContent='⭐ '+(progress.stars||0);
+  const total=5*3*4,pct=Math.round(completed/total*100),scores=Object.values(progress.miniScores||{});
+  document.getElementById('progressList').innerHTML=`<div class="stat" style="margin:12px 0;text-align:left"><strong>${pct}%</strong><span>Overall unit completion</span><div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div><p class="muted">Mini Test average: ${scores.length?Math.round(scores.reduce((a,b)=>a+b,0)/scores.length):0}% · ${scores.length} test(s) recorded</p></div>`+
+  Object.keys(gradeConfig).map(g=>`<h4>${gradeConfig[g].icon} ${g}</h4>`+
+    Object.keys(pathConfig).map(l=>`<div class="activity-card" style="margin:8px 0"><strong>${pathConfig[l].icon} ${l}</strong>`+
+      topics.map(t=>{const k=`${g}-${l}-${t.id}`,done=progress.completed[k],sc=(progress.miniScores||{})['mini-'+k];return `<div style="display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)"><span>${t.emoji} ${t.name}</span><strong style="color:${done?'#26965d':'#9b82a8'}">${done?'✓ Completed':sc!==undefined?'Best '+sc+'%':'Not completed yet'}</strong></div>`}).join('')+
+    `</div>`).join('')).join('');
+}
+function initFlash(){
+  const sel=document.getElementById('flashUnit');
+  if(!sel)return;
+  if(!sel.options.length)sel.innerHTML=topics.map(t=>`<option value="${t.id}">${t.name}</option>`).join('');
+  renderFlashcard();
+}
+function flashWords(){
+  const t=topics.find(x=>x.id===document.getElementById('flashUnit').value)||topics[0];
+  const path=document.getElementById('flashLevel').value;
+  return t.words[pathToData(path)]||t.words.Basic;
+}
+function renderFlashcard(){
+  flashIndex=0;flashFlipped=false;const card=document.getElementById('flashCard'),w=flashWords()[0];
+  card.classList.remove('is-flipped');card.innerHTML=flashMarkup(w,false);
+  document.getElementById('flashCount').textContent=`${currentGrade} · ${document.getElementById('flashLevel').value} · Card 1 of ${flashWords().length}`;
+}
+function updateFlash(){
+  flashFlipped=false;const card=document.getElementById('flashCard'),w=flashWords()[flashIndex];
+  card.classList.remove('is-flipped');card.innerHTML=flashMarkup(w,false);
+  document.getElementById('flashCount').textContent=`${currentGrade} · ${document.getElementById('flashLevel').value} · Card ${flashIndex+1} of ${flashWords().length}`;
+}
+function nextFlash(){flashIndex=(flashIndex+1)%flashWords().length;updateFlash()}
+function prevFlash(){flashIndex=(flashIndex-1+flashWords().length)%flashWords().length;updateFlash()}
+function speakFlash(){speak(flashWords()[flashIndex][0])}
+function renderUnitFlash(el){
+  flashIndex=0;flashFlipped=false;let w=words()[0];
+  el.innerHTML=`<div class="activity-card"><span class="grade-badge">${currentGrade} · ${currentLevel}</span><h3>🃏 Flashcards · ${currentUnit.name}</h3><p class="muted">These cards follow the vocabulary for this grade and level.</p>
+  <div class="flashcard" id="unitFlashCard" onclick="flipUnitFlashcard()">${flashMarkup(w,false)}</div>
+  <div class="flash-actions"><button class="btn secondary" onclick="unitFlashMove(-1)">← Previous</button><button class="btn primary" onclick="flipUnitFlashcard()">Flip card 🔄</button><button class="btn secondary" onclick="unitFlashMove(1)">Next →</button><button class="btn secondary" onclick="speak(words()[flashIndex][0])">🔊 Listen</button></div>
+  <p class="muted" id="unitFlashCount" style="text-align:center">Card 1 of ${words().length}</p>${sectionNextButton('Finish Unit →')}</div>`;
+}
+function unitFlashMove(n){
+  flashIndex=(flashIndex+n+words().length)%words().length;flashFlipped=false;
+  const card=document.getElementById('unitFlashCard');card.classList.remove('is-flipped');card.innerHTML=flashMarkup(words()[flashIndex],false);
+  document.getElementById('unitFlashCount').textContent=`Card ${flashIndex+1} of ${words().length}`;
+}
+function flipUnitFlashcard(){flashFlipped=!flashFlipped;document.getElementById('unitFlashCard').classList.toggle('is-flipped',flashFlipped)}
+
+/* Final grade-aware Review completion */
+function finishReview(){
+  const total=window.reviewTotal||4,n=Object.values(reviewAnswers||{}).filter(Boolean).length;
+  let f=document.getElementById('reviewResult');if(!f)return;
+  const score=Math.round(n/total*100);
+  f.textContent=`You got ${n} out of ${total} correct! ${score>=75?'Great job! 🎉':'Keep practising! 💗'}`;
+  f.className='feedback '+(score>=75?'good':'bad');
+  sfx(score>=75?'complete':'bad');
+  progress.reviewScores=progress.reviewScores||{};
+  progress.reviewScores[unitKey()]=Math.max(progress.reviewScores[unitKey()]||0,score);
+  if(score>=75){progress.completed[unitKey()]=true;progress.stars=(progress.stars||0)+1;}
+  save();renderHome();
+}
+
+
+/* ===== Unified Grade → Level → Unit → Vocabulary data layer ===== */
+const learningData = {};
+const learningLevelNames = ['Learn','Explore','Challenge'];
+const animalCurriculum = {
+ 'Grade 1': {
+  Learn:[['Dog','/dɒɡ/','Con chó','🐶','I have a dog.'],['Cat','/kæt/','Con mèo','🐱','The cat is sleeping.'],['Bird','/bɜːd/','Con chim','🐦','A bird can sing.'],['Fish','/fɪʃ/','Con cá','🐠','The fish swims in the water.']],
+  Explore:[['Duck','/dʌk/','Con vịt','🦆','The duck is on the pond.'],['Rabbit','/ˈræbɪt/','Con thỏ','🐰','The rabbit eats a carrot.'],['Horse','/hɔːs/','Con ngựa','🐴','The horse can run.'],['Cow','/kaʊ/','Con bò','🐮','The cow gives us milk.']],
+  Challenge:[['Lion','/ˈlaɪən/','Sư tử','🦁','The lion is a big wild animal.'],['Tiger','/ˈtaɪɡə/','Con hổ','🐯','The tiger has orange fur.'],['Monkey','/ˈmʌŋki/','Con khỉ','🐵','The monkey can climb a tree.'],['Elephant','/ˈelɪfənt/','Con voi','🐘','The elephant has a long trunk.']]
+ },
+ 'Grade 2': {
+  Learn:[['Tail','/teɪl/','Cái đuôi','🐒','A dog wags its tail.'],['Wing','/wɪŋ/','Cánh','🪽','A bird has two wings.'],['Fur','/fɜː/','Lông thú','🦊','A rabbit has soft fur.'],['Beak','/biːk/','Mỏ chim','🐦','A bird uses its beak to eat.']],
+  Explore:[['Feather','/ˈfeðə/','Lông vũ','🪶','A feather is light and soft.'],['Claw','/klɔː/','Móng vuốt','🐻','A bear has sharp claws.'],['Horn','/hɔːn/','Sừng','🦏','A rhino has a strong horn.'],['Shell','/ʃel/','Mai / vỏ cứng','🐢','A turtle has a hard shell.']],
+  Challenge:[['Whiskers','/ˈwɪskəz/','Ria mép động vật','🐱','A cat uses its whiskers to sense things.'],['Paws','/pɔːz/','Bàn chân thú','🐾','A puppy has four paws.'],['Scales','/skeɪlz/','Vảy','🐟','Fish have scales on their bodies.'],['Trunk','/trʌŋk/','Vòi voi','🐘','An elephant drinks with its trunk.']]
+ },
+ 'Grade 3': {
+  Learn:[['Run','/rʌn/','Chạy','🐎','A horse can run fast.'],['Jump','/dʒʌmp/','Nhảy','🐇','A rabbit can jump.'],['Swim','/swɪm/','Bơi','🐬','Fish swim in water.'],['Fly','/flaɪ/','Bay','🦅','Birds fly in the sky.']],
+  Explore:[['Climb','/klaɪm/','Leo trèo','🐒','Monkeys climb tall trees.'],['Crawl','/krɔːl/','Bò / trườn','🐍','A snake can crawl on the ground.'],['Hunt','/hʌnt/','Săn mồi','🦁','Lions hunt for food.'],['Hide','/haɪd/','Ẩn nấp','🦎','Small animals hide from danger.']],
+  Challenge:[['Protect','/prəˈtekt/','Bảo vệ','🐘','Some animals protect their babies.'],['Chase','/tʃeɪs/','Đuổi theo','🐕','The dog likes to chase a ball.'],['Breathe','/briːð/','Thở','🐬','Dolphins breathe air at the surface.'],['Survive','/səˈvaɪv/','Sinh tồn','🐻','Animals need food and water to survive.']]
+ },
+ 'Grade 4': {
+  Learn:[['Mammal','/ˈmæməl/','Động vật có vú','🐘','A dog is a mammal.'],['Bird','/bɜːd/','Chim','🐦','A bird has feathers and a beak.'],['Fish','/fɪʃ/','Cá','🐠','Most fish live in water.'],['Insect','/ˈɪnsekt/','Côn trùng','🦋','An ant is an insect.']],
+  Explore:[['Reptile','/ˈreptaɪl/','Động vật bò sát','🐊','A snake is a reptile.'],['Amphibian','/æmˈfɪbiən/','Động vật lưỡng cư','🐸','A frog is an amphibian.'],['Aquatic','/əˈkwætɪk/','Sống dưới nước','🐬','Dolphins are aquatic animals.'],['Wild','/waɪld/','Hoang dã','🐅','A tiger is a wild animal.']],
+  Challenge:[['Nocturnal','/nɒkˈtɜːnl/','Hoạt động về đêm','🦉','An owl is a nocturnal animal.'],['Herbivore','/ˈhɜːbɪvɔː/','Động vật ăn thực vật','🐼','A panda is a herbivore.'],['Carnivore','/ˈkɑːnɪvɔː/','Động vật ăn thịt','🦁','A lion is a carnivore.'],['Omnivore','/ˈɒmnɪvɔː/','Động vật ăn tạp','🐻','A bear is an omnivore.']]
+ },
+ 'Grade 5': {
+  Learn:[['Habitat','/ˈhæbɪtæt/','Môi trường sống','🌳','A forest is a habitat for many animals.'],['Species','/ˈspiːʃiːz/','Loài','🦊','The tiger is a protected species.'],['Predator','/ˈpredətə/','Động vật săn mồi','🐅','A predator hunts other animals.'],['Prey','/preɪ/','Con mồi','🐇','A rabbit can be prey for a fox.']],
+  Explore:[['Endangered','/ɪnˈdeɪndʒəd/','Có nguy cơ tuyệt chủng','🐼','The sea turtle is an endangered animal.'],['Migration','/maɪˈɡreɪʃən/','Sự di cư','🦅','Migration helps birds find warmer places.'],['Adaptation','/ˌædæpˈteɪʃən/','Sự thích nghi','🦎','Camouflage is an adaptation.'],['Ecosystem','/ˈiːkəʊsɪstəm/','Hệ sinh thái','🌿','A pond is a small ecosystem.']],
+  Challenge:[['Biodiversity','/ˌbaɪəʊdaɪˈvɜːsəti/','Đa dạng sinh học','🌍','Rainforests have rich biodiversity.'],['Food chain','/ˈfuːd tʃeɪn/','Chuỗi thức ăn','🔗','A food chain shows who eats whom.'],['Extinction','/ɪkˈstɪŋkʃən/','Sự tuyệt chủng','🦤','Habitat loss can cause extinction.'],['Conservation','/ˌkɒnsəˈveɪʃən/','Sự bảo tồn','🌱','Conservation helps protect wild animals.']]
+ }
+};
+function makeExample(topicId, w) {
+ if (w[4]) return w[4];
+ const word=w[0], id=topicId;
+ const templates={
+  food:`We can use ${word.toLowerCase()} when we talk about food.`,
+  colors:`The word ${word.toLowerCase()} describes a color or its appearance.`,
+  family:`${word} is a word we use when talking about family.`
+ };
+ return templates[id] || `This is an example of ${word.toLowerCase()}.`;
+}
+for (const grade of Object.keys(gradeConfig)) {
+ learningData[grade]={};
+ for (const level of learningLevelNames) learningData[grade][level]={};
+ for (const topic of topics) {
+  if(topic.id==='animals') {
+   for(const level of learningLevelNames) learningData[grade][level][topic.id]=animalCurriculum[grade][level].map(x=>[...x]);
+  } else {
+   const source=(gradeVocabulary[topic.id]||{})[grade]||topic.words.Basic;
+   const groups=[source.slice(0,3),source.slice(3,6),source.slice(6)];
+   learningLevelNames.forEach((level,index)=>{
+    learningData[grade][level][topic.id]=groups[index].map(w=>[...w,makeExample(topic.id,w)]);
+   });
+  }
+ }
+}
+// Enrich every Grade + Level + Unit with a full set of 8 vocabulary items.
+// Each item follows the same [word, IPA, Vietnamese, emoji, example] structure.
+const extraVocabulary = {
+ animals: {
+  'Grade 1': {Learn:[['Puppy','/ˈpʌpi/','Chó con','🐕','The puppy is small.'],['Kitten','/ˈkɪtn/','Mèo con','🐈','The kitten is cute.'],['Parrot','/ˈpærət/','Con vẹt','🦜','The parrot can talk.'],['Turtle','/ˈtɜːtəl/','Con rùa','🐢','The turtle walks slowly.']],Explore:[['Goat','/ɡəʊt/','Con dê','🐐','The goat eats grass.'],['Sheep','/ʃiːp/','Con cừu','🐑','The sheep has wool.'],['Pig','/pɪɡ/','Con lợn','🐷','The pig is pink.'],['Frog','/frɒɡ/','Con ếch','🐸','The frog can jump.']],Challenge:[['Zebra','/ˈziːbrə/','Ngựa vằn','🦓','A zebra has black and white stripes.'],['Giraffe','/dʒəˈrɑːf/','Hươu cao cổ','🦒','A giraffe has a long neck.'],['Crocodile','/ˈkrɒkədaɪl/','Cá sấu','🐊','A crocodile has a long tail.'],['Kangaroo','/ˌkæŋɡəˈruː/','Chuột túi','🦘','A kangaroo can hop.']]},
+  'Grade 2': {Learn:[['Neck','/nek/','Cổ','🦒','A giraffe has a long neck.'],['Leg','/leɡ/','Chân','🐾','A dog has four legs.'],['Teeth','/tiːθ/','Răng','🦷','A rabbit has strong teeth.'],['Skin','/skɪn/','Da','🐘','An elephant has thick skin.']],Explore:[['Mane','/meɪn/','Bờm','🦁','A lion has a mane.'],['Antler','/ˈæntlə/','Gạc','🦌','A deer can have antlers.'],['Tusks','/tʌsks/','Ngà','🐘','An elephant has tusks.'],['Fin','/fɪn/','Vây cá','🐟','A fish uses its fins to swim.']],Challenge:[['Pouch','/paʊtʃ/','Túi trước bụng thú','🦘','A kangaroo carries its baby in a pouch.'],['Hoof','/huːf/','Móng guốc','🐴','A horse has a hard hoof.'],['Antenna','/ænˈtenə/','Râu côn trùng','🦋','An insect has antennae.'],['Spots','/spɒts/','Đốm','🐆','A leopard has dark spots.']]},
+  'Grade 3': {Learn:[['Gallop','/ˈɡæləp/','Phi nước đại','🐎','Horses gallop across the field.'],['Peck','/pek/','Mổ','🐔','A hen pecks at the seeds.'],['Bark','/bɑːk/','Sủa','🐶','Dogs bark when they hear a sound.'],['Roar','/rɔː/','Gầm','🦁','Lions roar loudly.']],Explore:[['Dive','/daɪv/','Lặn','🐬','Dolphins dive under the water.'],['Swing','/swɪŋ/','Đu đưa','🐒','Monkeys swing from branches.'],['Sting','/stɪŋ/','Chích','🐝','A bee can sting.'],['Migrate','/maɪˈɡreɪt/','Di cư','🦅','Some birds migrate in winter.']],Challenge:[['Camouflage','/ˈkæməflɑːʒ/','Ngụy trang','🦎','A chameleon uses camouflage.'],['Communicate','/kəˈmjuːnɪkeɪt/','Giao tiếp','🐬','Dolphins communicate with sounds.'],['Hibernate','/ˈhaɪbəneɪt/','Ngủ đông','🐻','Some bears hibernate in winter.'],['Defend','/dɪˈfend/','Tự vệ','🦔','A hedgehog can defend itself.']]},
+  'Grade 4': {Learn:[['Vertebrate','/ˈvɜːtɪbrət/','Động vật có xương sống','🐟','A fish is a vertebrate.'],['Invertebrate','/ɪnˈvɜːtɪbrət/','Động vật không xương sống','🪼','A jellyfish is an invertebrate.'],['Feathered','/ˈfeðəd/','Có lông vũ','🪶','Birds are feathered animals.'],['Cold-blooded','/ˌkəʊld ˈblʌdɪd/','Máu lạnh','🐍','Many reptiles are cold-blooded.']],Explore:[['Mollusk','/ˈmɒləsk/','Động vật thân mềm','🐌','A snail is a mollusk.'],['Crustacean','/krʌˈsteɪʃən/','Động vật giáp xác','🦀','A crab is a crustacean.'],['Primate','/ˈpraɪmeɪt/','Động vật linh trưởng','🐒','A monkey is a primate.'],['Marine','/məˈriːn/','Thuộc biển','🐳','Whales are marine animals.']],Challenge:[['Scavenger','/ˈskævɪndʒə/','Động vật ăn xác','🦅','A vulture is a scavenger.'],['Camouflage','/ˈkæməflɑːʒ/','Sự ngụy trang','🦎','Camouflage helps animals hide.'],['Territory','/ˈterɪtəri/','Lãnh thổ','🐺','A wolf may defend its territory.'],['Food web','/ˈfuːd web/','Lưới thức ăn','🕸️','A food web links many food chains.']]},
+  'Grade 5': {Learn:[['Population','/ˌpɒpjəˈleɪʃən/','Quần thể','🐘','A population is a group of one species.'],['Community','/kəˈmjuːnəti/','Quần xã','🌳','A forest community has many species.'],['Environment','/ɪnˈvaɪrənmənt/','Môi trường','🌍','Animals need a safe environment.'],['Resource','/rɪˈsɔːs/','Nguồn tài nguyên','💧','Water is an important resource.']],Explore:[['Camouflage','/ˈkæməflɑːʒ/','Sự ngụy trang','🦎','Camouflage can protect an animal.'],['Competition','/ˌkɒmpəˈtɪʃən/','Sự cạnh tranh','🦌','Animals compete for food.'],['Symbiosis','/ˌsɪmbaɪˈəʊsɪs/','Sự cộng sinh','🐠','Some sea animals live in symbiosis.'],['Food web','/ˈfuːd web/','Lưới thức ăn','🕸️','A food web connects organisms.']],Challenge:[['Deforestation','/diːˌfɒrɪˈsteɪʃən/','Nạn phá rừng','🪓','Deforestation destroys habitats.'],['Poaching','/ˈpəʊtʃɪŋ/','Săn bắt trái phép','🚫','Poaching threatens wild animals.'],['Rehabilitation','/ˌriːəˌbɪlɪˈteɪʃən/','Sự phục hồi','🐢','Wildlife rehabilitation helps injured animals.'],['Sustainability','/səˌsteɪnəˈbɪləti/','Tính bền vững','🌱','Sustainability protects nature for the future.']]}
+ },
+ food: {
+  Learn:[['Orange','/ˈɒrɪndʒ/','Quả cam','🍊','I eat an orange.'],['Grapes','/ɡreɪps/','Nho','🍇','The grapes are sweet.'],['Cheese','/tʃiːz/','Phô mai','🧀','I like cheese.'],['Soup','/suːp/','Súp','🍲','The soup is hot.'],['Juice','/dʒuːs/','Nước ép','🧃','I drink orange juice.'],['Chicken','/ˈtʃɪkɪn/','Thịt gà','🍗','We have chicken for lunch.']],
+  Explore:[['Pancake','/ˈpænkeɪk/','Bánh kếp','🥞','We make pancakes for breakfast.'],['Sandwich','/ˈsænwɪdʒ/','Bánh mì kẹp','🥪','I pack a sandwich for school.'],['Noodles','/ˈnuːdəlz/','Mì','🍜','She eats noodles for dinner.'],['Seafood','/ˈsiːfuːd/','Hải sản','🦐','Seafood comes from the sea.'],['Dessert','/dɪˈzɜːt/','Món tráng miệng','🍨','Fruit can be a healthy dessert.'],['Recipe','/ˈresəpi/','Công thức','📖','This recipe is easy to follow.']],
+  Challenge:[['Carbohydrate','/ˌkɑːbəʊˈhaɪdreɪt/','Chất bột đường','🍞','Rice is a source of carbohydrate.'],['Antioxidant','/ˌæntiˈɒksɪdənt/','Chất chống oxy hóa','🫐','Some berries contain antioxidants.'],['Hydration','/haɪˈdreɪʃən/','Sự cung cấp nước','💧','Hydration is important on hot days.'],['Additive','/ˈædətɪv/','Chất phụ gia','🧪','A food additive can change taste or color.'],['Allergen','/ˈælədʒən/','Chất gây dị ứng','🥜','Peanuts are a common allergen.'],['Fermentation','/ˌfɜːmenˈteɪʃən/','Sự lên men','🥣','Fermentation is used to make yogurt.']]},
+ colors: {
+  Learn:[['Gray','/ɡreɪ/','Màu xám','🩶','The elephant is gray.'],['Violet','/ˈvaɪələt/','Màu tím violet','🟣','The flower is violet.'],['Cream','/kriːm/','Màu kem','🤍','The wall is cream.'],['Maroon','/məˈruːn/','Màu đỏ nâu','🟥','His bag is maroon.'],['Peach','/piːtʃ/','Màu đào','🍑','The dress is peach.'],['Mint','/mɪnt/','Màu xanh bạc hà','🌿','The room is mint green.']],
+  Explore:[['Pattern','/ˈpætən/','Họa tiết','🎨','The shirt has a colorful pattern.'],['Striped','/straɪpt/','Có sọc','👕','The tiger is striped.'],['Spotted','/ˈspɒtɪd/','Có đốm','🐆','The dog is spotted.'],['Pastel','/ˈpæstəl/','Màu pastel','🌸','Pastel colors look soft.'],['Metallic','/məˈtælɪk/','Ánh kim','✨','The bag has a metallic shine.'],['Fluorescent','/ˌflʊəˈresənt/','Huỳnh quang','💡','The fluorescent sign is bright.']],
+  Challenge:[['Saturation','/ˌsætʃəˈreɪʃən/','Độ bão hòa','🎨','Saturation changes how strong a color looks.'],['Opacity','/əʊˈpæsəti/','Độ đục','🫧','Opacity controls how see-through a color is.'],['Complementary','/ˌkɒmplɪˈmentəri/','Bổ túc','🟣','Blue and orange are complementary colors.'],['Pigment','/ˈpɪɡmənt/','Chất màu','🖌️','Pigment gives paint its color.'],['Spectrum','/ˈspektrəm/','Quang phổ','🌈','A rainbow shows a spectrum of colors.'],['Translucent','/trænzˈluːsənt/','Trong mờ','🪟','Frosted glass is translucent.']]},
+ family: {
+  Learn:[['Daughter','/ˈdɔːtə/','Con gái','👧','Their daughter is six years old.'],['Parents','/ˈpeərənts/','Cha mẹ','👨‍👩‍👧','My parents are kind.'],['Grandchild','/ˈɡræntʃaɪld/','Cháu','👶','The grandchild visits every Sunday.'],['Wife','/waɪf/','Vợ','👩','His wife is a teacher.'],['Husband','/ˈhʌzbənd/','Chồng','👨','Her husband cooks dinner.'],['Twins','/twɪnz/','Sinh đôi','👭','The twins look alike.']],
+  Explore:[['Stepfather','/ˈstepˌfɑːðə/','Cha dượng','👨','Her stepfather is friendly.'],['Stepmother','/ˈstepˌmʌðə/','Mẹ kế','👩','His stepmother reads with him.'],['Half-sister','/ˈhɑːf ˌsɪstə/','Chị/em gái cùng cha hoặc mẹ','👧','My half-sister lives nearby.'],['In-laws','/ˈɪn lɔːz/','Gia đình bên vợ/chồng','👪','We visit our in-laws at the weekend.'],['Relative','/ˈrelətɪv/','Họ hàng','👨‍👩‍👧‍👦','A cousin is a relative.'],['Generation','/ˌdʒenəˈreɪʃən/','Thế hệ','👵','Three generations live together.']],
+  Challenge:[['Ancestry','/ˈænsestri/','Dòng dõi','🌳','She is learning about her ancestry.'],['Genealogy','/ˌdʒiːniˈælədʒi/','Gia phả học','📜','Genealogy studies family history.'],['Kinship','/ˈkɪnʃɪp/','Quan hệ huyết thống','🤝','Kinship can connect large families.'],['Tradition','/trəˈdɪʃən/','Truyền thống','🎎','Our family has a special tradition.'],['Inheritance','/ɪnˈherɪtəns/','Sự thừa kế','🏡','Inheritance can pass from one generation to another.'],['Reunion','/ˌriːˈjuːniən/','Buổi đoàn tụ','🎉','The family reunion is in July.']]}
+};
+const gradeKeys=Object.keys(gradeConfig);
+for (const grade of gradeKeys) {
+ const gi=gradeKeys.indexOf(grade);
+ for (const level of learningLevelNames) {
+  for (const topic of topics) {
+   const list=learningData[grade][level][topic.id];
+   const pool=topic.id==='animals' ? (extraVocabulary.animals[grade][level]||[]) : (extraVocabulary[topic.id][level]||[]);
+   for (const item of pool) {
+    if(list.length>=8) break;
+    if(!list.some(w=>w[0].toLowerCase()===item[0].toLowerCase())) list.push([...item]);
+   }
+   // Guarantee a minimum of eight distinct entries even if a source list changes later.
+   let n=1;
+   while(list.length<8){
+    const fallback=[`Extra ${topic.name} ${gi+1}-${n}`,`/ˈekstrə/`,`Từ bổ sung về ${topic.name.toLowerCase()}`,'✨',`We can learn about ${topic.name.toLowerCase()} in class.`];
+    if(!list.some(w=>w[0]===fallback[0])) list.push(fallback);
+    n++;
+   }
+   if(list.length>10) list.length=10;
+  }
+ }
+}
+
+function words(){
+ const list=learningData[currentGrade]?.[currentLevel]?.[currentUnit.id];
+ return list && list.length ? list : [];
+}
+function exampleSentence(w){return makeExample(currentUnit.id,w)}
+function gradeUnitHTML(t){
+ const list=learningData[currentGrade]?.[currentLevel]?.[t.id]||[];
+ const key=`${currentGrade}-${currentLevel}-${t.id}`;
+ const done=!!progress.completed[key], score=(progress.miniScores||{})[`mini-${key}`];
+ return `<div class="unit-card" onclick="selectUnit('${t.id}')">
+  <div class="unit-pic" style="--bg:${t.bg}">${unitArt(t.id)}</div>
+  <span class="mini-score">${done?'🏆 Completed':score!==undefined?'📝 Best '+score+'%':`${list.length} words`}</span>
+  <h3>${t.name}</h3><p>${currentGrade} · ${currentLevel} · ${list.length} vocabulary words</p>
+  <div class="progress-track"><div class="progress-fill" style="width:${done?100:score||0}%"></div></div>
+ </div>`;
+}
+function renderVocabulary(el){
+ const ws=words(); if(!ws.length){el.innerHTML='<p class="notice">No vocabulary is available for this selection yet.</p>';return}
+ wordIndex=Math.min(wordIndex,ws.length-1);
+ const w=ws[wordIndex];
+ el.innerHTML=`<div class="vocab-card"><div class="vocab-picture">${w[3]}</div><div class="vocab-info">
+ <span class="pill">${currentGrade} · ${currentLevel} · WORD ${wordIndex+1} OF ${ws.length}</span>
+ <h3>${w[0]}</h3><div class="ipa">${w[1]}</div>
+ <button class="sound" onclick="speak('${w[0].replace(/'/g,"\\'")}')">🔊 Listen to pronunciation</button>
+ <div class="meaning">${w[2]}</div><div class="example-box"><strong>Example:</strong> ${exampleSentence(w)}</div>
+ <p class="muted">${gradeNumber()<=2?'Look, listen and say the word aloud.':'Read the example and think about how the word is used.'}</p>
+ </div></div>
+ <div class="vocab-controls"><button class="btn secondary" ${wordIndex===0?'disabled':''} onclick="changeWord(-1)">← Previous</button>
+ <span class="dots">${wordIndex+1} / ${ws.length}</span>
+ <button class="btn primary" onclick="changeWord(1)">${wordIndex===ws.length-1?'Practice 1 →':'Next →'}</button></div>
+ ${sectionNextButton('Continue to Practice 1 →')}`;
+}
+function renderReview(el){
+ const ws=words(); reviewAnswers={}; window.reviewTotal=4;
+ const indexes=[0,1,2,3].map(i=>i%ws.length), q=[];
+ q.push({w:ws[indexes[0]],prompt:gradeNumber()<=2?'Which word matches this picture?':'Choose the word that completes the example.',type:'word'});
+ q.push({w:ws[indexes[1]],prompt:`What does “${ws[indexes[1]][0]}” mean?`,type:'meaning'});
+ q.push({w:ws[indexes[2]],prompt:'Listen and choose the word you hear.',type:'listen'});
+ q.push({w:ws[indexes[3]],prompt:`Which example uses “${ws[indexes[3]][0]}” correctly?`,type:'sentence'});
+ const html=`<div class="activity"><h3>⭐ Review · ${currentGrade} · ${currentLevel}</h3>
+ <div class="review-level-note"><span class="note-icon">🌟</span><span>Review the vocabulary from this exact Grade, Level and Unit.</span></div>
+ <div class="review-list">${q.map((item,i)=>{
+  const w=item.w, opts=pickOptions(w,ws,Math.min(4,ws.length));
+  if(item.type==='word') return `<div class="question"><div style="font-size:44px;text-align:center">${w[3]}</div><p>${i+1}. ${item.prompt}</p><div class="word-options">${opts.map(o=>`<button class="option" name="q${i}" onclick="answerReview(${i},'${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf${i}"></div></div>`;
+  if(item.type==='meaning') return `<div class="question"><p>${i+1}. ${item.prompt}</p><div class="word-options">${pickOptions(w,ws,Math.min(4,ws.length)).map(o=>`<button class="option" name="q${i}" onclick="answerReview(${i},'${o[2]}','${w[2]}',this)">${o[2]}</button>`).join('')}</div><div class="feedback" id="rf${i}"></div></div>`;
+  if(item.type==='listen') return `<div class="question"><p>${i+1}. ${item.prompt}</p><button class="sound" onclick="speak('${w[0]}')">🔊 Play audio</button><div class="word-options">${opts.map(o=>`<button class="option" name="q${i}" onclick="answerReview(${i},'${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div><div class="feedback" id="rf${i}"></div></div>`;
+  return `<div class="question"><p>${i+1}. ${item.prompt}</p><div class="example-box">${exampleSentence(w)}</div><div class="word-options">${[`This sentence uses ${w[0]} correctly.`,`This sentence is about a different topic.`,`The word is used with the opposite meaning.`].map((v,j)=>`<button class="option" name="q${i}" onclick="answerReview(${i},'${j===0?'yes':'no'}','yes',this)">${v}</button>`).join('')}</div><div class="feedback" id="rf${i}"></div></div>`;
+ }).join('')}</div><button class="btn primary" style="margin-top:15px" onclick="finishReview()">Finish review 🏆</button><div class="feedback" id="reviewResult"></div>${sectionNextButton('Continue to Mini Test →')}</div>`;
+ el.innerHTML=html;
+}
+function flashWords(){
+ const topic=topics.find(t=>t.id===document.getElementById('flashUnit')?.value)||topics[0];
+ const grade=document.getElementById('flashGrade')?.value||currentGrade;
+ const level=document.getElementById('flashLevel')?.value||currentLevel;
+ return learningData[grade]?.[level]?.[topic.id]||[];
+}
+function renderFlashcard(){
+ flashIndex=0;flashFlipped=false;const ws=flashWords(),card=document.getElementById('flashCard');
+ if(!ws.length){card.innerHTML='No cards available.';return}
+ card.classList.remove('is-flipped');card.innerHTML=flashMarkup(ws[0],false);
+ document.getElementById('flashCount').textContent=`${document.getElementById('flashGrade').value} · ${document.getElementById('flashLevel').value} · Card 1 of ${ws.length}`;
+}
+function updateFlash(){
+ const ws=flashWords();if(!ws.length)return;
+ flashFlipped=false;const card=document.getElementById('flashCard');
+ card.classList.remove('is-flipped');card.innerHTML=flashMarkup(ws[flashIndex],false);
+ document.getElementById('flashCount').textContent=`${document.getElementById('flashGrade').value} · ${document.getElementById('flashLevel').value} · Card ${flashIndex+1} of ${ws.length}`;
+}
+function renderBigTest(){
+ const el=document.getElementById('lessonContent');
+ const qs=topics.map((topic,i)=>{
+  const ws=learningData[currentGrade]?.[currentLevel]?.[topic.id]||[];
+  const w=ws[i%ws.length];
+  const old=currentUnit;currentUnit=topic;
+  const sentence=exampleSentence(w);currentUnit=old;
+  return {q:`${i+1}. Choose the word that best completes: “${sentence}”`,opts:pickOptions(w,ws,Math.min(4,ws.length)).map(x=>x[0]),ans:w[0],topic:topic.name};
+ });
+ el.innerHTML=`<div class="activity-card"><span class="grade-badge">${currentGrade} · ${currentLevel}</span><h3>🏆 Big Mini Test · 4 Units</h3><p class="muted">A mixed review using the selected grade and level only.</p>
+ <div id="bigQuestions">${qs.map((x,i)=>`<div class="big-test-question"><p><strong>${x.q}</strong></p><div class="big-test-options">${x.opts.map(o=>`<button class="option" data-big="${i}" onclick="answerBig(${i},'${encodeURIComponent(o)}','${encodeURIComponent(x.ans)}',this)">${o}</button>`).join('')}</div><div class="feedback" id="bf${i}"></div></div>`).join('')}</div>
+ <button class="btn primary" onclick="finishBigTest()">Finish Big Mini Test 🏆</button><div class="feedback" id="bigResult"></div></div>`;
+ window.bigQuestions=qs;window.bigAnswers={};showPage('lesson');
+}
+function initFlash(){
+ const sel=document.getElementById('flashUnit');if(!sel)return;
+ if(!sel.options.length)sel.innerHTML=topics.map(t=>`<option value="${t.id}">${t.name}</option>`).join('');
+ renderFlashcard();
+}
+
+/* ===== Balanced Review / Mini Test word allocation =====
+   Review takes the first half of a unit's vocabulary.
+   Mini Test takes the second half, so the two assessments never reuse
+   the same target vocabulary within the same Grade + Level + Unit.
+   Every word is eligible for a question, including 9- and 10-word units.
+*/
+function vocabularySplitIndex(list){ return Math.ceil((list||[]).length/2); }
+function reviewVocabulary(){
+  const list=words();
+  return list.slice(0,vocabularySplitIndex(list));
+}
+function miniTestVocabulary(){
+  const list=words();
+  return list.slice(vocabularySplitIndex(list));
+}
+
+function renderReview(el){
+  const pool=reviewVocabulary();
+  reviewAnswers={};
+  window.reviewTotal=pool.length;
+  const types=['picture','meaning','listen','sentence','definition'];
+  const items=pool.map((w,i)=>({
+    w,
+    type:types[i]||'definition',
+    prompt:[
+      'Which word matches this picture?',
+      `What does “${w[0]}” mean?`,
+      'Listen and choose the word you hear.',
+      `Does this example use “${w[0]}” correctly?`,
+      `Which word means “${w[2]}”?`
+    ][i]||`Which word means “${w[2]}”?`
+  }));
+  const html=`<div class="activity-card">
+    <span class="grade-badge">${currentGrade} · ${currentLevel}</span>
+    <h3>⭐ Review · ${currentUnit.name}</h3>
+    <p class="muted">Review the first ${pool.length} words from this unit. Mini Test will check the remaining words.</p>
+    <div class="review-list">${items.map((item,i)=>{
+      const w=item.w;
+      const wordOptions=pickOptions(w,pool,Math.min(4,pool.length));
+      if(item.type==='picture') return `<div class="question">
+        <div style="font-size:48px;text-align:center;margin-bottom:6px">${w[3]}</div>
+        <p>${i+1}. ${item.prompt}</p>
+        <div class="word-options">${wordOptions.map(o=>`<button class="option" name="q${i}" onclick="answerReview(${i},'${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div>
+        <div class="feedback" id="rf${i}"></div></div>`;
+      if(item.type==='meaning') return `<div class="question">
+        <p>${i+1}. ${item.prompt}</p>
+        <div class="word-options">${pickOptions(w,pool,Math.min(4,pool.length)).map(o=>`<button class="option" name="q${i}" onclick="answerReview(${i},'${o[2]}','${w[2]}',this)">${o[2]}</button>`).join('')}</div>
+        <div class="feedback" id="rf${i}"></div></div>`;
+      if(item.type==='listen') return `<div class="question">
+        <p>${i+1}. ${item.prompt}</p>
+        <button class="sound" onclick="speak('${w[0]}')">🔊 Play audio</button>
+        <div class="word-options">${wordOptions.map(o=>`<button class="option" name="q${i}" onclick="answerReview(${i},'${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div>
+        <div class="feedback" id="rf${i}"></div></div>`;
+      if(item.type==='sentence') return `<div class="question">
+        <p>${i+1}. ${item.prompt}</p><div class="example-box">${exampleSentence(w)}</div>
+        <div class="word-options">${[
+          `Yes, this example uses “${w[0]}” correctly.`,
+          'No, it uses a different vocabulary word.',
+          'No, the meaning does not fit the context.'
+        ].map((v,j)=>`<button class="option" name="q${i}" onclick="answerReview(${i},'${j===0?'yes':'no'}','yes',this)">${v}</button>`).join('')}</div>
+        <div class="feedback" id="rf${i}"></div></div>`;
+      return `<div class="question">
+        <p>${i+1}. ${item.prompt}</p>
+        <div class="word-options">${wordOptions.map(o=>`<button class="option" name="q${i}" onclick="answerReview(${i},'${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div>
+        <div class="feedback" id="rf${i}"></div></div>`;
+    }).join('')}</div>
+    <button class="btn primary" style="margin-top:15px" onclick="finishReview()">Finish review 🏆</button>
+    <div class="feedback" id="reviewResult"></div>
+    ${sectionNextButton('Continue to Mini Test →')}
+  </div>`;
+  el.innerHTML=html;
+}
+
+function miniQuestions(){
+  const pool=miniTestVocabulary();
+  const n=gradeNumber();
+  const q=[];
+  if(!pool.length) return q;
+  const [a,b,c,d,e]=pool;
+  const wordChoices=w=>pickOptions(w,pool,Math.min(4,pool.length)).map(x=>x[0]);
+  const meaningChoices=w=>pickOptions(w,pool,Math.min(4,pool.length)).map(x=>x[2]);
+  if(n<=2){
+    q.push({q:`Which word matches this picture? ${a[3]}`,opts:wordChoices(a),ans:a[0]});
+    q.push({q:`What does “${b[0]}” mean?`,opts:meaningChoices(b),ans:b[2]});
+    q.push({q:`Which word means “${c[2]}”?`,opts:wordChoices(c),ans:c[0]});
+    q.push({q:'Listen and choose the word you hear.',audio:d[0],opts:wordChoices(d),ans:d[0]});
+    if(e) q.push({q:`Which word matches this meaning: “${e[2]}”?`,opts:wordChoices(e),ans:e[0]});
+  }else if(n===3){
+    q.push({q:`Choose the word that completes this example: “${sentenceFor(a).replace(a[0],'_____')}”`,opts:wordChoices(a),ans:a[0]});
+    q.push({q:`Which sentence uses “${b[0]}” correctly?`,opts:[`I use ${b[0]} in my sentence.`,`I yesterday quickly ${b[0]}.`,`The ${b[0]} are blue happiness.`],ans:`I use ${b[0]} in my sentence.`});
+    q.push({q:`Which word means “${c[2]}”?`,opts:wordChoices(c),ans:c[0]});
+    q.push({q:'Listen and choose the word you hear.',audio:d[0],opts:wordChoices(d),ans:d[0]});
+    if(e) q.push({q:`Which word means “${e[2]}”?`,opts:wordChoices(e),ans:e[0]});
+  }else if(n===4){
+    q.push({q:`Read the context and choose the best word: “${sentenceFor(a).replace(a[0],'_____')}”`,opts:wordChoices(a),ans:a[0]});
+    q.push({q:`Which choice best explains “${b[0]}”?`,opts:meaningChoices(b),ans:b[2]});
+    q.push({q:`Which word matches this meaning: “${c[2]}”?`,opts:wordChoices(c),ans:c[0]});
+    q.push({q:`Choose the word that best completes this context: “${sentenceFor(d).replace(d[0],'_____')}”`,opts:wordChoices(d),ans:d[0]});
+    if(e) q.push({q:`Which word means “${e[2]}”?`,opts:wordChoices(e),ans:e[0]});
+  }else{
+    q.push({q:`Read the context and choose the best word: “${sentenceFor(a).replace(a[0],'_____')}”`,opts:wordChoices(a),ans:a[0]});
+    q.push({q:`Which choice best explains “${b[0]}” in context?`,opts:meaningChoices(b),ans:b[2]});
+    q.push({q:`Which word best completes this situation: “${sentenceFor(c).replace(c[0],'_____')}”`,opts:wordChoices(c),ans:c[0]});
+    q.push({q:`Choose the word that best completes this example: “${sentenceFor(d).replace(d[0],'_____')}”`,opts:wordChoices(d),ans:d[0]});
+    if(e) q.push({q:`Which word matches this meaning: “${e[2]}”?`,opts:wordChoices(e),ans:e[0]});
+  }
+  return q;
+}
+
+function renderMiniTest(el){
+  const qs=miniQuestions();
+  window.currentMini=qs;
+  window.miniAnswers={};
+  el.innerHTML=`<div class="activity-card">
+    <span class="grade-badge">${currentGrade} · ${currentLevel}</span>
+    <h3>📝 Mini Test · ${currentUnit.name}</h3>
+    <p class="muted">${qs.length} new questions using the other vocabulary words from this unit. These are different from the words in Review.</p>
+    <div id="miniQuestions">${qs.map((x,i)=>`<div class="big-test-question">
+      <p><strong>${i+1}. ${x.q}</strong></p>
+      ${x.audio?`<button class="sound" onclick="speak('${x.audio}')">🔊 Play audio</button>`:''}
+      <div class="big-test-options">${x.opts.map(o=>`<button class="option mini-option" data-q="${i}" onclick="answerMini(${i},'${encodeURIComponent(o)}','${encodeURIComponent(x.ans)}',this)">${o}</button>`).join('')}</div>
+      <div class="feedback" id="mf${i}"></div>
+    </div>`).join('')}</div>
+    <button class="btn primary" onclick="finishMiniTest()">Finish Mini Test 🏆</button>
+    <div class="feedback" id="miniResult"></div>
+    ${unitScore()!==undefined?`<p class="muted">Best score for this unit: <strong>${unitScore()}%</strong></p>`:''}
+    ${sectionNextButton('Finish Unit · Next Unit →')}
+  </div>`;
+}
+
+function finishMiniTest(){
+  const qs=window.currentMini||[];
+  const answered=Object.keys(window.miniAnswers||{}).length;
+  const result=document.getElementById('miniResult');
+  if(answered<qs.length){
+    result.textContent=`Please answer all ${qs.length} questions first.`;
+    result.className='feedback bad';sfx('bad');return;
+  }
+  const correct=Object.values(window.miniAnswers).filter(Boolean).length;
+  const score=Math.round(correct/qs.length*100);
+  progress.miniScores=progress.miniScores||{};
+  progress.miniScores[miniKey()]=Math.max(progress.miniScores[miniKey()]||0,score);
+  if(score>=67){progress.completed[unitKey()]=true;sfx('complete');}
+  else{sfx('bad');}
+  progress.stars=(progress.stars||0)+correct;
+  save();renderHome();
+  result.textContent=`You scored ${score}%. ${score>=67?'Unit completed! 🏆':'Keep practising and try again!'}`;
+  result.className='feedback '+(score>=67?'good':'bad');
+}
+
+/* ===== Child-friendly activity refresh: clear instructions and no answer leaks ===== */
+function dkEscape(value){
+  return String(value ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
+function dkShuffle(list){
+  const out=list.slice();
+  for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]];}
+  return out;
+}
+function dkChoices(correct,pool,field=0,count=3){
+  const correctValue=String(correct[field]);
+  const seen=new Set([correctValue.toLowerCase()]);
+  const distractors=[];
+  for(const item of dkShuffle(pool.filter(x=>x!==correct))){
+    const value=String(item[field]);
+    const key=value.toLowerCase();
+    if(!seen.has(key)){seen.add(key);distractors.push(value);}
+    if(distractors.length>=count-1)break;
+  }
+  return dkShuffle([correctValue,...distractors]);
+}
+function dkCloze(w){
+  const sentence=String(w[4]||exampleSentence(w)||'').trim();
+  const escaped=String(w[0]).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+  const pattern=new RegExp(escaped,'i');
+  if(pattern.test(sentence))return sentence.replace(pattern,'________');
+  return sentence;
+}
+function dkExerciseHeader(title,instruction,index,total){
+  return `<h3>${title}</h3><p class="muted">${instruction}</p><p class="muted" style="text-align:right">Question ${index+1} of ${total}</p>`;
+}
+function dkAwardStar(){progress.stars=(progress.stars||0)+1;save();}
+function dkRenderChoiceExercise(el,{title,instruction,visual='',choices,correct,success='Great job! ⭐',retry='Good try! Choose another answer.',nextLabel='Next question →'}){
+  window.dkPracticeState={choices,correct:String(correct),solved:false};
+  el.innerHTML=`<div class="activity-card">${dkExerciseHeader(title,instruction,wordIndex,words().length)}
+    ${visual?`<div class="question dk-visual">${visual}</div>`:''}
+    <div class="word-options" id="dkPracticeOptions" style="justify-content:center">${choices.map((choice,i)=>`<button type="button" class="option" onclick="dkPracticeAnswer(${i})">${dkEscape(choice)}</button>`).join('')}</div>
+    <div class="feedback" id="dkPracticeFeedback" aria-live="polite"></div>
+    <div class="activity-actions"><button class="btn secondary" onclick="nextGradePractice()">${nextLabel}</button></div>
+    ${sectionNextButton('Continue →')}</div>`;
+}
+function dkPracticeAnswer(index){
+  const state=window.dkPracticeState;if(!state||state.solved)return;
+  const buttons=[...document.querySelectorAll('#dkPracticeOptions .option')];
+  const chosen=buttons[index];if(!chosen)return;
+  buttons.forEach(b=>b.classList.remove('selected'));
+  chosen.classList.add('selected');
+  const correct=String(state.choices[index])===state.correct;
+  const feedback=document.getElementById('dkPracticeFeedback');
+  if(correct){
+    state.solved=true;buttons.forEach(b=>b.disabled=true);
+    feedback.textContent='That’s right! Well done! ⭐';feedback.className='feedback good';
+    sfx('good');if(!state.awarded){state.awarded=true;dkAwardStar();}
+  }else{
+    feedback.textContent='Not quite. Try another one!';feedback.className='feedback bad';
+    chosen.classList.remove('selected');sfx('bad');
+  }
+}
+function renderPractice1(el){
+  const ws=words();if(!ws.length){el.innerHTML='<div class="activity-card">No words are available yet.</div>';return;}
+  const w=ws[wordIndex%ws.length],n=gradeNumber();
+  if(n===1){
+    const pics=dkChoices(w,ws,0,3);
+    window.dkPracticeState={choices:pics,correct:w[0],solved:false};
+    el.innerHTML=`<div class="activity-card">${dkExerciseHeader('🎧 Practice 1 · Listen and Choose','Listen to the word. Tap the picture that matches it.',wordIndex,ws.length)}
+      <div class="listen-card"><div class="listen-icon">🎧</div><button class="btn primary" onclick="speak('${dkEscape(w[0])}')">🔊 Play the word</button></div>
+      <div class="word-options" id="dkPracticeOptions" style="justify-content:center">${pics.map((word,i)=>`<button type="button" class="option picture-option" onclick="dkPracticeAnswer(${i})" aria-label="Picture ${i+1}"><span style="display:block;font-size:2.8rem">${dkEscape(word===w[0]?w[3]:(ws.find(x=>x[0]===word)||[])[3]||'🌟')}</span><small>Picture ${String.fromCharCode(65+i)}</small></button>`).join('')}</div>
+      <div class="feedback" id="dkPracticeFeedback" aria-live="polite"></div><button class="btn secondary" onclick="nextGradePractice()">Next picture →</button>${sectionNextButton('Continue to Practice 2 →')}</div>`;
+    return;
+  }
+  if(n===2){
+    const letters=dkShuffle(w[0].split('').filter(ch=>/[a-z0-9-]/i.test(ch)));
+    if(letters.join('').toLowerCase()===w[0].replace(/[^a-z0-9-]/gi,'').toLowerCase() && letters.length>1)letters.push(letters.shift());
+    window.dkPracticeState={correct:w[0],solved:false};
+    el.innerHTML=`<div class="activity-card">${dkExerciseHeader('🔤 Practice 1 · Spelling Builder','Look at the picture and read the Vietnamese clue. Type the English word.',wordIndex,ws.length)}
+      <div class="question" style="text-align:center"><div style="font-size:3.6rem">${dkEscape(w[3])}</div><p class="meaning">${dkEscape(w[2])}</p><div class="scramble">${letters.map(dkEscape).join(' · ')}</div></div>
+      <div style="text-align:center"><input class="answer-input" id="gradeSpell" placeholder="Type the English word" autocomplete="off" onkeydown="if(event.key==='Enter')dkCheckSpelling()">
+      <div style="margin-top:12px"><button class="btn primary" onclick="dkCheckSpelling()">Check my word</button></div></div>
+      <div class="feedback" id="gradeSpellFeedback" aria-live="polite"></div><button class="btn secondary" onclick="nextGradePractice()">Next word →</button>${sectionNextButton('Continue to Practice 2 →')}</div>`;
+    return;
+  }
+  const choices=dkChoices(w,ws,0,4);
+  const sentence=dkCloze(w);
+  const title=n===3?'🧩 Practice 1 · Complete the Sentence':n===4?'📖 Practice 1 · Reading Clue':'🕵️ Practice 1 · Word Detective';
+  const instruction=n===3?'Read the sentence. Choose the missing word.':n===4?'Read the clue. Which word completes the sentence?':'Think about the sentence. Choose the word that makes it correct.';
+  dkRenderChoiceExercise(el,{title,instruction,visual:`<div class="example-box"><strong>${n===3?'Finish the sentence:':'Read the clue:'}</strong> ${dkEscape(sentence)}</div>`,choices,correct:w[0]});
+}
+function dkCheckSpelling(){
+  const state=window.dkPracticeState,input=document.getElementById('gradeSpell'),feedback=document.getElementById('gradeSpellFeedback');
+  if(!state||!input||!feedback||state.solved)return;
+  const ok=input.value.trim().toLowerCase()===String(state.correct).toLowerCase();
+  feedback.textContent=ok?'Correct spelling! ⭐':'Almost! Look at the letters and try again.';
+  feedback.className='feedback '+(ok?'good':'bad');sfx(ok?'good':'bad');
+  if(ok){state.solved=true;input.disabled=true;dkAwardStar();}
+}
+function renderPractice2(el){
+  const ws=words();if(!ws.length){el.innerHTML='<div class="activity-card">No words are available yet.</div>';return;}
+  const n=gradeNumber(),w=ws[wordIndex%ws.length];
+  if(n===1){
+    const choices=dkChoices(w,ws,0,3);
+    dkRenderChoiceExercise(el,{title:'🖼️ Practice 2 · Picture Match',instruction:'Look at the picture. Which English word names it?',visual:`<div style="font-size:5rem;text-align:center">${dkEscape(w[3])}</div>`,choices,correct:w[0],nextLabel:'Next picture →'});
+    return;
+  }
+  if(n===2){
+    const target=String(w[4]||exampleSentence(w)).trim();
+    const parts=target.split(/\s+/).filter(Boolean);
+    const tokens=parts.map((text,id)=>({id,text}));
+    const shuffled=dkShuffle(tokens);
+    if(shuffled.every((t,i)=>t.id===i)&&shuffled.length>1)shuffled.push(shuffled.shift());
+    window.buildSentenceState={tokens,bank:shuffled.map(t=>t.id),answer:[],target,completed:false,dragging:null};
+    el.innerHTML=`<div class="activity-card">${dkExerciseHeader('🧱 Practice 2 · Sentence Builder','Put the words in order to make a sentence about the picture.',wordIndex,ws.length)}
+      <div style="font-size:3.2rem;text-align:center;margin:8px 0">${dkEscape(w[3])}</div>
+      <div id="buildSentenceWidget"></div><div class="feedback" id="buildFeedback" aria-live="polite"></div>
+      <div class="word-options" style="margin-top:12px"><button class="btn primary" onclick="checkBuildSentence()">Check my sentence</button><button class="btn secondary" onclick="resetBuildSentence()">↻ Mix the words</button></div>
+      <button class="btn secondary" onclick="nextGradePractice()">Next sentence →</button>${sectionNextButton('Continue to Review →')}</div>`;
+    renderBuildSentenceWidget();return;
+  }
+  if(n===3){
+    const correctSentence=String(w[4]||exampleSentence(w));
+    const distractors=dkShuffle(ws.filter(x=>x!==w && !String(x[4]||exampleSentence(x)).toLowerCase().includes(String(w[0]).toLowerCase()))).slice(0,3);
+    const choices=dkShuffle([correctSentence,...distractors.map(x=>x[4]||exampleSentence(x))]);
+    dkRenderChoiceExercise(el,{title:'📚 Practice 2 · Choose the Sentence',instruction:`Read “${w[0]}”. Which sentence uses this word correctly?`,visual:`<div class="pill" style="font-size:1.15rem">${dkEscape(w[3])} ${dkEscape(w[0])}</div>`,choices,correct:w[4]||exampleSentence(w),nextLabel:'Next word →'});
+    return;
+  }
+  if(n===4){
+    const choices=dkChoices(w,ws,2,4);
+    dkRenderChoiceExercise(el,{title:'📖 Practice 2 · Word Meaning',instruction:`Look at the English word “${w[0]}”. Choose its Vietnamese meaning.`,visual:`<div class="pill" style="font-size:1.2rem">${dkEscape(w[3])} ${dkEscape(w[0])}</div>`,choices,correct:w[2],nextLabel:'Next word →'});
+    return;
+  }
+  const choices=dkChoices(w,ws,2,4);
+  dkRenderChoiceExercise(el,{title:'🧠 Practice 2 · Meaning in a Sentence',instruction:`Read the sentence. What does “${w[0]}” mean here?`,visual:`<div class="example-box">${dkEscape(w[4]||exampleSentence(w))}</div>`,choices,correct:w[2],nextLabel:'Next word →'});
+}
+function readBuildDrag(event){
+  const state=window.buildSentenceState;if(!state)return null;
+  if(state.dragging)return state.dragging;
+  const raw=event.dataTransfer&&event.dataTransfer.getData('text/plain');
+  const id=Number(raw);
+  if(Number.isInteger(id)&&state.tokens.some(token=>token.id===id))return {id,source:state.bank.includes(id)?'bank':'answer'};
+  return null;
+}
+function checkBuildSentence(){
+  const state=window.buildSentenceState;if(!state)return;
+  const formed=state.answer.map(id=>state.tokens.find(t=>t.id===id)?.text||'').join(' ');
+  const feedback=document.getElementById('buildFeedback');if(!feedback)return;
+  if(formed===state.target){
+    feedback.textContent='Great job! Your sentence is correct! ⭐';feedback.className='feedback good';sfx('good');
+    if(!state.completed){state.completed=true;dkAwardStar();}
+  }else{
+    feedback.textContent='Not yet. Check the first word and the word order, then try again.';feedback.className='feedback bad';sfx('bad');
+  }
+}
+function answerReview(i,choice,correct,btn){
+  document.querySelectorAll(`[name="q${i}"]`).forEach(b=>b.classList.remove('selected'));
+  if(btn)btn.classList.add('selected');
+  const ok=String(choice)===String(correct);reviewAnswers[i]=ok;
+  const f=document.getElementById(`rf${i}`);if(f){f.textContent=ok?'That’s right! ⭐':'Try again. You can do it!';f.className='feedback '+(ok?'good':'bad');}
+  if(ok){sfx('good');}else{sfx('bad');}
+}
+function dkAnswerReview(questionIndex,optionIndex){
+  const q=(window.dkReviewQuestions||[])[questionIndex];if(!q)return;
+  const value=q.options[optionIndex];if(value===undefined)return;
+  const buttons=[...document.querySelectorAll(`[data-review-q="${questionIndex}"]`)];
+  const feedback=document.getElementById(`rf${questionIndex}`);if(!feedback)return;
+  buttons.forEach(b=>b.classList.remove('selected'));
+  const chosen=buttons[optionIndex];if(chosen)chosen.classList.add('selected');
+  const ok=String(value)===String(q.answer);reviewAnswers[questionIndex]=ok;
+  feedback.textContent=ok?'That’s right! ⭐':'Not quite. Try another answer!';feedback.className='feedback '+(ok?'good':'bad');
+  if(ok){buttons.forEach(b=>b.disabled=true);sfx('good');}else{sfx('bad');}
+}
+function renderReview(el){
+  const pool=reviewVocabulary();reviewAnswers={};window.reviewTotal=pool.length;
+  const modes=['picture','meaning','listen','cloze','definition'];
+  const questions=pool.map((w,i)=>{
+    const mode=modes[i%modes.length];
+    let prompt='',visual='',options=[],answer='';
+    if(mode==='picture'){
+      prompt='Look at the picture. Choose the correct English word.';visual=`<div class="dk-review-picture">${dkEscape(w[3])}</div>`;options=dkChoices(w,pool,0,4);answer=w[0];
+    }else if(mode==='meaning'){
+      prompt=`Read “${w[0]}”. What does it mean?`;visual='';options=dkChoices(w,pool,2,4);answer=w[2];
+    }else if(mode==='listen'){
+      prompt='Listen carefully. Which word do you hear?';visual=`<button class="sound" onclick="speak('${dkEscape(w[0])}')">🔊 Play the word</button>`;options=dkChoices(w,pool,0,4);answer=w[0];
+    }else if(mode==='cloze'){
+      prompt='Read the sentence. Choose the missing word.';visual=`<div class="example-box">${dkEscape(dkCloze(w))}</div>`;options=dkChoices(w,pool,0,4);answer=w[0];
+    }else{
+      prompt=`Which English word matches “${w[2]}”?`;options=dkChoices(w,pool,0,4);answer=w[0];
+    }
+    return {word:w,mode,prompt,visual,options,answer};
+  });
+  window.dkReviewQuestions=questions;
+  el.innerHTML=`<div class="activity-card"><span class="grade-badge">${currentGrade} · ${currentLevel}</span>
+    <h3>⭐ Review · ${dkEscape(currentUnit.name)}</h3>
+    <p class="muted">Let’s practise these words again. Mini Test will use different words.</p>
+    <div class="review-list">${questions.map((q,i)=>`<div class="question"><p><strong>${i+1}. ${dkEscape(q.prompt)}</strong></p>${q.visual}
+      <div class="word-options" style="justify-content:center">${q.options.map((o,j)=>`<button type="button" class="option" data-review-q="${i}" onclick="dkAnswerReview(${i},${j})">${dkEscape(o)}</button>`).join('')}</div>
+      <div class="feedback" id="rf${i}" aria-live="polite"></div></div>`).join('')}</div>
+    <button class="btn primary" style="margin-top:15px" onclick="finishReview()">Finish Review 🏆</button><div class="feedback" id="reviewResult" aria-live="polite"></div>
+    ${sectionNextButton('Continue to Mini Test →')}</div>`;
+}
+function finishReview(){
+  const total=window.reviewTotal||0,answers=reviewAnswers||{},answered=Object.keys(answers).length;
+  const result=document.getElementById('reviewResult');if(!result)return;
+  if(answered<total){result.textContent=`Please answer all ${total} questions first.`;result.className='feedback bad';sfx('bad');return;}
+  const correct=Object.values(answers).filter(Boolean).length,score=Math.round(correct/total*100);
+  result.textContent=`You got ${correct} out of ${total} correct! ${score>=75?'Amazing work! 🎉':'Keep practising. You can do it! 💗'}`;
+  result.className='feedback '+(score>=75?'good':'bad');sfx(score>=75?'complete':'bad');
+  progress.reviewScores=progress.reviewScores||{};progress.reviewScores[unitKey()]=Math.max(progress.reviewScores[unitKey()]||0,score);
+  if(score>=75){progress.completed[unitKey()]=true;progress.stars=(progress.stars||0)+1;}
+  save();renderHome();
+}
+function miniQuestions(){
+  const pool=miniTestVocabulary(),modes=['picture','meaning','definition','listen','cloze'];
+  return pool.map((w,i)=>{
+    const mode=modes[i%modes.length];let q='',visual='',opts=[],ans='';
+    if(mode==='picture'){
+      q='Look at the picture. Which English word is it?';visual=`<div class="dk-review-picture">${dkEscape(w[3])}</div>`;opts=dkChoices(w,pool,0,4);ans=w[0];
+    }else if(mode==='meaning'){
+      q=`What does “${w[0]}” mean?`;opts=dkChoices(w,pool,2,4);ans=w[2];
+    }else if(mode==='definition'){
+      q=`Which English word means “${w[2]}”?`;opts=dkChoices(w,pool,0,4);ans=w[0];
+    }else if(mode==='listen'){
+      q='Listen to the word. Choose the word you hear.';visual=`<button class="sound" onclick="speak('${dkEscape(w[0])}')">🔊 Play the word</button>`;opts=dkChoices(w,pool,0,4);ans=w[0];
+    }else{
+      q='Read the sentence. Choose the missing word.';visual=`<div class="example-box">${dkEscape(dkCloze(w))}</div>`;opts=dkChoices(w,pool,0,4);ans=w[0];
+    }
+    return {q,visual,opts,ans,word:w[0],mode};
+  });
+}
+function renderMiniTest(el){
+  const qs=miniQuestions();window.currentMini=qs;window.miniAnswers={};
+  el.innerHTML=`<div class="activity-card"><span class="grade-badge">${currentGrade} · ${currentLevel}</span>
+    <h3>📝 Mini Test · ${dkEscape(currentUnit.name)}</h3>
+    <p class="muted">You’re ready! These questions use new words that were not in Review.</p>
+    <div id="miniQuestions">${qs.map((x,i)=>`<div class="big-test-question"><p><strong>${i+1}. ${dkEscape(x.q)}</strong></p>${x.visual}
+      <div class="big-test-options">${x.opts.map(o=>`<button type="button" class="option mini-option" data-q="${i}" onclick="answerMini(${i},'${encodeURIComponent(o)}','${encodeURIComponent(x.ans)}',this)">${dkEscape(o)}</button>`).join('')}</div>
+      <div class="feedback" id="mf${i}" aria-live="polite"></div></div>`).join('')}</div>
+    <button class="btn primary" onclick="finishMiniTest()">Finish Mini Test 🏆</button><div class="feedback" id="miniResult" aria-live="polite"></div>
+    ${unitScore()!==undefined?`<p class="muted">Best score for this unit: <strong>${unitScore()}%</strong></p>`:''}
+    ${sectionNextButton('Finish Unit · Next Unit →')}</div>`;
+}
+function answerMini(i,choice,correct,btn){
+  document.querySelectorAll(`[data-q="${i}"]`).forEach(b=>b.classList.remove('selected'));
+  if(btn)btn.classList.add('selected');
+  const ok=decodeURIComponent(choice)===decodeURIComponent(correct);window.miniAnswers=window.miniAnswers||{};window.miniAnswers[i]=ok;
+  const feedback=document.getElementById(`mf${i}`);if(feedback){feedback.textContent=ok?'Correct! ⭐':'Not quite. Try again!';feedback.className='feedback '+(ok?'good':'bad');}
+  if(ok){document.querySelectorAll(`[data-q="${i}"]`).forEach(b=>b.disabled=true);sfx('good');}else{sfx('bad');}
+}
+function finishMiniTest(){
+  const qs=window.currentMini||[],answers=window.miniAnswers||{},answered=Object.keys(answers).length,result=document.getElementById('miniResult');if(!result)return;
+  if(answered<qs.length){result.textContent=`Please answer all ${qs.length} questions first.`;result.className='feedback bad';sfx('bad');return;}
+  const correct=Object.values(answers).filter(Boolean).length,score=Math.round(correct/qs.length*100);
+  progress.miniScores=progress.miniScores||{};progress.miniScores[miniKey()]=Math.max(progress.miniScores[miniKey()]||0,score);
+  if(score>=67){progress.completed[unitKey()]=true;sfx('complete');}else{sfx('bad');}
+  progress.stars=(progress.stars||0)+correct;save();renderHome();
+  result.textContent=`You got ${correct} out of ${qs.length} correct (${score}%). ${score>=67?'Unit completed! 🏆':'Keep practising and try again!'}`;
+  result.className='feedback '+(score>=67?'good':'bad');
+}
+function renderBigTest(){
+  const el=document.getElementById('lessonContent');
+  const qs=topics.map((topic,i)=>{
+    const pool=learningData[currentGrade]?.[currentLevel]?.[topic.id]||[],w=pool[i%Math.max(1,pool.length)];
+    const old=currentUnit;currentUnit=topic;const clue=dkCloze(w);currentUnit=old;
+    return {q:`${i+1}. ${topic.name}: Choose the missing word.`,clue,opts:dkChoices(w,pool,0,4),ans:w[0]};
+  });
+  window.bigQuestions=qs;window.bigAnswers={};
+  el.innerHTML=`<div class="activity-card"><span class="grade-badge">${currentGrade} · ${currentLevel}</span><h3>🏆 Big Mini Test · 4 Topics</h3>
+    <p class="muted">Read each sentence and choose the missing word.</p>
+    ${qs.map((q,i)=>`<div class="big-test-question"><p><strong>${dkEscape(q.q)}</strong></p><div class="example-box">${dkEscape(q.clue)}</div>
+      <div class="big-test-options">${q.opts.map(o=>`<button class="option" data-big="${i}" onclick="answerBig(${i},'${encodeURIComponent(o)}','${encodeURIComponent(q.ans)}',this)">${dkEscape(o)}</button>`).join('')}</div><div class="feedback" id="bf${i}"></div></div>`).join('')}
+    <button class="btn primary" onclick="finishBigTest()">Finish Big Mini Test 🏆</button><div class="feedback" id="bigResult"></div></div>`;
+  showPage('lesson');
+}
+
+/* ===== Practice navigation with retained answers + drag-to-connect matching ===== */
+window.dkPracticeSnapshots = window.dkPracticeSnapshots || {};
+window.dkPracticeTabIndices = window.dkPracticeTabIndices || {};
+window.dkMatchingSessions = window.dkMatchingSessions || {};
+window.dkMatchingOpen = false;
+
+function dkIsPracticeTab(tab){ return tab==='Practice 1' || tab==='Practice 2'; }
+function dkPracticeScope(){ return `${currentGrade}|${currentLevel}|${currentUnit?.id||'unit'}`; }
+function dkPracticeIndexKey(tab){ return `${dkPracticeScope()}|${tab}`; }
+function dkPracticeSnapshotKey(tab=currentTab,index=wordIndex){ return `${dkPracticeScope()}|${tab}|${index}`; }
+function dkSafeClone(value){
+  try { return value===undefined ? undefined : JSON.parse(JSON.stringify(value)); }
+  catch(_){ return undefined; }
+}
+function dkSavePracticeSnapshot(){
+  if(!dkIsPracticeTab(currentTab) || window.dkMatchingOpen) return;
+  const root=document.getElementById('lessonContent'); if(!root) return;
+  const states={};
+  ['dkPracticeState','buildSentenceState','currentExplanation','explanationSolved'].forEach(name=>{
+    const value=window[name]; if(value!==undefined) states[name]=dkSafeClone(value);
+  });
+  const inputs=[...root.querySelectorAll('input,textarea,select')].map((node,index)=>({
+    index, id:node.id||'', value:node.value, checked:!!node.checked,
+    disabled:!!node.disabled, selectedIndex:node.selectedIndex
+  }));
+  window.dkPracticeSnapshots[dkPracticeSnapshotKey()]={html:root.innerHTML,states,inputs};
+  window.dkPracticeTabIndices[dkPracticeIndexKey(currentTab)]=wordIndex;
+}
+function dkRestorePracticeSnapshot(root,tab=currentTab,index=wordIndex){
+  const snap=window.dkPracticeSnapshots[dkPracticeSnapshotKey(tab,index)];
+  if(!snap || !root) return false;
+  root.innerHTML=snap.html;
+  Object.keys(snap.states||{}).forEach(name=>{ window[name]=dkSafeClone(snap.states[name]); });
+  (snap.inputs||[]).forEach(saved=>{
+    const node=saved.id ? root.querySelector(`#${CSS.escape(saved.id)}`) : root.querySelectorAll('input,textarea,select')[saved.index];
+    if(!node) return;
+    node.value=saved.value;
+    if('checked' in node) node.checked=saved.checked;
+    node.disabled=saved.disabled;
+    if(saved.selectedIndex!==undefined && node.tagName==='SELECT') node.selectedIndex=saved.selectedIndex;
+  });
+  return true;
+}
+function dkAddPracticeQuestionControls(root,tab){
+  const card=root.querySelector('.activity-card')||root.querySelector('.activity');
+  if(!card) return;
+  const next=[...card.querySelectorAll('button[onclick]')].find(btn=>btn.getAttribute('onclick').includes('nextGradePractice()'));
+  if(next){
+    next.textContent='Next question →';
+    next.setAttribute('aria-label','Next question');
+    if(!card.querySelector('[data-practice-previous]')){
+      const previous=document.createElement('button');
+      previous.type='button'; previous.className='btn secondary';
+      previous.textContent='← Previous'; previous.setAttribute('data-practice-previous','1');
+      previous.setAttribute('aria-label','Previous question');
+      previous.disabled=wordIndex<=0;
+      previous.addEventListener('click',previousPracticeQuestion);
+      next.parentNode.insertBefore(previous,next);
+      if(next.parentNode.classList.contains('activity-actions')) next.parentNode.style.display='flex';
+    }
+  }
+  if(tab==='Practice 1' && !card.querySelector('[data-open-matching]')){
+    const matchButton=document.createElement('button');
+    matchButton.type='button'; matchButton.className='btn secondary';
+    matchButton.textContent='🔗 Try Matching Game';
+    matchButton.setAttribute('data-open-matching','1');
+    matchButton.style.marginTop='12px';
+    matchButton.addEventListener('click',openMatchingPractice);
+    const nextSection=card.querySelector('.section-next');
+    if(nextSection) card.insertBefore(matchButton,nextSection);
+    else card.appendChild(matchButton);
+  }
+  if(!document.getElementById('dk-practice-navigation-style')){
+    const style=document.createElement('style'); style.id='dk-practice-navigation-style';
+    style.textContent=`
+      [data-practice-previous]{margin-right:8px!important}
+      [data-practice-previous]:disabled{opacity:.4;cursor:not-allowed}
+      [data-open-matching]{display:inline-flex;align-items:center;gap:6px}
+      .dk-matching-board{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,7vw,84px);padding:12px 5px;margin:18px 0;isolation:isolate}
+      .dk-match-column{display:grid;gap:12px;align-content:start}
+      .dk-match-endpoint{position:relative;z-index:2;width:100%;min-height:58px;border:2px solid #f0d9e5!important;border-radius:15px!important;background:#fff!important;color:#a52f6b!important;padding:12px!important;font:inherit;font-weight:850!important;box-shadow:0 4px 14px rgba(111,105,145,.08)!important;touch-action:pan-y;user-select:none}
+      .dk-match-endpoint.dk-match-selected{outline:3px solid #ef9bbb!important;background:#fff0f6!important}
+      .dk-match-endpoint.dk-match-done{border-color:#83cba2!important;background:#edfff4!important;color:#287d50!important}
+      .dk-match-lines{position:absolute;inset:0;width:100%;height:100%;z-index:1;overflow:visible;pointer-events:none}
+      .dk-match-hint{font-size:.92rem;color:#77758c;text-align:center;margin:6px 0 14px}
+      @media(max-width:520px){.dk-matching-board{gap:12px;padding:8px 0}.dk-match-endpoint{padding:10px 6px!important;font-size:.9rem!important;min-height:64px}}
+    `;
+    document.head.appendChild(style);
+  }
+}
+
+const dkBaseRenderPractice1=renderPractice1;
+renderPractice1=function(el){
+  if(window.dkMatchingOpen){ renderMatchingPractice(el); return; }
+  if(!dkRestorePracticeSnapshot(el,'Practice 1',wordIndex)) dkBaseRenderPractice1(el);
+  dkAddPracticeQuestionControls(el,'Practice 1');
+};
+const dkBaseRenderPractice2=renderPractice2;
+renderPractice2=function(el){
+  if(!dkRestorePracticeSnapshot(el,'Practice 2',wordIndex)) dkBaseRenderPractice2(el);
+  dkAddPracticeQuestionControls(el,'Practice 2');
+};
+
+function nextGradePractice(){
+  dkSavePracticeSnapshot();
+  wordIndex=(wordIndex+1)%words().length;
+  window.dkPracticeTabIndices[dkPracticeIndexKey(currentTab)]=wordIndex;
+  renderLesson();
+}
+function previousPracticeQuestion(){
+  if(wordIndex<=0) return;
+  dkSavePracticeSnapshot();
+  wordIndex=Math.max(0,wordIndex-1);
+  window.dkPracticeTabIndices[dkPracticeIndexKey(currentTab)]=wordIndex;
+  renderLesson();
+}
+function setTab(t){
+  if(dkIsPracticeTab(currentTab) && !window.dkMatchingOpen) dkSavePracticeSnapshot();
+  if(window.dkMatchingOpen) window.dkMatchingOpen=false;
+  if(dkIsPracticeTab(t)){
+    const saved=window.dkPracticeTabIndices[dkPracticeIndexKey(t)];
+    wordIndex=Number.isInteger(saved)?saved:0;
+  }else wordIndex=0;
+  currentTab=t; matchSelected=null;
+  if(t==='Practice 1') window.proChallengeIndex=wordIndex;
+  document.querySelectorAll('#lessonTabs .tab').forEach(b=>b.classList.toggle('active',b.textContent.includes(t)));
+  renderLesson();
+}
+
+function dkMatchingSessionKey(){ return `${dkPracticeScope()}|matching`; }
+function openMatchingPractice(){
+  dkSavePracticeSnapshot();
+  window.dkMatchingOpen=true;
+  renderMatchingPractice(document.getElementById('lessonContent'));
+}
+function closeMatchingPractice(){
+  window.dkMatchingOpen=false;
+  const root=document.getElementById('lessonContent');
+  if(!dkRestorePracticeSnapshot(root,'Practice 1',wordIndex)) renderPractice1(root);
+  else dkAddPracticeQuestionControls(root,'Practice 1');
+}
+function dkGetMatchingState(){
+  const key=dkMatchingSessionKey();
+  if(!window.dkMatchingSessions[key]){
+    const pool=words().slice(0,Math.min(8,words().length));
+    window.dkMatchingSessions[key]={
+      left:dkShuffle(pool), right:dkShuffle(pool), matches:{}, selectedLeft:null,
+      dragging:null, pointer:null, wrongLine:null, completed:false, awarded:false
+    };
+  }
+  return window.dkMatchingSessions[key];
+}
+function renderMatchingPractice(root=document.getElementById('lessonContent')){
+  if(!root) return;
+  const state=dkGetMatchingState();
+  const left=state.left,right=state.right;
+  root.innerHTML=`<div class="activity-card">
+    <span class="grade-badge">${dkEscape(currentGrade)} · ${dkEscape(currentLevel)}</span>
+    <h3>🔗 Matching Game · ${dkEscape(currentUnit.name)}</h3>
+    <p class="muted">Drag a line from each English word to its Vietnamese meaning. You can also tap one word, then tap its meaning.</p>
+    <p class="dk-match-hint">Match the pairs · ${Object.keys(state.matches).length} of ${left.length} complete</p>
+    <div class="dk-matching-board" id="dkMatchingBoard">
+      <svg class="dk-match-lines" id="dkMatchingLines" aria-hidden="true"></svg>
+      <div class="dk-match-column" id="dkMatchLeft">${left.map((w,i)=>`<button type="button" class="dk-match-endpoint ${state.matches[i]!==undefined?'dk-match-done':''} ${state.selectedLeft===i?'dk-match-selected':''}" data-match-left="${i}" onpointerdown="startMatchDrag(event,${i})" onclick="tapMatchEndpoint('left',${i})">${dkEscape(w[3])} ${dkEscape(w[0])}</button>`).join('')}</div>
+      <div class="dk-match-column" id="dkMatchRight">${right.map((w,i)=>`<button type="button" class="dk-match-endpoint ${Object.values(state.matches).includes(i)?'dk-match-done':''}" data-match-right="${i}" onclick="tapMatchEndpoint('right',${i})">${dkEscape(w[2])}</button>`).join('')}</div>
+    </div>
+    <div class="feedback ${state.completed?'good':''}" id="dkMatchingFeedback" aria-live="polite">${state.completed?'Amazing! You matched every pair! ⭐':'Start with any English word.'}</div>
+    <div class="word-options" style="justify-content:center"><button class="btn secondary" onclick="closeMatchingPractice()">← Back to Practice 1</button><button class="btn secondary" onclick="resetMatchingPractice()">↻ Mix again</button></div>
+  </div>`;
+  requestAnimationFrame(drawMatchingLines);
+}
+function dkMatchPoint(node,boardRect,edge){
+  const r=node.getBoundingClientRect();
+  return {x:(edge==='right'?r.right:r.left)-boardRect.left,y:r.top+r.height/2-boardRect.top};
+}
+function drawMatchingLines(){
+  const board=document.getElementById('dkMatchingBoard'),svg=document.getElementById('dkMatchingLines');
+  if(!board||!svg||!window.dkMatchingOpen)return;
+  const state=dkGetMatchingState(),rect=board.getBoundingClientRect();
+  const width=board.clientWidth,height=board.clientHeight;
+  svg.setAttribute('viewBox',`0 0 ${width} ${height}`);svg.setAttribute('preserveAspectRatio','none');
+  const lines=[];
+  Object.entries(state.matches).forEach(([leftIndex,rightIndex])=>{
+    const a=board.querySelector(`[data-match-left="${leftIndex}"]`),b=board.querySelector(`[data-match-right="${rightIndex}"]`);
+    if(!a||!b)return;const p1=dkMatchPoint(a,rect,'right'),p2=dkMatchPoint(b,rect,'left');
+    lines.push(`<line x1="${p1.x}" y1="${p1.y}" x2="${p2.x}" y2="${p2.y}" stroke="#69bd8c" stroke-width="4" stroke-linecap="round"/>`);
+  });
+  if(state.dragging!==null && state.pointer){
+    const a=board.querySelector(`[data-match-left="${state.dragging}"]`);
+    if(a){const p=dkMatchPoint(a,rect,'right');lines.push(`<line x1="${p.x}" y1="${p.y}" x2="${state.pointer.x-rect.left}" y2="${state.pointer.y-rect.top}" stroke="#e77ba4" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 5"/>`);}
+  }
+  if(state.wrongLine){
+    const a=board.querySelector(`[data-match-left="${state.wrongLine.left}"]`),b=board.querySelector(`[data-match-right="${state.wrongLine.right}"]`);
+    if(a&&b){const p1=dkMatchPoint(a,rect,'right'),p2=dkMatchPoint(b,rect,'left');lines.push(`<line x1="${p1.x}" y1="${p1.y}" x2="${p2.x}" y2="${p2.y}" stroke="#e47b7b" stroke-width="4" stroke-linecap="round"/>`);}
+  }
+  svg.innerHTML=lines.join('');
+}
+function startMatchDrag(event,leftIndex){
+  if(event.button!==undefined && event.button!==0)return;
+  const state=dkGetMatchingState();if(state.matches[leftIndex]!==undefined)return;
+  event.preventDefault();state.dragging=leftIndex;state.selectedLeft=leftIndex;
+  state.pointer={x:event.clientX,y:event.clientY};drawMatchingLines();
+  window.addEventListener('pointermove',moveMatchDrag,{passive:false});
+  window.addEventListener('pointerup',endMatchDrag,{once:true});
+}
+function moveMatchDrag(event){
+  const state=dkGetMatchingState();if(state.dragging===null)return;
+  event.preventDefault();state.pointer={x:event.clientX,y:event.clientY};drawMatchingLines();
+}
+function endMatchDrag(event){
+  window.removeEventListener('pointermove',moveMatchDrag);
+  const state=dkGetMatchingState(),target=document.elementFromPoint(event.clientX,event.clientY);
+  const right=target?.closest?.('[data-match-right]');
+  if(right) completeMatchPair(state.dragging,Number(right.getAttribute('data-match-right')));
+  state.dragging=null;state.pointer=null;
+  if(right)state.suppressTapUntil=Date.now()+350;
+  drawMatchingLines();
+}
+function tapMatchEndpoint(side,index){
+  const state=dkGetMatchingState();if(Date.now()<(state.suppressTapUntil||0))return;
+  if(side==='left'){
+    if(state.matches[index]!==undefined)return;
+    state.selectedLeft=index;
+    document.querySelectorAll('[data-match-left]').forEach(b=>b.classList.toggle('dk-match-selected',Number(b.getAttribute('data-match-left'))===index));
+    return;
+  }
+  if(state.selectedLeft===null || state.selectedLeft===undefined)return;
+  completeMatchPair(state.selectedLeft,index);
+}
+function completeMatchPair(leftIndex,rightIndex){
+  const state=dkGetMatchingState();if(leftIndex===null||leftIndex===undefined)return;
+  if(state.matches[leftIndex]!==undefined)return;
+  if(Object.values(state.matches).includes(rightIndex))return;
+  const expected=state.left[leftIndex],chosen=state.right[rightIndex];
+  if(expected && chosen && expected[0]===chosen[0]){
+    state.matches[leftIndex]=rightIndex;state.selectedLeft=null;state.wrongLine=null;
+    const feedback=document.getElementById('dkMatchingFeedback');
+    if(feedback){feedback.textContent='That’s a match! ⭐';feedback.className='feedback good';}
+    sfx('good');
+    if(Object.keys(state.matches).length===state.left.length){
+      state.completed=true;
+      if(!state.awarded){state.awarded=true;dkAwardStar();}
+      if(feedback)feedback.textContent='Amazing! You matched every pair! 🏆';
+      const hint=document.querySelector('.dk-match-hint');if(hint)hint.textContent=`All ${state.left.length} pairs complete!`;
+    }else{
+      const hint=document.querySelector('.dk-match-hint');if(hint)hint.textContent=`Match the pairs · ${Object.keys(state.matches).length} of ${state.left.length} complete`;
+    }
+    document.querySelectorAll('[data-match-left]').forEach(b=>{const i=Number(b.getAttribute('data-match-left'));b.classList.toggle('dk-match-done',state.matches[i]!==undefined);b.classList.remove('dk-match-selected');});
+    document.querySelectorAll('[data-match-right]').forEach(b=>{const i=Number(b.getAttribute('data-match-right'));b.classList.toggle('dk-match-done',Object.values(state.matches).includes(i));});
+  }else{
+    state.wrongLine={left:leftIndex,right:rightIndex};state.selectedLeft=null;
+    const feedback=document.getElementById('dkMatchingFeedback');if(feedback){feedback.textContent='Not quite. Try another meaning!';feedback.className='feedback bad';}
+    sfx('bad');setTimeout(()=>{state.wrongLine=null;drawMatchingLines();},500);
+    document.querySelectorAll('[data-match-left]').forEach(b=>b.classList.remove('dk-match-selected'));
+  }
+  drawMatchingLines();
+}
+function resetMatchingPractice(){
+  const pool=words().slice(0,Math.min(8,words().length));
+  window.dkMatchingSessions[dkMatchingSessionKey()]={left:dkShuffle(pool),right:dkShuffle(pool),matches:{},selectedLeft:null,dragging:null,pointer:null,wrongLine:null,completed:false,awarded:false};
+  renderMatchingPractice();
+}
+window.addEventListener('resize',()=>{if(window.dkMatchingOpen)drawMatchingLines();});
+
 renderHome();
+
 </script>
 </body></html>
