@@ -79,7 +79,6 @@ body{font-family:"Trebuchet MS",Arial,sans-serif;background:radial-gradient(circ
 .feedback{padding:3px 0}
 .image-prompt{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px, min(34%, 280px));gap:18px;align-items:center;margin:14px 0}.image-prompt .context-photo{grid-column:2;grid-row:1}.image-prompt .question,.image-prompt>div:not(.context-photo){grid-column:1;grid-row:1}
 .context-photo{display:block;width:100%;height:190px;object-fit:cover;object-position:center;border-radius:20px;box-shadow:0 8px 20px #765d8a22;background:#fff0f6;border:1px solid #f1e7ee}
-.prof-photo{display:block;width:min(100%,420px);height:220px;object-fit:cover;border-radius:22px;margin:15px auto;box-shadow:0 10px 24px #765d8a22}
 @media(max-width:560px){.hero-image{min-height:250px}.image-prompt{grid-template-columns:1fr}.image-prompt .context-photo,.image-prompt .question,.image-prompt>div:not(.context-photo){grid-column:1;grid-row:auto}.context-photo{height:180px}.flashcard{min-height:285px}.flash-inner,.flash-face{min-height:275px}}
 
 
@@ -98,9 +97,8 @@ body,button,input,select,textarea{font-family:Arial,"Segoe UI",Tahoma,sans-serif
 /* Final image alignment: lower the photo framing slightly and crop empty edges */
 .image-prompt{align-items:center;overflow:hidden}
 .context-photo{height:200px;min-height:200px;object-fit:cover;object-position:50% 45%;align-self:center;margin:0;transform:translateY(6px) scale(1.06);background:#f8edf3;border:0}
-.prof-photo{height:230px;object-fit:cover;object-position:50% 45%;background:#f8edf3;border:0}
 .unit-pic img{object-fit:cover;object-position:50% 45%;transform:scale(1.05)}
-@media(max-width:560px){.context-photo{height:180px;min-height:180px;transform:translateY(4px) scale(1.04)}.prof-photo{height:205px}}
+@media(max-width:560px){.context-photo{height:180px;min-height:180px;transform:translateY(4px) scale(1.04)}}
 
 </style>
 </head>
@@ -325,7 +323,7 @@ function renderPractice1(el){
  if(currentLevel==='Professional'){
   let i=window.proChallengeIndex||0,w=words()[i%words().length],opts=pickOptions(w,words(),4);
   el.innerHTML=`<div class="activity"><h3>🖼️ Practice 1 · Picture & Word Challenge</h3><p class="muted">Use the topic photograph and vocabulary clues to identify the best word.</p>
-  <div class="question"><p>Which vocabulary word best connects with this ${currentUnit.name.toLowerCase()} topic?</p><p class="muted">Clue: ${w[2]}</p></div>
+  <div class="question"><p>Which vocabulary word best connects with this ${currentUnit.name.toLowerCase()} scene?</p><p class="muted">Clue: ${w[2]}</p></div>
   <div class="word-options" style="justify-content:center">${opts.map(o=>`<button class="option" onclick="checkProPicture('${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div>
   <div class="feedback" id="proPictureFeedback"></div><p class="muted" style="text-align:center">Challenge ${i+1} of ${words().length}</p>
   <button class="btn secondary" onclick="nextProPicture()">Next picture challenge →</button>${sectionNextButton('Continue to Practice 2 →')}</div>`;
