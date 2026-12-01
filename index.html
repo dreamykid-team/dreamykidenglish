@@ -210,6 +210,47 @@ body,button,input,select,textarea{font-family:Arial,"Segoe UI",Tahoma,sans-serif
 }
 
 </style>
+<style>
+
+/* Grade 1 Review: drag-to-connect matching */
+.g1-match-board{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,4vw,54px);padding:12px 4px;min-height:390px;isolation:isolate}
+.g1-match-column{display:grid;grid-template-rows:repeat(8,minmax(42px,1fr));gap:8px;min-width:0}
+.g1-match-row{position:relative;z-index:2;display:flex;align-items:center;gap:9px;min-width:0;min-height:42px;padding:7px 10px;border:1px solid #f1dce8;border-radius:14px;background:#fff;box-shadow:0 3px 10px rgba(111,105,145,.06)}
+.g1-match-left{justify-content:flex-end}
+.g1-match-right{justify-content:flex-start}
+.g1-match-picture{font-size:1.65rem;line-height:1}
+.g1-match-label{font-weight:800;color:#7b6687;min-width:16px;text-align:center}
+.g1-match-right .g1-match-label{color:#a52f6b;overflow-wrap:anywhere}
+.g1-match-dot{flex:0 0 19px;width:19px;height:19px;padding:0;border:3px solid #df8eaf!important;border-radius:50%!important;background:#fff!important;box-shadow:0 0 0 3px #fff,0 2px 7px #d9a9bd!important;cursor:crosshair;touch-action:none;position:relative;z-index:4}
+.g1-match-dot:active{background:#f4b6ce!important}
+.g1-match-lines{position:absolute;inset:0;width:100%;height:100%;z-index:1;overflow:visible;pointer-events:none}
+.g1-match-line{stroke:#d77da3;stroke-width:3.5;stroke-linecap:round;fill:none}
+.g1-match-line-temp{stroke:#8c78b5;stroke-dasharray:6 5;opacity:.8}
+.g1-line-match-question{overflow:hidden}
+@media(max-width:520px){
+ .g1-match-board{gap:8px;padding-inline:0;min-height:360px}
+ .g1-match-column{gap:7px}
+ .g1-match-row{padding:6px 5px;gap:5px;font-size:.86rem}
+ .g1-match-picture{font-size:1.35rem}
+ .g1-match-dot{flex-basis:17px;width:17px;height:17px}
+}
+
+</style>
+
+<style>
+/* Image-to-English draggable line matching, Grade 1 Practice 2 and Grade 2 Review */
+.line-match-board{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,4vw,44px);padding:12px 4px;min-height:300px;isolation:isolate}
+.line-match-col{display:grid;grid-template-rows:repeat(8,minmax(40px,1fr));gap:7px;min-width:0}
+.line-match-row{z-index:2;display:flex;align-items:center;gap:9px;min-height:40px;padding:6px 9px;border:1px solid #eed8e6;border-radius:13px;background:#fff;box-shadow:0 3px 10px rgba(111,105,145,.06)}
+.line-match-left{justify-content:flex-end}.line-match-right{justify-content:flex-start}
+.line-match-image{font-size:1.6rem;line-height:1}
+.line-match-word{font-weight:800;color:#a52f6b;overflow-wrap:anywhere}
+.line-match-dot{flex:0 0 18px;width:18px;height:18px;padding:0;border:3px solid #df8eaf!important;border-radius:50%!important;background:#fff!important;box-shadow:0 0 0 3px #fff,0 2px 7px #d9a9bd!important;cursor:crosshair;touch-action:none;z-index:4}
+.line-match-svg{position:absolute;inset:0;width:100%;height:100%;z-index:1;overflow:visible;pointer-events:none}
+.line-match-stroke{stroke:#d77da3;stroke-width:3.5;stroke-linecap:round;fill:none}
+.line-match-temp{stroke:#8c78b5;stroke-dasharray:6 5;opacity:.8}
+@media(max-width:520px){.line-match-board{gap:8px;padding-inline:0}.line-match-row{padding:5px;gap:5px;font-size:.86rem}.line-match-image{font-size:1.3rem}.line-match-dot{width:16px;height:16px;flex-basis:16px}}
+</style>
 </head>
 <body>
 <div class="star-sparkles" aria-hidden="true"></div>
@@ -1324,10 +1365,50 @@ function renderVocabulary(el){
  <button class="btn primary" onclick="changeWord(1)">${wordIndex===ws.length-1?'Practice 1 →':'Next →'}</button></div>
  ${sectionNextButton('Continue to Practice 1 →')}`;
 }
+
 function renderReview(el){
- const ws=words(); reviewAnswers={}; window.reviewTotal=4;
+ const ws=words(); reviewAnswers={};
+ const isGrade1=gradeNumber()===1;
+ window.reviewTotal=4;
+ if(isGrade1){
+  const right=ws.map((w,i)=>i);
+  for(let i=right.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[right[i],right[j]]=[right[j],right[i]];}
+  window.g1ReviewMatch={words:ws.slice(),right,connections:{},active:null,complete:false};
+  const leftHtml=ws.map((w,i)=>`<div class="g1-match-row g1-match-left" data-side="left" data-index="${i}">
+    <span class="g1-match-picture">${w[3]}</span><span class="g1-match-label">${i+1}</span>
+    <button type="button" class="g1-match-dot" data-side="left" data-index="${i}" aria-label="Start matching ${w[0]}"></button>
+  </div>`).join('');
+  const rightHtml=right.map((wordIndex,i)=>`<div class="g1-match-row g1-match-right" data-side="right" data-index="${wordIndex}">
+    <button type="button" class="g1-match-dot" data-side="right" data-index="${wordIndex}" aria-label="Match ${ws[wordIndex][0]}"></button>
+    <span class="g1-match-label">${ws[wordIndex][0]}</span>
+  </div>`).join('');
+  const qs=[ws[1],ws[4],ws[6]];
+  const questionHtml=qs.map((w,i)=>{
+    const qIndex=i+1,opts=pickOptions(w,ws,3);
+    return `<div class="question"><p>${qIndex}. What does “${w[0]}” mean?</p>
+      <div class="word-options">${opts.map(o=>`<button class="option" name="q${qIndex}" onclick="answerReview(${qIndex},'${o[2]}','${w[2]}',this)">${o[2]}</button>`).join('')}</div>
+      <div class="feedback" id="rf${qIndex}"></div></div>`;
+  }).join('');
+  el.innerHTML=`<div class="activity"><h3>⭐ Review · ${currentGrade} · ${currentLevel}</h3>
+   <div class="review-level-note"><span class="note-icon">🌟</span><span>Connect each picture to its correct English word by dragging a line between the dots.</span></div>
+   <div class="question g1-line-match-question">
+    <p>1. 🧩 Picture & Word Matching</p>
+    <div class="g1-match-board" id="g1ReviewBoard">
+      <svg class="g1-match-lines" id="g1ReviewLines" aria-hidden="true"></svg>
+      <div class="g1-match-column">${leftHtml}</div>
+      <div class="g1-match-column">${rightHtml}</div>
+    </div>
+    <div class="feedback" id="g1MatchFeedback" aria-live="polite">Drag from a dot beside a picture to the matching word.</div>
+    <button class="btn secondary" type="button" onclick="resetGrade1ReviewMatch()">↻ Try matching again</button>
+   </div>
+   <div class="review-list">${questionHtml}</div>
+   <button class="btn primary" style="margin-top:15px" onclick="finishReview()">Finish review 🏆</button>
+   <div class="feedback" id="reviewResult"></div>${sectionNextButton('Continue to Mini Test →')}</div>`;
+  setupGrade1ReviewMatch();
+  return;
+ }
  const indexes=[0,1,2,3].map(i=>i%ws.length), q=[];
- q.push({w:ws[indexes[0]],prompt:gradeNumber()<=2?'Which word matches this picture?':'Choose the word that completes the example.',type:'word'});
+ q.push({w:ws[indexes[0]],prompt:'Choose the word that completes the example.',type:'word'});
  q.push({w:ws[indexes[1]],prompt:`What does “${ws[indexes[1]][0]}” mean?`,type:'meaning'});
  q.push({w:ws[indexes[2]],prompt:'Listen and choose the word you hear.',type:'listen'});
  q.push({w:ws[indexes[3]],prompt:`Which example uses “${ws[indexes[3]][0]}” correctly?`,type:'sentence'});
@@ -1342,6 +1423,74 @@ function renderReview(el){
  }).join('')}</div><button class="btn primary" style="margin-top:15px" onclick="finishReview()">Finish review 🏆</button><div class="feedback" id="reviewResult"></div>${sectionNextButton('Continue to Mini Test →')}</div>`;
  el.innerHTML=html;
 }
+function setupGrade1ReviewMatch(){
+ const board=document.getElementById('g1ReviewBoard');if(!board)return;
+ board.addEventListener('pointerdown',startGrade1ReviewLine);
+ board.addEventListener('pointermove',moveGrade1ReviewLine);
+ board.addEventListener('pointerup',endGrade1ReviewLine);
+ board.addEventListener('pointercancel',cancelGrade1ReviewLine);
+ drawGrade1ReviewLines();
+}
+function grade1MatchPoint(side,index){
+ const board=document.getElementById('g1ReviewBoard'),dot=board?.querySelector(`.g1-match-dot[data-side="${side}"][data-index="${index}"]`);
+ if(!board||!dot)return null;
+ const b=board.getBoundingClientRect(),d=dot.getBoundingClientRect();
+ return {x:d.left-b.left+d.width/2,y:d.top-b.top+d.height/2};
+}
+function startGrade1ReviewLine(e){
+ const dot=e.target.closest('.g1-match-dot');if(!dot)return;
+ const state=window.g1ReviewMatch;if(!state||state.complete)return;
+ const side=dot.dataset.side,index=Number(dot.dataset.index);
+ if(side!=='left')return;
+ if(Object.values(state.connections).includes(index))return;
+ state.active={index};
+ try{dot.setPointerCapture(e.pointerId)}catch(_){}
+ drawGrade1ReviewLines(e);
+ e.preventDefault();
+}
+function moveGrade1ReviewLine(e){if(window.g1ReviewMatch?.active)drawGrade1ReviewLines(e)}
+function endGrade1ReviewLine(e){
+ const state=window.g1ReviewMatch;if(!state?.active)return;
+ const target=document.elementFromPoint(e.clientX,e.clientY)?.closest('.g1-match-dot[data-side="right"]');
+ if(target){
+  const leftIndex=state.active.index,rightIndex=Number(target.dataset.index);
+  if(rightIndex===state.right[leftIndex]){
+   state.connections[leftIndex]=rightIndex;
+   const f=document.getElementById('g1MatchFeedback');
+   f.textContent='Correct connection! ⭐';f.className='feedback good';
+   if(Object.keys(state.connections).length===state.words.length){
+    state.complete=true;reviewAnswers[0]=true;
+    f.textContent='Amazing! All 8 pairs are matched correctly! 🎉';
+   }
+  }else{
+   const f=document.getElementById('g1MatchFeedback');
+   f.textContent='Not quite! Try connecting it to another word.';f.className='feedback bad';
+  }
+ }
+ state.active=null;drawGrade1ReviewLines();
+}
+function cancelGrade1ReviewLine(){if(window.g1ReviewMatch){window.g1ReviewMatch.active=null;drawGrade1ReviewLines()}}
+function drawGrade1ReviewLines(e){
+ const board=document.getElementById('g1ReviewBoard'),svg=document.getElementById('g1ReviewLines'),state=window.g1ReviewMatch;
+ if(!board||!svg||!state)return;
+ const rect=board.getBoundingClientRect();svg.setAttribute('viewBox',`0 0 ${rect.width} ${rect.height}`);svg.setAttribute('width',rect.width);svg.setAttribute('height',rect.height);
+ let lines='';
+ Object.entries(state.connections).forEach(([left,right])=>{
+  const a=grade1MatchPoint('left',Number(left)),b=grade1MatchPoint('right',Number(right));if(a&&b)lines+=`<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" class="g1-match-line"/>`;
+ });
+ if(state.active&&e){
+  const a=grade1MatchPoint('left',state.active.index),b={x:e.clientX-rect.left,y:e.clientY-rect.top};
+  if(a)lines+=`<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" class="g1-match-line g1-match-line-temp"/>`;
+ }
+ svg.innerHTML=lines;
+}
+function resetGrade1ReviewMatch(){
+ const state=window.g1ReviewMatch;if(!state)return;
+ state.connections={};state.active=null;state.complete=false;delete reviewAnswers[0];
+ const f=document.getElementById('g1MatchFeedback');if(f){f.textContent='Drag from a dot beside a picture to the matching word.';f.className='feedback'}
+ drawGrade1ReviewLines();
+}
+
 function flashWords(){
  const topic=topics.find(t=>t.id===document.getElementById('flashUnit')?.value)||topics[0];
  const grade=document.getElementById('flashGrade')?.value||currentGrade;
@@ -1625,12 +1774,73 @@ function dkCheckSpelling(){
   feedback.className='feedback '+(ok?'good':'bad');sfx(ok?'good':'bad');
   if(ok){state.solved=true;input.disabled=true;dkAwardStar();}
 }
+
+function renderLineMatchingMarkup(pool,title,instruction){
+ const list=pool.slice(0,8), shuffled=dkShuffle(list.map((w,i)=>i));
+ window.lineMatchState={pool:list,order:shuffled,connections:{},active:null,complete:false,mode:'reviewLineMatch'};
+ return `<div class="question line-match-question"><h4>${title}</h4><p class="muted">${instruction}</p>
+  <div class="line-match-board" id="reviewLineMatch">
+   <svg class="line-match-svg" id="reviewLineMatchSvg"></svg>
+   <div class="line-match-col">${list.map((w,i)=>`<div class="line-match-row line-match-left"><span class="line-match-image">${dkEscape(w[3])}</span><button class="line-match-dot" data-side="left" data-index="${i}" aria-label="Start connection"></button></div>`).join('')}</div>
+   <div class="line-match-col">${shuffled.map(i=>`<div class="line-match-row line-match-right"><button class="line-match-dot" data-side="right" data-index="${i}" aria-label="Match word"></button><span class="line-match-word">${dkEscape(list[i][0])}</span></div>`).join('')}</div>
+  </div><div class="feedback" id="reviewLineMatchFeedback" aria-live="polite">Drag from a picture dot to the matching word dot.</div>
+  <button type="button" class="btn secondary" onclick="resetLineMatching('reviewLineMatch')">↻ Start over</button></div>`;
+}
+function renderLineMatching(el,list,title,instruction){
+ el.innerHTML=`<div class="activity-card">${renderLineMatchingMarkup(list,title,instruction)}${sectionNextButton('Continue to Review →')}</div>`;
+ setupLineMatching('reviewLineMatch');
+}
+function setupLineMatching(boardId){
+ const board=document.getElementById(boardId);if(!board)return;
+ board.addEventListener('pointerdown',lineMatchStart);
+ board.addEventListener('pointermove',lineMatchMove);
+ board.addEventListener('pointerup',lineMatchEnd);
+ board.addEventListener('pointercancel',lineMatchCancel);
+ drawLineMatching();
+}
+function lineMatchPoint(side,index){
+ const board=document.getElementById('reviewLineMatch'),dot=board?.querySelector(`.line-match-dot[data-side="${side}"][data-index="${index}"]`);
+ if(!board||!dot)return null;const b=board.getBoundingClientRect(),d=dot.getBoundingClientRect();
+ return {x:d.left-b.left+d.width/2,y:d.top-b.top+d.height/2};
+}
+function lineMatchStart(e){
+ const dot=e.target.closest('.line-match-dot');if(!dot||dot.dataset.side!=='left')return;
+ const state=window.lineMatchState;if(!state||state.complete)return;
+ const i=Number(dot.dataset.index);if(Object.values(state.connections).includes(i))return;
+ state.active={index:i};try{dot.setPointerCapture(e.pointerId)}catch(_){}drawLineMatching(e);e.preventDefault();
+}
+function lineMatchMove(e){if(window.lineMatchState?.active)drawLineMatching(e)}
+function lineMatchEnd(e){
+ const s=window.lineMatchState;if(!s?.active)return;
+ const target=document.elementFromPoint(e.clientX,e.clientY)?.closest('.line-match-dot[data-side="right"]');
+ if(target){const left=s.active.index,right=Number(target.dataset.index);
+  if(left===right){s.connections[left]=right;const f=document.getElementById('reviewLineMatchFeedback');f.textContent='Correct pair! ⭐';f.className='feedback good';
+   if(Object.keys(s.connections).length===s.pool.length){s.complete=true;f.textContent='All pairs matched! Great job! 🎉';}
+  }else{const f=document.getElementById('reviewLineMatchFeedback');f.textContent='Try another word!';f.className='feedback bad';}
+ }
+ s.active=null;drawLineMatching();
+}
+function lineMatchCancel(){if(window.lineMatchState){window.lineMatchState.active=null;drawLineMatching()}}
+function drawLineMatching(e){
+ const board=document.getElementById('reviewLineMatch'),svg=document.getElementById('reviewLineMatchSvg'),s=window.lineMatchState;
+ if(!board||!svg||!s)return;const r=board.getBoundingClientRect();
+ svg.setAttribute('viewBox',`0 0 ${r.width} ${r.height}`);svg.setAttribute('width',r.width);svg.setAttribute('height',r.height);
+ let markup='';
+ Object.entries(s.connections).forEach(([a,b])=>{const p=lineMatchPoint('left',+a),q=lineMatchPoint('right',+b);if(p&&q)markup+=`<line x1="${p.x}" y1="${p.y}" x2="${q.x}" y2="${q.y}" class="line-match-stroke"/>`});
+ if(s.active&&e){const p=lineMatchPoint('left',s.active.index),q={x:e.clientX-r.left,y:e.clientY-r.top};if(p)markup+=`<line x1="${p.x}" y1="${p.y}" x2="${q.x}" y2="${q.y}" class="line-match-stroke line-match-temp"/>`}
+ svg.innerHTML=markup;
+}
+function resetLineMatching(boardId){
+ const s=window.lineMatchState;if(!s)return;s.connections={};s.active=null;s.complete=false;
+ const f=document.getElementById('reviewLineMatchFeedback');if(f){f.textContent='Drag from a picture dot to the matching word dot.';f.className='feedback'}
+ drawLineMatching();
+}
 function renderPractice2(el){
   const ws=words();if(!ws.length){el.innerHTML='<div class="activity-card">No words are available yet.</div>';return;}
   const n=gradeNumber(),w=ws[wordIndex%ws.length];
   if(n===1){
-    const choices=dkChoices(w,ws,0,3);
-    dkRenderChoiceExercise(el,{title:'🖼️ Practice 2 · Picture Match',instruction:'Look at the picture. Which English word names it?',visual:`<div style="font-size:5rem;text-align:center">${dkEscape(w[3])}</div>`,choices,correct:w[0],nextLabel:'Next picture →'});
+    const matchWords=ws.slice(0,8);
+    renderLineMatching(el,matchWords,'🎯 Practice 2 · Picture & Word Matching','Match each picture to its English word by drawing a line between the dots.');
     return;
   }
   if(n===2){
@@ -1722,11 +1932,13 @@ function renderReview(el){
   el.innerHTML=`<div class="activity-card"><span class="grade-badge">${currentGrade} · ${currentLevel}</span>
     <h3>⭐ Review · ${dkEscape(currentUnit.name)}</h3>
     <p class="muted">Let’s practise these words again. Mini Test will use different words.</p>
+    ${gradeNumber()===2?renderLineMatchingMarkup(pool,'🧩 Review · Picture & Word Matching','Connect each picture to the matching English word.'):''}
     <div class="review-list">${questions.map((q,i)=>`<div class="question"><p><strong>${i+1}. ${dkEscape(q.prompt)}</strong></p>${q.visual}
       <div class="word-options" style="justify-content:center">${q.options.map((o,j)=>`<button type="button" class="option" data-review-q="${i}" onclick="dkAnswerReview(${i},${j})">${dkEscape(o)}</button>`).join('')}</div>
       <div class="feedback" id="rf${i}" aria-live="polite"></div></div>`).join('')}</div>
     <button class="btn primary" style="margin-top:15px" onclick="finishReview()">Finish Review 🏆</button><div class="feedback" id="reviewResult" aria-live="polite"></div>
     ${sectionNextButton('Continue to Mini Test →')}</div>`;
+  if(gradeNumber()===2)setupLineMatching('reviewLineMatch');
 }
 function finishReview(){
   const total=window.reviewTotal||0,answers=reviewAnswers||{},answered=Object.keys(answers).length;
