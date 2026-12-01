@@ -1140,6 +1140,7 @@ function makeExample(topicId, w) {
  };
  return templates[id] || `This is an example of ${word.toLowerCase()}.`;
 }
+const gradeUnitCurriculum = {"Grade 1":{"food":{"Learn":[["Apple","/ˈæpəl/","Quả táo","🍎"],["Banana","/bəˈnɑːnə/","Quả chuối","🍌"],["Milk","/mɪlk/","Sữa","🥛"],["Bread","/bred/","Bánh mì","🍞"],["Rice","/raɪs/","Cơm / gạo","🍚"],["Egg","/eɡ/","Trứng","🥚"],["Water","/ˈwɔːtə/","Nước","💧"],["Cake","/keɪk/","Bánh ngọt","🍰"]],"Explore":[["Orange","/ˈɒrɪndʒ/","Quả cam","🍊"],["Grapes","/ɡreɪps/","Nho","🍇"],["Yogurt","/ˈjɒɡət/","Sữa chua","🥣"],["Cheese","/tʃiːz/","Phô mai","🧀"],["Soup","/suːp/","Súp","🍲"],["Chicken","/ˈtʃɪkɪn/","Thịt gà","🍗"],["Potato","/pəˈteɪtəʊ/","Khoai tây","🥔"],["Carrot","/ˈkærət/","Cà rốt","🥕"]],"Challenge":[["Strawberry","/ˈstrɔːbəri/","Dâu tây","🍓"],["Watermelon","/ˈwɔːtəmelən/","Dưa hấu","🍉"],["Porridge","/ˈpɒrɪdʒ/","Cháo","🥣"],["Noodles","/ˈnuːdəlz/","Mì","🍜"],["Sandwich","/ˈsænwɪdʒ/","Bánh mì kẹp","🥪"],["Lemon","/ˈlemən/","Quả chanh vàng","🍋"],["Butter","/ˈbʌtə/","Bơ","🧈"],["Honey","/ˈhʌni/","Mật ong","🍯"]]},"colors":{"Learn":[["Red","/red/","Màu đỏ","🔴"],["Blue","/bluː/","Màu xanh dương","🔵"],["Yellow","/ˈjeləʊ/","Màu vàng","🟡"],["Green","/ɡriːn/","Màu xanh lá","🟢"],["Black","/blæk/","Màu đen","⚫"],["White","/waɪt/","Màu trắng","⚪"],["Pink","/pɪŋk/","Màu hồng","🩷"],["Brown","/braʊn/","Màu nâu","🟤"]],"Explore":[["Purple","/ˈpɜːpəl/","Màu tím","🟣"],["Orange","/ˈɒrɪndʒ/","Màu cam","🟠"],["Gray","/ɡreɪ/","Màu xám","🩶"],["Light blue","/ˌlaɪt ˈbluː/","Xanh da trời nhạt","🩵"],["Dark green","/ˌdɑːk ˈɡriːn/","Xanh lá đậm","🟢"],["Gold","/ɡəʊld/","Màu vàng kim","🌟"],["Silver","/ˈsɪlvə/","Màu bạc","⚪"],["Colorful","/ˈkʌləfəl/","Nhiều màu sắc","🌈"]],"Challenge":[["Bright","/braɪt/","Sáng","✨"],["Dark","/dɑːk/","Tối","🌑"],["Pale","/peɪl/","Nhạt","🪽"],["Shiny","/ˈʃaɪni/","Lấp lánh","💎"],["Rainbow","/ˈreɪnbəʊ/","Cầu vồng","🌈"],["Shade","/ʃeɪd/","Sắc độ","🎨"],["Color wheel","/ˈkʌlə wiːl/","Vòng tròn màu sắc","🎨"],["Mix","/mɪks/","Pha trộn","🖌️"]]},"family":{"Learn":[["Mother","/ˈmʌðə/","Mẹ","👩"],["Father","/ˈfɑːðə/","Bố","👨"],["Sister","/ˈsɪstə/","Chị / em gái","👧"],["Brother","/ˈbrʌðə/","Anh / em trai","👦"],["Baby","/ˈbeɪbi/","Em bé","👶"],["Grandma","/ˈɡrænmɑː/","Bà","👵"],["Grandpa","/ˈɡrænpɑː/","Ông","👴"],["Family","/ˈfæməli/","Gia đình","👨‍👩‍👧"]],"Explore":[["Parents","/ˈpeərənts/","Cha mẹ","👨‍👩‍👧"],["Grandparents","/ˈɡrænpeərənts/","Ông bà","👵"],["Son","/sʌn/","Con trai","👦"],["Daughter","/ˈdɔːtə/","Con gái","👧"],["Uncle","/ˈʌŋkəl/","Chú / cậu / bác trai","👨"],["Aunt","/ɑːnt/","Cô / dì / bác gái","👩"],["Cousin","/ˈkʌzən/","Anh chị em họ","🧒"],["Grandchild","/ˈɡræntʃaɪld/","Cháu","👶"]],"Challenge":[["Relative","/ˈrelətɪv/","Họ hàng","👪"],["Only child","/ˌəʊnli ˈtʃaɪld/","Con một","🧒"],["Twins","/twɪnz/","Sinh đôi","👭"],["Sibling","/ˈsɪblɪŋ/","Anh chị em ruột","👫"],["Niece","/niːs/","Cháu gái","👧"],["Nephew","/ˈnevjuː/","Cháu trai","👦"],["Baby-sitter","/ˈbeɪbi ˌsɪtə/","Người trông trẻ","🧸"],["Family tree","/ˈfæməli triː/","Cây gia phả","🌳"]]}},"Grade 2":{"food":{"Learn":[["Peach","/piːtʃ/","Quả đào","🍑"],["Pear","/peə/","Quả lê","🍐"],["Mango","/ˈmæŋɡəʊ/","Quả xoài","🥭"],["Corn","/kɔːn/","Ngô","🌽"],["Tomato","/təˈmɑːtəʊ/","Cà chua","🍅"],["Fish","/fɪʃ/","Cá","🐟"],["Beef","/biːf/","Thịt bò","🥩"],["Tea","/tiː/","Trà","🍵"]],"Explore":[["Cucumber","/ˈkjuːkʌmbə/","Dưa chuột","🥒"],["Pumpkin","/ˈpʌmpkɪn/","Bí ngô","🎃"],["Mushroom","/ˈmʌʃruːm/","Nấm","🍄"],["Shrimp","/ʃrɪmp/","Tôm","🦐"],["Sausage","/ˈsɒsɪdʒ/","Xúc xích","🌭"],["Pancake","/ˈpænkeɪk/","Bánh kếp","🥞"],["Juice","/dʒuːs/","Nước ép","🧃"],["Salad","/ˈsæləd/","Món rau trộn","🥗"]],"Challenge":[["Ingredient","/ɪnˈɡriːdiənt/","Nguyên liệu","🥕"],["Menu","/ˈmenjuː/","Thực đơn","📋"],["Boiled","/bɔɪld/","Được luộc","🥚"],["Fried","/fraɪd/","Được chiên","🍳"],["Baked","/beɪkt/","Được nướng bằng lò","🥖"],["Sour","/ˈsaʊə/","Chua","🍋"],["Bitter","/ˈbɪtə/","Đắng","☕"],["Delicious","/dɪˈlɪʃəs/","Thơm ngon","😋"]]},"colors":{"Learn":[["Purple","/ˈpɜːpəl/","Màu tím","🟣"],["Orange","/ˈɒrɪndʒ/","Màu cam","🟠"],["Gray","/ɡreɪ/","Màu xám","🩶"],["Gold","/ɡəʊld/","Màu vàng kim","🌟"],["Silver","/ˈsɪlvə/","Màu bạc","⚪"],["Violet","/ˈvaɪələt/","Màu tím violet","🟣"],["Navy","/ˈneɪvi/","Xanh hải quân","🔵"],["Beige","/beɪʒ/","Màu be","🟫"]],"Explore":[["Turquoise","/ˈtɜːkwɔɪz/","Xanh ngọc","🩵"],["Coral","/ˈkɒrəl/","Màu san hô","🪸"],["Lavender","/ˈlævəndə/","Màu oải hương","🪻"],["Peach","/piːtʃ/","Màu đào","🍑"],["Mint","/mɪnt/","Xanh bạc hà","🌿"],["Cream","/kriːm/","Màu kem","🤍"],["Maroon","/məˈruːn/","Đỏ nâu","🟥"],["Olive","/ˈɒlɪv/","Xanh ô liu","🫒"]],"Challenge":[["Warm color","/ˌwɔːm ˈkʌlə/","Màu nóng","🔥"],["Cool color","/ˌkuːl ˈkʌlə/","Màu lạnh","🧊"],["Pale","/peɪl/","Nhạt màu","🪽"],["Vivid","/ˈvɪvɪd/","Rực rỡ","🌈"],["Striped","/straɪpt/","Có sọc","👕"],["Spotted","/ˈspɒtɪd/","Có đốm","🐆"],["Pattern","/ˈpætən/","Họa tiết","🎨"],["Contrast","/ˈkɒntrɑːst/","Sự tương phản","⚫"]]},"family":{"Learn":[["Uncle","/ˈʌŋkəl/","Chú / cậu / bác trai","👨"],["Aunt","/ɑːnt/","Cô / dì / bác gái","👩"],["Cousin","/ˈkʌzən/","Anh chị em họ","🧒"],["Parents","/ˈpeərənts/","Cha mẹ","👨‍👩‍👧"],["Grandparents","/ˈɡrænpeərənts/","Ông bà","👵"],["Son","/sʌn/","Con trai","👦"],["Daughter","/ˈdɔːtə/","Con gái","👧"],["Twins","/twɪnz/","Sinh đôi","👭"]],"Explore":[["Relative","/ˈrelətɪv/","Họ hàng","👪"],["Grandchild","/ˈɡræntʃaɪld/","Cháu","👶"],["Only child","/ˌəʊnli ˈtʃaɪld/","Con một","🧒"],["Elder","/ˈeldə/","Người lớn tuổi","👴"],["Younger","/ˈjʌŋɡə/","Nhỏ tuổi hơn","🧒"],["Adult","/ˈædʌlt/","Người trưởng thành","🧑"],["Childhood","/ˈtʃaɪldhʊd/","Tuổi thơ","🪁"],["Generation","/ˌdʒenəˈreɪʃən/","Thế hệ","👨‍👩‍👧"]],"Challenge":[["Sibling","/ˈsɪblɪŋ/","Anh chị em ruột","👫"],["Niece","/niːs/","Cháu gái","👧"],["Nephew","/ˈnevjuː/","Cháu trai","👦"],["Stepfather","/ˈstepˌfɑːðə/","Cha dượng","👨"],["Stepmother","/ˈstepˌmʌðə/","Mẹ kế","👩"],["Half-brother","/ˌhɑːf ˈbrʌðə/","Anh/em trai cùng cha hoặc mẹ","👦"],["Family bond","/ˈfæməli bɒnd/","Sự gắn kết gia đình","💞"],["Household","/ˈhaʊshəʊld/","Hộ gia đình","🏠"]]}},"Grade 3":{"food":{"Learn":[["Cabbage","/ˈkæbɪdʒ/","Bắp cải","🥬"],["Spinach","/ˈspɪnɪtʃ/","Rau bina","🥬"],["Pineapple","/ˈpaɪnæpəl/","Quả dứa","🍍"],["Avocado","/ˌævəˈkɑːdəʊ/","Quả bơ","🥑"],["Lamb","/læm/","Thịt cừu","🍖"],["Crab","/kræb/","Cua","🦀"],["Beans","/biːnz/","Đậu","🫘"],["Oatmeal","/ˈəʊtmiːl/","Yến mạch","🥣"]],"Explore":[["Flour","/ˈflaʊə/","Bột mì","🌾"],["Garlic","/ˈɡɑːlɪk/","Tỏi","🧄"],["Ginger","/ˈdʒɪndʒə/","Gừng","🫚"],["Onion","/ˈʌnjən/","Hành tây","🧅"],["Coconut","/ˈkəʊkənʌt/","Dừa","🥥"],["Mussels","/ˈmʌsəlz/","Trai / vẹm","🦪"],["Dumpling","/ˈdʌmplɪŋ/","Bánh bao / há cảo","🥟"],["Cereal","/ˈsɪəriəl/","Ngũ cốc ăn sáng","🥣"]],"Challenge":[["Marinate","/ˈmærɪneɪt/","Ướp thực phẩm","🥩"],["Steam","/stiːm/","Hấp","♨️"],["Grill","/ɡrɪl/","Nướng vỉ","🍢"],["Chop","/tʃɒp/","Thái nhỏ","🔪"],["Slice","/slaɪs/","Cắt lát","🍞"],["Blend","/blend/","Xay / trộn nhuyễn","🥤"],["Texture","/ˈtekstʃə/","Kết cấu món ăn","🍲"],["Flavor","/ˈfleɪvə/","Hương vị","👅"]]},"colors":{"Learn":[["Teal","/tiːl/","Xanh mòng két","🩵"],["Indigo","/ˈɪndɪɡəʊ/","Chàm","🔵"],["Magenta","/məˈdʒentə/","Đỏ tía","🩷"],["Burgundy","/ˈbɜːɡəndi/","Đỏ rượu vang","🍷"],["Khaki","/ˈkɑːki/","Màu kaki","🟫"],["Ivory","/ˈaɪvəri/","Trắng ngà","🤍"],["Lime","/laɪm/","Xanh chanh","🟢"],["Amber","/ˈæmbə/","Hổ phách","🟠"]],"Explore":[["Transparent","/trænˈspærənt/","Trong suốt","🫧"],["Translucent","/trænzˈluːsənt/","Trong mờ","🪟"],["Opaque","/əʊˈpeɪk/","Đục / không trong suốt","⬛"],["Metallic","/məˈtælɪk/","Có ánh kim","✨"],["Fluorescent","/ˌflʊəˈresənt/","Huỳnh quang","💡"],["Pastel","/ˈpæstəl/","Màu phấn nhạt","🌸"],["Monochrome","/ˈmɒnəkrəʊm/","Đơn sắc","⚫"],["Gradient","/ˈɡreɪdiənt/","Dải chuyển màu","🌈"]],"Challenge":[["Hue","/hjuː/","Sắc màu","🎨"],["Tint","/tɪnt/","Sắc màu pha trắng","🖌️"],["Tone","/təʊn/","Tông màu","🎨"],["Shade","/ʃeɪd/","Sắc độ tối","🌑"],["Pigment","/ˈpɪɡmənt/","Chất màu","🖌️"],["Spectrum","/ˈspektrəm/","Quang phổ","🌈"],["Complementary","/ˌkɒmplɪˈmentəri/","Bổ túc","🟣"],["Saturation","/ˌsætʃəˈreɪʃən/","Độ bão hòa","🎨"]]},"family":{"Learn":[["Niece","/niːs/","Cháu gái","👧"],["Nephew","/ˈnevjuː/","Cháu trai","👦"],["Sibling","/ˈsɪblɪŋ/","Anh chị em ruột","👫"],["Relative","/ˈrelətɪv/","Họ hàng","👪"],["Grandchild","/ˈɡræntʃaɪld/","Cháu","👶"],["Twins","/twɪnz/","Sinh đôi","👭"],["Only child","/ˌəʊnli ˈtʃaɪld/","Con một","🧒"],["Generation","/ˌdʒenəˈreɪʃən/","Thế hệ","👨‍👩‍👧"]],"Explore":[["Stepfather","/ˈstepˌfɑːðə/","Cha dượng","👨"],["Stepmother","/ˈstepˌmʌðə/","Mẹ kế","👩"],["Half-sister","/ˌhɑːf ˈsɪstə/","Chị/em gái cùng cha hoặc mẹ","👧"],["Half-brother","/ˌhɑːf ˈbrʌðə/","Anh/em trai cùng cha hoặc mẹ","👦"],["In-laws","/ˈɪn lɔːz/","Gia đình bên vợ / chồng","👪"],["Adoptive","/əˈdɒptɪv/","Nuôi / nhận nuôi","🤝"],["Guardian","/ˈɡɑːdiən/","Người giám hộ","🛡️"],["Household","/ˈhaʊshəʊld/","Hộ gia đình","🏠"]],"Challenge":[["Ancestry","/ˈænsestri/","Dòng dõi","🌳"],["Genealogy","/ˌdʒiːniˈælədʒi/","Gia phả học","📜"],["Kinship","/ˈkɪnʃɪp/","Quan hệ thân tộc","🤝"],["Heritage","/ˈherɪtɪdʒ/","Di sản / truyền thống gia đình","🏡"],["Reunion","/ˌriːˈjuːniən/","Buổi đoàn tụ","🎉"],["Ancestor","/ˈænsestə/","Tổ tiên","👴"],["Descendant","/dɪˈsendənt/","Hậu duệ","🌱"],["Family history","/ˈfæməli ˈhɪstəri/","Lịch sử gia đình","📖"]]}},"Grade 4":{"food":{"Learn":[["Wholegrain","/ˈhəʊlɡreɪn/","Ngũ cốc nguyên hạt","🌾"],["Legume","/ˈleɡjuːm/","Cây họ đậu / hạt đậu","🫘"],["Dairy","/ˈdeəri/","Sản phẩm từ sữa","🥛"],["Protein","/ˈprəʊtiːn/","Chất đạm","🥚"],["Calcium","/ˈkælsiəm/","Canxi","🦴"],["Vitamin","/ˈvɪtəmɪn/","Vitamin","🍊"],["Mineral","/ˈmɪnərəl/","Khoáng chất","🥦"],["Fiber","/ˈfaɪbə/","Chất xơ","🥬"]],"Explore":[["Nutrition","/njuːˈtrɪʃən/","Dinh dưỡng","🥗"],["Balanced diet","/ˌbælənst ˈdaɪət/","Chế độ ăn cân bằng","🍱"],["Portion","/ˈpɔːʃən/","Khẩu phần","🍽️"],["Ingredient","/ɪnˈɡriːdiənt/","Nguyên liệu","🥕"],["Boiling","/ˈbɔɪlɪŋ/","Sự luộc","♨️"],["Roasting","/ˈrəʊstɪŋ/","Sự quay / nướng","🍗"],["Baking","/ˈbeɪkɪŋ/","Sự nướng bằng lò","🥖"],["Seasoning","/ˈsiːzənɪŋ/","Gia vị","🧂"]],"Challenge":[["Preservative","/prɪˈzɜːvətɪv/","Chất bảo quản","🧪"],["Additive","/ˈædətɪv/","Chất phụ gia","🧫"],["Artificial","/ˌɑːtɪˈfɪʃəl/","Nhân tạo","🧪"],["Organic","/ɔːˈɡænɪk/","Hữu cơ","🌱"],["Pesticide","/ˈpestɪsaɪd/","Thuốc trừ sâu","🚜"],["Contamination","/kənˌtæmɪˈneɪʃən/","Sự nhiễm bẩn","⚠️"],["Food label","/ˈfuːd ˌleɪbəl/","Nhãn thực phẩm","🏷️"],["Expiry date","/ɪkˈspaɪəri deɪt/","Hạn sử dụng","📅"]]},"colors":{"Learn":[["Crimson","/ˈkrɪmzən/","Đỏ thẫm","🔴"],["Scarlet","/ˈskɑːlət/","Đỏ tươi","🟥"],["Emerald","/ˈemərəld/","Xanh lục bảo","💚"],["Cobalt","/ˈkəʊbɒlt/","Xanh cô-ban","🔵"],["Saffron","/ˈsæfrən/","Vàng nghệ","🟡"],["Charcoal","/ˈtʃɑːkəʊl/","Xám than","⚫"],["Aqua","/ˈækwə/","Xanh nước biển","🩵"],["Lilac","/ˈlaɪlək/","Tím tử đinh hương","🪻"]],"Explore":[["Undertone","/ˈʌndətəʊn/","Sắc độ nền","🎨"],["Warm-toned","/ˌwɔːm ˈtəʊnd/","Có tông ấm","🔥"],["Cool-toned","/ˌkuːl ˈtəʊnd/","Có tông lạnh","🧊"],["Muted","/ˈmjuːtɪd/","Trầm / dịu màu","🩶"],["Vibrant","/ˈvaɪbrənt/","Rực rỡ","🌈"],["Pigment","/ˈpɪɡmənt/","Chất màu","🖌️"],["Color palette","/ˈkʌlə ˌpælət/","Bảng màu","🎨"],["Monochromatic","/ˌmɒnəkrəˈmætɪk/","Đơn sắc","⚫"]],"Challenge":[["Opacity","/əʊˈpæsəti/","Độ đục","🫧"],["Luminosity","/ˌluːmɪˈnɒsəti/","Độ sáng","💡"],["Saturation","/ˌsætʃəˈreɪʃən/","Độ bão hòa","🎨"],["Complementary","/ˌkɒmplɪˈmentəri/","Bổ túc","🟣"],["Analogous","/əˈnæləɡəs/","Tương đồng (màu)","🎨"],["Contrast","/ˈkɒntrɑːst/","Độ tương phản","⚫"],["Refract","/rɪˈfrækt/","Khúc xạ","💎"],["Prism","/ˈprɪzəm/","Lăng kính","🔺"]]},"family":{"Learn":[["Household","/ˈhaʊshəʊld/","Hộ gia đình","🏠"],["Guardian","/ˈɡɑːdiən/","Người giám hộ","🛡️"],["Dependent","/dɪˈpendənt/","Người phụ thuộc","👨‍👩‍👧"],["Caregiver","/ˈkeəɡɪvə/","Người chăm sóc","🤝"],["Generation gap","/ˌdʒenəˈreɪʃən ˈɡæp/","Khoảng cách thế hệ","↔️"],["Family role","/ˈfæməli rəʊl/","Vai trò trong gia đình","🌟"],["Responsibility","/rɪˌspɒnsəˈbɪləti/","Trách nhiệm","📘"],["Supportive","/səˈpɔːtɪv/","Hay hỗ trợ","💗"]],"Explore":[["Nuclear family","/ˌnjuːkliə ˈfæməli/","Gia đình hạt nhân","👨‍👩‍👧"],["Extended family","/ɪkˌstendɪd ˈfæməli/","Gia đình nhiều thế hệ","👪"],["Single-parent","/ˌsɪŋɡəl ˈpeərənt/","Đơn thân nuôi con","👩‍👧"],["Foster family","/ˈfɒstə ˌfæməli/","Gia đình nuôi dưỡng","🏡"],["Adoption","/əˈdɒpʃən/","Sự nhận con nuôi","🤝"],["Relationship","/rɪˈleɪʃənʃɪp/","Mối quan hệ","💞"],["Tradition","/trəˈdɪʃən/","Truyền thống","🎎"],["Custom","/ˈkʌstəm/","Phong tục","🏠"]],"Challenge":[["Demographic","/ˌdeməˈɡræfɪk/","Thuộc nhân khẩu học","📊"],["Kinship","/ˈkɪnʃɪp/","Quan hệ thân tộc","🤝"],["Inheritance","/ɪnˈherɪtəns/","Sự thừa kế","🏡"],["Lineage","/ˈlɪniɪdʒ/","Dòng dõi","🌳"],["Ancestral","/ænˈsestrəl/","Thuộc tổ tiên","📜"],["Intergenerational","/ˌɪntədʒenəˈreɪʃənəl/","Liên thế hệ","👵"],["Reconciliation","/ˌrekənsɪliˈeɪʃən/","Sự hòa giải","🕊️"],["Well-being","/ˌwel ˈbiːɪŋ/","Sự an vui / khỏe mạnh","💗"]]}},"Grade 5":{"food":{"Learn":[["Unsaturated fat","/ʌnˈsætʃəreɪtɪd fæt/","Chất béo không bão hòa","🥑"],["Saturated fat","/ˈsætʃəreɪtɪd fæt/","Chất béo bão hòa","🧈"],["Carbohydrate","/ˌkɑːbəʊˈhaɪdreɪt/","Chất bột đường","🍞"],["Antioxidant","/ˌæntiˈɒksɪdənt/","Chất chống oxy hóa","🫐"],["Probiotic","/ˌprəʊbaɪˈɒtɪk/","Lợi khuẩn","🥣"],["Cholesterol","/kəˈlestərɒl/","Cholesterol","❤️"],["Hydration","/haɪˈdreɪʃən/","Sự cung cấp đủ nước","💧"],["Nutrient","/ˈnjuːtriənt/","Chất dinh dưỡng","🥗"]],"Explore":[["Metabolism","/məˈtæbəlɪzəm/","Sự trao đổi chất","⚡"],["Calorie","/ˈkæləri/","Calo","🔥"],["Dietary fiber","/ˈdaɪətəri ˈfaɪbə/","Chất xơ trong chế độ ăn","🥬"],["Micronutrient","/ˌmaɪkrəʊˈnjuːtriənt/","Vi chất dinh dưỡng","🧬"],["Macronutrient","/ˌmækrəʊˈnjuːtriənt/","Dưỡng chất đa lượng","🥗"],["Fermentation","/ˌfɜːmenˈteɪʃən/","Sự lên men","🥛"],["Dehydration","/ˌdiːhaɪˈdreɪʃən/","Sự mất nước","💧"],["Preservative","/prɪˈzɜːvətɪv/","Chất bảo quản","🧪"]],"Challenge":[["Processed food","/ˈprəʊsest fuːd/","Thực phẩm chế biến sẵn","🍟"],["Food additive","/ˈfuːd ˌædətɪv/","Phụ gia thực phẩm","🧫"],["Allergen","/ˈælədʒən/","Chất gây dị ứng","🥜"],["Contamination","/kənˌtæmɪˈneɪʃən/","Sự nhiễm bẩn","⚠️"],["Sustainable agriculture","/səˌsteɪnəbəl ˈæɡrɪkʌltʃə/","Nông nghiệp bền vững","🌱"],["Food security","/ˈfuːd sɪˌkjʊərəti/","An ninh lương thực","🌾"],["Fortification","/ˌfɔːtɪfɪˈkeɪʃən/","Sự bổ sung vi chất","💊"],["Dietary requirement","/ˈdaɪətəri rɪˈkwaɪəmənt/","Nhu cầu dinh dưỡng","📋"]]},"colors":{"Learn":[["Ultramarine","/ˌʌltrəməˈriːn/","Xanh lam đậm","🔵"],["Vermilion","/vəˈmɪliən/","Đỏ son","🟥"],["Chartreuse","/ʃɑːˈtrɜːz/","Xanh nõn chuối","🟢"],["Periwinkle","/ˌperɪˈwɪŋkəl/","Xanh tím nhạt","🪻"],["Ochre","/ˈəʊkə/","Màu đất vàng","🟨"],["Sepia","/ˈsiːpiə/","Nâu sepia","🟤"],["Fuchsia","/ˈfjuːʃə/","Hồng cánh sen","🩷"],["Indigo","/ˈɪndɪɡəʊ/","Màu chàm","🔷"]],"Explore":[["Chromatic","/krəˈmætɪk/","Thuộc màu sắc","🌈"],["Achromatic","/ˌeɪkrəˈmætɪk/","Không sắc màu","⚫"],["Pigmentation","/ˌpɪɡmenˈteɪʃən/","Sự tạo sắc tố","🎨"],["Colorimeter","/ˌkʌləˈrɪmətə/","Máy đo màu","🔬"],["Wavelength","/ˈweɪvleŋθ/","Bước sóng","🌈"],["Reflection","/rɪˈflekʃən/","Sự phản xạ","🪞"],["Refraction","/rɪˈfrækʃən/","Sự khúc xạ","💎"],["Absorption","/əbˈzɔːpʃən/","Sự hấp thụ","⬛"]],"Challenge":[["Color theory","/ˈkʌlə ˌθɪəri/","Lý thuyết màu sắc","🎨"],["Color harmony","/ˈkʌlə ˌhɑːməni/","Sự hài hòa màu sắc","🌈"],["Complementary scheme","/ˌkɒmplɪˈmentəri skiːm/","Phối màu bổ túc","🟣"],["Analogous scheme","/əˈnæləɡəs skiːm/","Phối màu tương đồng","🎨"],["Monochromatic scheme","/ˌmɒnəkrəˈmætɪk skiːm/","Phối màu đơn sắc","⚫"],["Visual perception","/ˈvɪʒuəl pəˈsepʃən/","Nhận thức thị giác","👁️"],["Optical illusion","/ˌɒptɪkəl ɪˈluːʒən/","Ảo ảnh thị giác","🌀"],["Color psychology","/ˈkʌlə saɪˈkɒlədʒi/","Tâm lý học màu sắc","🧠"]]},"family":{"Learn":[["Nuclear family","/ˌnjuːkliə ˈfæməli/","Gia đình hạt nhân","👨‍👩‍👧"],["Extended family","/ɪkˌstendɪd ˈfæməli/","Gia đình nhiều thế hệ","👪"],["Household","/ˈhaʊshəʊld/","Hộ gia đình","🏠"],["Generation gap","/ˌdʒenəˈreɪʃən ˈɡæp/","Khoảng cách thế hệ","↔️"],["Family values","/ˈfæməli ˈvæljuːz/","Giá trị gia đình","💗"],["Responsibility","/rɪˌspɒnsəˈbɪləti/","Trách nhiệm","📘"],["Mutual respect","/ˌmjuːtʃuəl rɪˈspekt/","Sự tôn trọng lẫn nhau","🤝"],["Emotional support","/ɪˌməʊʃənəl səˈpɔːt/","Sự hỗ trợ tinh thần","💞"]],"Explore":[["Family structure","/ˈfæməli ˈstrʌktʃə/","Cấu trúc gia đình","🏠"],["Parenthood","/ˈpeərənthʊd/","Vai trò làm cha mẹ","👨‍👩‍👧"],["Sibling rivalry","/ˈsɪblɪŋ ˌraɪvəlri/","Sự ganh đua giữa anh chị em","👫"],["Adolescence","/ˌædəˈlesəns/","Tuổi vị thành niên","🧑"],["Independence","/ˌɪndɪˈpendəns/","Tính tự lập","🧭"],["Caregiving","/ˈkeəɡɪvɪŋ/","Việc chăm sóc","🤝"],["Reconciliation","/ˌrekənsɪliˈeɪʃən/","Sự hòa giải","🕊️"],["Family tradition","/ˈfæməli trəˈdɪʃən/","Truyền thống gia đình","🎎"]],"Challenge":[["Genealogy","/ˌdʒiːniˈælədʒi/","Gia phả học","📜"],["Ancestry","/ˈænsestri/","Dòng dõi","🌳"],["Descendant","/dɪˈsendənt/","Hậu duệ","🌱"],["Lineage","/ˈlɪniɪdʒ/","Dòng tộc","📜"],["Intergenerational","/ˌɪntədʒenəˈreɪʃənəl/","Liên thế hệ","👵"],["Demographic","/ˌdeməˈɡræfɪk/","Thuộc nhân khẩu học","📊"],["Inheritance","/ɪnˈherɪtəns/","Sự thừa kế","🏡"],["Kinship network","/ˈkɪnʃɪp ˌnetwɜːk/","Mạng lưới quan hệ thân tộc","🤝"]]}}};
 for (const grade of Object.keys(gradeConfig)) {
  learningData[grade]={};
  for (const level of learningLevelNames) learningData[grade][level]={};
@@ -1147,11 +1148,11 @@ for (const grade of Object.keys(gradeConfig)) {
   if(topic.id==='animals') {
    for(const level of learningLevelNames) learningData[grade][level][topic.id]=animalCurriculum[grade][level].map(x=>[...x]);
   } else {
-   const source=(gradeVocabulary[topic.id]||{})[grade]||topic.words.Basic;
-   const groups=[source.slice(0,3),source.slice(3,6),source.slice(6)];
-   learningLevelNames.forEach((level,index)=>{
-    learningData[grade][level][topic.id]=groups[index].map(w=>[...w,makeExample(topic.id,w)]);
-   });
+   // Food, Colors and Family have an explicit Grade × Level curriculum.
+   for (const level of learningLevelNames) {
+    const rows=gradeUnitCurriculum[grade]?.[topic.id]?.[level] || [];
+    learningData[grade][level][topic.id]=rows.map(w=>[...w,makeExample(topic.id,w)]);
+   }
   }
  }
 }
@@ -1183,31 +1184,66 @@ for (const grade of gradeKeys) {
  const gi=gradeKeys.indexOf(grade);
  for (const level of learningLevelNames) {
   for (const topic of topics) {
-   const list=learningData[grade][level][topic.id];
-   const pool=topic.id==='animals' ? (extraVocabulary.animals[grade][level]||[]) : (extraVocabulary[topic.id][level]||[]);
+   // Every Grade + Level + Unit owns a separate array (and separate word rows).
+   const sourceList=learningData[grade][level][topic.id] || [];
+   const list=sourceList.map(w=>[...w]);
+   const pool=topic.id==='animals'
+    ? (extraVocabulary.animals[grade]?.[level]||[])
+    : [];
    for (const item of pool) {
     if(list.length>=8) break;
-    if(!list.some(w=>w[0].toLowerCase()===item[0].toLowerCase())) list.push([...item]);
+    if(!list.some(w=>String(w[0]).toLowerCase()===String(item[0]).toLowerCase())) {
+     list.push([...item]);
+    }
    }
-   // Guarantee a minimum of eight distinct entries even if a source list changes later.
+   // Keep exactly eight distinct words for every curriculum combination.
    let n=1;
    while(list.length<8){
-    const fallback=[`Extra ${topic.name} ${gi+1}-${n}`,`/ˈekstrə/`,`Từ bổ sung về ${topic.name.toLowerCase()}`,'✨',`We can learn about ${topic.name.toLowerCase()} in class.`];
+    const fallback=[`${topic.name} topic word ${gi+1}-${level}-${n}`,
+     '/ˈekstrə/',`Từ vựng bổ sung về ${topic.name.toLowerCase()}`,'✨',
+     `We can learn about ${topic.name.toLowerCase()} in class.`];
     if(!list.some(w=>w[0]===fallback[0])) list.push(fallback);
     n++;
    }
-   if(list.length>10) list.length=10;
+   learningData[grade][level][topic.id]=list.slice(0,8).map(w=>[...w]);
   }
  }
 }
 
-function words(){
- const list=learningData[currentGrade]?.[currentLevel]?.[currentUnit.id];
- return list && list.length ? list : [];
+// One source of truth for every Vocabulary-based activity.
+function getUnitVocabulary(grade=currentGrade, level=currentLevel, unitId=currentUnit?.id){
+ const list=learningData[grade]?.[level]?.[unitId];
+ return Array.isArray(list) ? list : [];
 }
+function words(){
+ return getUnitVocabulary(currentGrade,currentLevel,currentUnit?.id);
+}
+function validateVocabularyMatrix(){
+ const signatures=new Map(), references=new Set(), issues=[];
+ for(const grade of gradeKeys){
+  for(const level of learningLevelNames){
+   for(const topic of topics){
+    const list=getUnitVocabulary(grade,level,topic.id);
+    const key=`${grade}/${level}/${topic.id}`;
+    if(list.length!==8) issues.push(`${key}: expected 8 words, found ${list.length}`);
+    if(new Set(list.map(w=>String(w[0]).toLowerCase())).size!==list.length) issues.push(`${key}: duplicate word`);
+    if(references.has(list)) issues.push(`${key}: shared array reference`);
+    references.add(list);
+    const signature=list.map(w=>String(w[0]).toLowerCase()).sort().join('|');
+    const prior=signatures.get(signature);
+    if(prior && prior!==topic.id) issues.push(`${key}: vocabulary list duplicates ${prior}`);
+    else signatures.set(signature,topic.id);
+   }
+  }
+ }
+ if(issues.length) console.warn('Dreamy Kid vocabulary validation:',issues);
+ return issues;
+}
+validateVocabularyMatrix();
+
 function exampleSentence(w){return makeExample(currentUnit.id,w)}
 function gradeUnitHTML(t){
- const list=learningData[currentGrade]?.[currentLevel]?.[t.id]||[];
+ const list=getUnitVocabulary(currentGrade,currentLevel,t.id);
  const key=`${currentGrade}-${currentLevel}-${t.id}`;
  const done=!!progress.completed[key], score=(progress.miniScores||{})[`mini-${key}`];
  return `<div class="unit-card" onclick="selectUnit('${t.id}')">
@@ -1255,7 +1291,7 @@ function flashWords(){
  const topic=topics.find(t=>t.id===document.getElementById('flashUnit')?.value)||topics[0];
  const grade=document.getElementById('flashGrade')?.value||currentGrade;
  const level=document.getElementById('flashLevel')?.value||currentLevel;
- return learningData[grade]?.[level]?.[topic.id]||[];
+ return getUnitVocabulary(grade,level,topic.id);
 }
 function renderFlashcard(){
  flashIndex=0;flashFlipped=false;const ws=flashWords(),card=document.getElementById('flashCard');
@@ -1272,7 +1308,7 @@ function updateFlash(){
 function renderBigTest(){
  const el=document.getElementById('lessonContent');
  const qs=topics.map((topic,i)=>{
-  const ws=learningData[currentGrade]?.[currentLevel]?.[topic.id]||[];
+  const ws=getUnitVocabulary(currentGrade,currentLevel,topic.id);
   const w=ws[i%ws.length];
   const old=currentUnit;currentUnit=topic;
   const sentence=exampleSentence(w);currentUnit=old;
@@ -1698,7 +1734,7 @@ function finishMiniTest(){
 function renderBigTest(){
   const el=document.getElementById('lessonContent');
   const qs=topics.map((topic,i)=>{
-    const pool=learningData[currentGrade]?.[currentLevel]?.[topic.id]||[],w=pool[i%Math.max(1,pool.length)];
+    const pool=getUnitVocabulary(currentGrade,currentLevel,topic.id),w=pool[i%Math.max(1,pool.length)];
     const old=currentUnit;currentUnit=topic;const clue=dkCloze(w);currentUnit=old;
     return {q:`${i+1}. ${topic.name}: Choose the missing word.`,clue,opts:dkChoices(w,pool,0,4),ans:w[0]};
   });
