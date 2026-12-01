@@ -325,8 +325,7 @@ function renderPractice1(el){
  if(currentLevel==='Professional'){
   let i=window.proChallengeIndex||0,w=words()[i%words().length],opts=pickOptions(w,words(),4);
   el.innerHTML=`<div class="activity"><h3>🖼️ Practice 1 · Picture & Word Challenge</h3><p class="muted">Use the topic photograph and vocabulary clues to identify the best word.</p>
-  <img class="prof-photo" src="${imageForTopic(w)}" alt="Real photograph about ${w[0]}" loading="lazy">
-  <div class="question"><p>Which vocabulary word best connects with this ${currentUnit.name.toLowerCase()} scene?</p><p class="muted">Clue: ${w[2]}</p></div>
+  <div class="question"><p>Which vocabulary word best connects with this ${currentUnit.name.toLowerCase()} topic?</p><p class="muted">Clue: ${w[2]}</p></div>
   <div class="word-options" style="justify-content:center">${opts.map(o=>`<button class="option" onclick="checkProPicture('${o[0]}','${w[0]}',this)">${o[0]}</button>`).join('')}</div>
   <div class="feedback" id="proPictureFeedback"></div><p class="muted" style="text-align:center">Challenge ${i+1} of ${words().length}</p>
   <button class="btn secondary" onclick="nextProPicture()">Next picture challenge →</button>${sectionNextButton('Continue to Practice 2 →')}</div>`;
